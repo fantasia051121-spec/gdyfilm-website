@@ -2,6 +2,8 @@ import { setRequestLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import Reveal from "@/components/ui/Reveal";
 import CtaSection from "@/components/CtaSection";
+import { asset } from "@/lib/asset";
+import { slaDict } from "@/lib/sla-i18n";
 import {
   ArrowRight,
   Award,
@@ -30,6 +32,7 @@ export default async function QualityPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("quality");
+  const sla = slaDict(locale);
 
   const certs = t.raw("certs") as { name: string; desc: string; note: string }[];
   const equipment = t.raw("equipment") as { name: string; desc: string }[];
@@ -158,6 +161,27 @@ export default async function QualityPage({
                 </li>
               ))}
             </ul>
+          </div>
+        </Reveal>
+
+        {/* 样品测试协议：同一张记录表对比不同供应商，条件一致才有可比性 */}
+        <Reveal>
+          <div className="mt-12">
+            <h2 className="flex items-center gap-2 text-2xl font-bold text-ink">
+              <ClipboardCheck className="h-6 w-6 text-brand-2" />
+              {sla.protocolTitle}
+            </h2>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted">
+              {sla.protocolDesc}
+            </p>
+            <a
+              href={asset("/downloads/sample-test-protocol-template.csv")}
+              download
+              className="mt-5 inline-flex items-center gap-2 rounded-lg border border-ink/15 bg-white/70 px-4 py-2.5 text-sm font-semibold text-ink transition hover:border-brand/40 hover:text-brand-2"
+            >
+              <ArrowRight className="h-4 w-4 rtl:rotate-180" />
+              {sla.download}
+            </a>
           </div>
         </Reveal>
 

@@ -1,17 +1,19 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { useTranslations } from "next-intl";
+import { useTranslations, useLocale } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Menu, X } from "lucide-react";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { asset } from "@/lib/asset";
+import { selectorDict } from "@/lib/selector-i18n";
 
 const items = [
   { key: "home", href: "/" },
   { key: "about", href: "/about" },
   { key: "services", href: "/services" },
   { key: "cases", href: "/cases" },
+  { key: "selector", href: "/selector" },
   { key: "quality", href: "/quality" },
   { key: "news", href: "/news" },
   { key: "faq", href: "/faq" },
@@ -20,6 +22,9 @@ const items = [
 
 export default function Navbar() {
   const t = useTranslations("nav");
+  const locale = useLocale();
+  const label = (key: string) =>
+    key === "selector" ? selectorDict(locale).navLabel : t(key);
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -56,7 +61,7 @@ export default function Navbar() {
               href={it.href}
               className="text-sm text-ink/80 transition hover:text-brand"
             >
-              {t(it.key)}
+              {label(it.key)}
             </Link>
           ))}
         </div>
@@ -90,7 +95,7 @@ export default function Navbar() {
                 onClick={() => setOpen(false)}
                 className="rounded-lg px-3 py-2 text-sm text-ink/85 transition hover:bg-ink/5"
               >
-                {t(it.key)}
+                {label(it.key)}
               </Link>
             ))}
             <Link

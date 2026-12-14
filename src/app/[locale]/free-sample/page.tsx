@@ -1,5 +1,6 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { site } from "@/lib/site";
+import { slaDict } from "@/lib/sla-i18n";
 import { pageAlternates } from "@/lib/seo";
 import Reveal from "@/components/ui/Reveal";
 import ContactForm from "@/components/ContactForm";
@@ -34,6 +35,7 @@ export default async function FreeSamplePage({
   const { model } = await searchParams;
   setRequestLocale(locale);
   const t = await getTranslations("freeSample");
+  const sla = slaDict(locale);
   const bullets = t.raw("bullets") as string[];
   const defaultMessage = model
     ? `Free sample request for model ${model}. Application / substrate / monthly volume: `
@@ -76,6 +78,27 @@ export default async function FreeSamplePage({
               <div className="mt-8 rounded-2xl border border-brand/20 bg-brand/5 p-5">
                 <p className="text-sm font-semibold text-ink">{t("trust")}</p>
                 <p className="mt-2 text-xs leading-relaxed text-muted">{t("note")}</p>
+              </div>
+
+              {/* 服务承诺：把已有交付承诺写成可核对的条款，不新增未经确认的数字 */}
+              <div className="mt-6 rounded-2xl border border-ink/10 bg-white/60 p-5">
+                <h3 className="text-sm font-semibold text-ink">{sla.title}</h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-muted">
+                  {sla.intro}
+                </p>
+                <dl className="mt-4 space-y-2.5">
+                  {sla.rows.map(([k, v]) => (
+                    <div key={k} className="flex flex-col gap-0.5 sm:flex-row sm:gap-3">
+                      <dt className="shrink-0 text-xs font-semibold text-brand-2 sm:w-32">
+                        {k}
+                      </dt>
+                      <dd className="text-xs leading-relaxed text-ink/80">{v}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="mt-4 text-[11px] leading-relaxed text-muted">
+                  {sla.note}
+                </p>
               </div>
 
               <a

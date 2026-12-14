@@ -138,6 +138,28 @@
           "铝型材保护膜"
         ]
       }
+    },
+    "/regions": {
+      "en": {
+        "title": "Regional Sourcing & Protective Film Supply | GDY",
+        "description": "Five regional pages mapping local buyer terms to 72 documented models, seven language editions and one consistent set of company contact details.",
+        "h1": "Regional Sourcing & Protective Film Supply",
+        "keywords": [
+          "Vietnam protective film supplier",
+          "Thailand protective film supplier",
+          "regional protective film sourcing"
+        ]
+      },
+      "zh": {
+        "title": "区域采购与保护膜供应｜光大远 GDY",
+        "description": "5 个区域页把本地买家检索词映射到 72 个已公开型号、7 个语种版本与同一套公司联系信息。",
+        "h1": "区域采购与保护膜供应",
+        "keywords": [
+          "越南保护膜供应商",
+          "泰国保护膜供应商",
+          "区域采购"
+        ]
+      }
     }
   },
   "alt": {

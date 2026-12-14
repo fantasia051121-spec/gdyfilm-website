@@ -73,6 +73,7 @@ export const SEO_ROUTES: { key: string; label: string; priority: string }[] = [
   { key: "/selector", label: "60 秒选型器 / Selector", priority: "P0" },
   { key: "/docs", label: "技术文档中心 / Docs", priority: "P0" },
   { key: "/topics", label: "主题索引 / Topics", priority: "P0" },
+  { key: "/regions", label: "区域索引 / Regions", priority: "P0" },
   { key: "/cases", label: "行业案例 / Cases", priority: "P1" },
   { key: "/services", label: "服务 / Services", priority: "P1" },
   { key: "/about", label: "关于我们 / About", priority: "P1" },

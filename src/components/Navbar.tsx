@@ -9,6 +9,7 @@ import { asset } from "@/lib/asset";
 import { selectorDict } from "@/lib/selector-i18n";
 import { docsDict } from "@/lib/docs-i18n";
 import { topicsDict } from "@/lib/topics-i18n";
+import { regionsDict } from "@/lib/regions-i18n";
 
 const items = [
   { key: "home", href: "/" },
@@ -18,6 +19,7 @@ const items = [
   { key: "selector", href: "/selector" },
   { key: "docs", href: "/docs" },
   { key: "topics", href: "/topics" },
+  { key: "regions", href: "/regions" },
   { key: "quality", href: "/quality" },
   { key: "news", href: "/news" },
   { key: "faq", href: "/faq" },
@@ -34,6 +36,8 @@ export default function Navbar() {
       ? docsDict(locale).navLabel
       : key === "topics"
       ? topicsDict(locale).navLabel
+      : key === "regions"
+      ? regionsDict(locale).navLabel
       : t(key);
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);

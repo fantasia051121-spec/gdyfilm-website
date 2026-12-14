@@ -38,6 +38,7 @@ function groupOf(path: string): string {
   if (/^\/(zh|en|vi|th|id|ms|ar)\/cases\//.test(path)) return "cases";
   if (/^\/(zh|en|vi|th|id|ms|ar)\/docs\//.test(path)) return "docs";
   if (/^\/(zh|en|vi|th|id|ms|ar)\/topics\//.test(path)) return "topics";
+  if (/^\/(zh|en|vi|th|id|ms|ar)\/regions\//.test(path)) return "regions";
   if (/^\/(zh|en|vi|th|id|ms|ar)\/guides\//.test(path)) return "guides";
   return "core";
 }
@@ -85,6 +86,7 @@ export async function GET(req: NextRequest) {
           { name: "SEO 自检（线上 HTML 扫描）", ready: true },
           { name: "关键词分组方案", ready: true },
           { name: "GEO 关键词收录（135 词 / 12 主题页）", ready: true },
+          { name: "区域 GEO 与统一 NAP（5 区域 / 区域站点地图）", ready: true },
           { name: "收录状态查看（GSC 网址检查）", ready: gscConfigured() },
           { name: "关键词排名跟踪（GSC 搜索效果）", ready: gscConfigured() },
           { name: "批量提交收录（站点地图 + 网址检查）", ready: gscConfigured() },
@@ -94,6 +96,15 @@ export async function GET(req: NextRequest) {
 
     if (action === "meta") return ok({ data: await readConfig("seo-meta.json", loadSeoMeta()) });
     if (action === "keywords") return ok({ data: await readConfig("seo-keywords.json", { groups: [] }) });
+
+    if (action === "regions") {
+      const [rg, kw] = await Promise.all([
+        readConfig("geo-regions.json", null),
+        readConfig("seo-keywords.json", { regionGroups: [] }),
+      ]);
+      return ok({ regions: rg, regionGroups: (kw as any)?.regionGroups || [], regionalSitemap: `${SITE}/sitemap-regions.xml`, site: SITE,
+        note: "区域页面为服务覆盖说明，不虚构本地实体；NAP 统一读取公司数据文件。" });
+    }
 
     if (action === "geo") {
       const [kw, tp] = await Promise.all([

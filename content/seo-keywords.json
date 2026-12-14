@@ -1,7 +1,7 @@
 {
   "version": 2,
   "updatedAt": "2026-11-08",
-  "note": "12 组 GEO 关键词分组，对应 /topics/[slug] 落地页；terms 为规范小写短语，用于 Meta 布局、内链锚文本与 GSC 排名跟踪分组。不含排名承诺。legacyGroups 保留上一版 6 组技术/选型词供参考。",
+  "note": "12 组 GEO 关键词分组，对应 /topics/[slug] 落地页；terms 为规范小写短语，用于 Meta 布局、内链锚文本与 GSC 排名跟踪分组。不含排名承诺。legacyGroups 保留上一版 6 组技术/选型词供参考。 regionGroups 为 5 个区域的分区域排名跟踪分组。",
   "groups": [
     {
       "id": "A",
@@ -330,6 +330,99 @@
         "protective film test report",
         "RoHS REACH protective film",
         "protective film MOQ"
+      ]
+    }
+  ],
+  "regionGroups": [
+    {
+      "id": "VN",
+      "slug": "vietnam",
+      "name": "Vietnam",
+      "landing": "/regions/vietnam",
+      "localeHint": "vi",
+      "terms": [
+        "VietnamSupplier",
+        "VietnamManufacturing",
+        "MangBaoVePE",
+        "MangPETuDinh",
+        "MangBaoVeCongNghiep",
+        "NhapKhauTrungQuoc",
+        "ChinaSourcing",
+        "ProtectiveFilmDistributor",
+        "Vietnam protective film supplier",
+        "màng bảo vệ PE Việt Nam"
+      ]
+    },
+    {
+      "id": "TH",
+      "slug": "thailand",
+      "name": "Thailand",
+      "landing": "/regions/thailand",
+      "localeHint": "th",
+      "terms": [
+        "ThailandSupplier",
+        "ThailandManufacturing",
+        "SoutheastAsia",
+        "ฟิล์มกันรอยPE",
+        "ฟิล์มป้องกันพื้นผิว",
+        "นำเข้าจากจีน",
+        "ProtectiveFilmDistributor",
+        "FactoryDirect",
+        "Thailand protective film supplier",
+        "ฟิล์มกันรอยอุตสาหกรรมไทย"
+      ]
+    },
+    {
+      "id": "ID",
+      "slug": "indonesia",
+      "name": "Indonesia",
+      "landing": "/regions/indonesia",
+      "localeHint": "id",
+      "terms": [
+        "IndustrialProtectiveFilm",
+        "PEProtectiveFilm",
+        "ProtectiveFilmDistributor",
+        "GlobalSourcing",
+        "BulkPurchasing",
+        "OEMManufacturer",
+        "Indonesia PE protective film",
+        "distributor film pelindung Indonesia"
+      ]
+    },
+    {
+      "id": "MY",
+      "slug": "malaysia",
+      "name": "Malaysia",
+      "landing": "/regions/malaysia",
+      "localeHint": "ms",
+      "terms": [
+        "SurfaceProtectionFilm",
+        "ProtectiveFilmSupplier",
+        "IndustrialFilms",
+        "ChinaSupplier",
+        "CustomProtectiveFilm",
+        "FreeSamples",
+        "Malaysia protective film supplier",
+        "pembekal filem pelindung Malaysia"
+      ]
+    },
+    {
+      "id": "ME",
+      "slug": "middle-east",
+      "name": "Middle East & Gulf",
+      "landing": "/regions/middle-east",
+      "localeHint": "ar",
+      "terms": [
+        "ProtectiveFilmImporter",
+        "ProtectiveFilmExporter",
+        "ChinaExporter",
+        "GlobalSourcing",
+        "AluminumProfileProtectiveFilm",
+        "CurtainWall",
+        "FacadeEngineering",
+        "ChinaTradingCompany",
+        "Middle East protective film importer",
+        "مستورد أفلام حماية من الصين"
       ]
     }
   ]

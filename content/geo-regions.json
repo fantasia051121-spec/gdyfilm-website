@@ -1,0 +1,410 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-08",
+  "note": "5 个区域 GEO 落地页数据。derived=true 的词为「用户已有词根 + 区域名」派生的区域组合词，仅作检索意图映射，不代表新增产能或实体。不虚构本地办公室、仓库、代理名称或联系方式；NAP 统一读取 content/company.json。",
+  "locales": [
+    "en",
+    "zh",
+    "vi",
+    "th",
+    "id",
+    "ms",
+    "ar"
+  ],
+  "regions": [
+    {
+      "id": "VN",
+      "slug": "vietnam",
+      "countryCode": "VN",
+      "localeHint": "vi",
+      "seaPorts": true,
+      "audienceKeys": [
+        "distributor",
+        "dieCutting",
+        "appliancePanel",
+        "electronics"
+      ],
+      "name": {
+        "en": "Vietnam",
+        "zh": "越南",
+        "vi": "Việt Nam",
+        "th": "เวียดนาม",
+        "id": "Vietnam",
+        "ms": "Vietnam",
+        "ar": "فيتنام"
+      },
+      "lead": {
+        "en": "Vietnam protective film supplier",
+        "zh": "越南保护膜供应商",
+        "vi": "nhà cung cấp màng bảo vệ tại Việt Nam",
+        "th": "ผู้จัดจำหน่ายฟิล์มกันรอยในเวียดนาม",
+        "id": "pemasok film pelindung Vietnam",
+        "ms": "pembekal filem pelindung Vietnam",
+        "ar": "مورد أفلام الحماية في فيتنام"
+      },
+      "fact": {
+        "en": "The Vietnamese edition of this site publishes the same documented model data as the English catalog. Standard models are stated as 5–7 days to major Southeast Asian ports, and local distributor or agency enquiries go through the contact and free-sample flows; no local office or warehouse is claimed.",
+        "zh": "本站越南语版与英文目录使用同一套已公开的型号数据；标准型号承诺 5–7 天到东南亚主要港口，当地经销与代理洽谈走联系与免费样品入口，不宣称设有本地办公室或仓库。",
+        "vi": "Phiên bản tiếng Việt dùng cùng dữ liệu model đã công bố với danh mục tiếng Anh. Model tiêu chuẩn được nêu mốc 5–7 ngày tới các cảng chính Đông Nam Á; trao đổi đại lý và phân phối địa phương qua luồng liên hệ và mẫu miễn phí, không nêu văn phòng hay kho địa phương.",
+        "th": "ฉบับภาษาเวียดนามใช้ข้อมูลรุ่นชุดเดียวกับแคตตาล็อกภาษาอังกฤษ รุ่นมาตรฐานระบุกรอบ 5–7 วันถึงท่าเรือหลักในเอเชียตะวันออกเฉียงใต้ และการสอบถามตัวแทนจำหน่ายในพื้นที่ผ่านช่องทางติดต่อและขอตัวอย่าง โดยไม่กล่าวอ้างสำนักงานหรือคลังสินค้าในพื้นที่",
+        "id": "Edisi Vietnam memakai data model terdokumentasi yang sama dengan katalog Inggris. Model standar disebut 5–7 hari ke pelabuhan utama Asia Tenggara; pertanyaan distributor atau agen lokal melalui alur kontak dan sampel gratis, tanpa mengklaim kantor atau gudang lokal.",
+        "ms": "Versi Vietnam menggunakan data model berdokumen sama dengan katalog Inggeris. Model standard dinyatakan 5–7 hari ke pelabuhan utama Asia Tenggara; pertanyaan pengedar atau agen tempatan melalui alur hubungi dan sampel percuma, tanpa mendakwa pejabat atau gudang tempatan.",
+        "ar": "تستخدم النسخة الفيتنامية بيانات الطرازات الموثقة نفسها الموجودة في الكتالوج الإنجليزي؛ وتُذكر للطرازات القياسية نافذة 5–7 أيام إلى الموانئ الرئيسية في جنوب شرق آسيا، وتُعالج استفسارات الموزعين والوكلاء المحليين عبر مساري الاتصال والعينات المجانية، دون ادعاء وجود مكتب أو مستودع محلي."
+      },
+      "terms": [
+        {
+          "term": "VietnamSupplier",
+          "derived": false
+        },
+        {
+          "term": "VietnamManufacturing",
+          "derived": false
+        },
+        {
+          "term": "MangBaoVePE",
+          "derived": false
+        },
+        {
+          "term": "MangPETuDinh",
+          "derived": false
+        },
+        {
+          "term": "MangBaoVeCongNghiep",
+          "derived": false
+        },
+        {
+          "term": "NhapKhauTrungQuoc",
+          "derived": false
+        },
+        {
+          "term": "ChinaSourcing",
+          "derived": false
+        },
+        {
+          "term": "ProtectiveFilmDistributor",
+          "derived": false
+        },
+        {
+          "term": "Vietnam protective film supplier",
+          "derived": true
+        },
+        {
+          "term": "màng bảo vệ PE Việt Nam",
+          "derived": true
+        }
+      ]
+    },
+    {
+      "id": "TH",
+      "slug": "thailand",
+      "countryCode": "TH",
+      "localeHint": "th",
+      "seaPorts": true,
+      "audienceKeys": [
+        "distributor",
+        "dieCutting",
+        "appliancePanel",
+        "aluminum"
+      ],
+      "name": {
+        "en": "Thailand",
+        "zh": "泰国",
+        "vi": "Thái Lan",
+        "th": "ไทย",
+        "id": "Thailand",
+        "ms": "Thailand",
+        "ar": "تايلاند"
+      },
+      "lead": {
+        "en": "Thailand protective film supplier",
+        "zh": "泰国保护膜供应商",
+        "vi": "nhà cung cấp màng bảo vệ tại Thái Lan",
+        "th": "ผู้จัดจำหน่ายฟิล์มกันรอยในไทย",
+        "id": "pemasok film pelindung Thailand",
+        "ms": "pembekal filem pelindung Thailand",
+        "ar": "مورد أفلام الحماية في تايلاند"
+      },
+      "fact": {
+        "en": "The Thai edition carries the same specification fields as every other language version. Industrial protective film distributors, electronic die-cutting houses and home appliance panel suppliers are the audience described for this region; standard models are stated as 5–7 days to major Southeast Asian ports, with no local entity claimed.",
+        "zh": "泰语版与其它语种版本使用相同的参数字段；本区域描述的目标客群为工业保护膜经销商、电子模切厂与家电面板配套厂。标准型号承诺 5–7 天到东南亚主要港口，不宣称设有本地实体。",
+        "vi": "Phiên bản tiếng Thái có cùng các trường thông số với mọi phiên bản ngôn ngữ khác. Đối tượng mô tả cho khu vực này gồm nhà phân phối màng bảo vệ công nghiệp, xưởng bế khuôn điện tử và nhà cung cấp tấm thiết bị gia dụng; model tiêu chuẩn nêu mốc 5–7 ngày tới các cảng chính Đông Nam Á, không nêu thực thể địa phương.",
+        "th": "ฉบับภาษาไทยใช้ช่องข้อมูลจำเพาะเดียวกับภาษาอื่นทุกภาษา กลุ่มเป้าหมายที่อธิบายไว้สำหรับภูมิภาคนี้คือผู้จัดจำหน่ายฟิล์มกันรอยอุตสาหกรรม โรงงานไดคัทอิเล็กทรอนิกส์ และผู้ผลิตแผงเครื่องใช้ไฟฟ้า รุ่นมาตรฐานระบุกรอบ 5–7 วันถึงท่าเรือหลักในเอเชียตะวันออกเฉียงใต้ โดยไม่กล่าวอ้างนิติบุคคลในพื้นที่",
+        "id": "Edisi Thai memuat kolom spesifikasi yang sama dengan versi bahasa lain. Khalayak yang dijelaskan untuk kawasan ini adalah distributor film pelindung industri, rumah die cutting elektronik, dan pemasok panel peralatan; model standar disebut 5–7 hari ke pelabuhan utama Asia Tenggara, tanpa mengklaim entitas lokal.",
+        "ms": "Versi Thai membawa medan spesifikasi sama seperti versi bahasa lain. Khalayak bagi rantau ini ialah pengedar filem pelindung industri, rumah die cutting elektronik dan pembekal panel perkakas; model standard dinyatakan 5–7 hari ke pelabuhan utama Asia Tenggara, tanpa mendakwa entiti tempatan.",
+        "ar": "تحمل النسخة التايلاندية حقول المواصفات نفسها الموجودة في سائر النسخ اللغوية؛ والجمهور الموصوف لهذه المنطقة هو موزعو أفلام الحماية الصناعية وورش القص بالقالب الإلكترونية وموردو ألواح الأجهزة، مع نافذة 5–7 أيام للطرازات القياسية إلى الموانئ الرئيسية في جنوب شرق آسيا، دون ادعاء كيان محلي."
+      },
+      "terms": [
+        {
+          "term": "ThailandSupplier",
+          "derived": false
+        },
+        {
+          "term": "ThailandManufacturing",
+          "derived": false
+        },
+        {
+          "term": "SoutheastAsia",
+          "derived": false
+        },
+        {
+          "term": "ฟิล์มกันรอยPE",
+          "derived": false
+        },
+        {
+          "term": "ฟิล์มป้องกันพื้นผิว",
+          "derived": false
+        },
+        {
+          "term": "นำเข้าจากจีน",
+          "derived": false
+        },
+        {
+          "term": "ProtectiveFilmDistributor",
+          "derived": false
+        },
+        {
+          "term": "FactoryDirect",
+          "derived": false
+        },
+        {
+          "term": "Thailand protective film supplier",
+          "derived": true
+        },
+        {
+          "term": "ฟิล์มกันรอยอุตสาหกรรมไทย",
+          "derived": true
+        }
+      ]
+    },
+    {
+      "id": "ID",
+      "slug": "indonesia",
+      "countryCode": "ID",
+      "localeHint": "id",
+      "seaPorts": true,
+      "audienceKeys": [
+        "distributor",
+        "appliancePanel",
+        "aluminum",
+        "converter"
+      ],
+      "name": {
+        "en": "Indonesia",
+        "zh": "印度尼西亚",
+        "vi": "Indonesia",
+        "th": "อินโดนีเซีย",
+        "id": "Indonesia",
+        "ms": "Indonesia",
+        "ar": "إندونيسيا"
+      },
+      "lead": {
+        "en": "Indonesia PE protective film supplier",
+        "zh": "印尼 PE 保护膜供应商",
+        "vi": "nhà cung cấp màng bảo vệ PE tại Indonesia",
+        "th": "ผู้จัดจำหน่ายฟิล์มกันรอย PE ในอินโดนีเซีย",
+        "id": "pemasok film pelindung PE Indonesia",
+        "ms": "pembekal filem pelindung PE Indonesia",
+        "ar": "مورد أفلام الحماية PE في إندونيسيا"
+      },
+      "fact": {
+        "en": "The Indonesian edition uses the same 72 documented models and the same blank sample test record as other locales. Regional enquiries are handled through the published contact channel and the free-sample flow; delivery windows are stated only for major Southeast Asian ports and confirmed in writing before volume orders.",
+        "zh": "印尼语版与其它语种使用同一套 72 个已公开型号与同一张空白样品测试记录表；区域咨询走公开联系渠道与免费样品流程，时效仅对东南亚主要港口表述，批量订单前以书面确认。",
+        "vi": "Phiên bản tiếng Indonesia dùng cùng 72 model đã công bố và cùng bản ghi thử mẫu trống với các ngôn ngữ khác. Trao đổi khu vực qua kênh liên hệ đã công bố và luồng mẫu miễn phí; khung thời gian chỉ nêu cho các cảng chính Đông Nam Á và được xác nhận bằng văn bản trước đơn lớn.",
+        "th": "ฉบับภาษาอินโดนีเซียใช้ชุด 72 รุ่นที่เผยแพร่และแบบบันทึกทดสอบตัวอย่างแบบว่างเดียวกับภาษาอื่น การสอบถามระดับภูมิภาคผ่านช่องทางติดต่อที่เผยแพร่และการขอตัวอย่าง ส่วนกรอบเวลาส่งมอบระบุเฉพาะท่าเรือหลักในเอเชียตะวันออกเฉียงใต้และยืนยันเป็นลายลักษณ์อักษรก่อนสั่งซื้อจำนวนมาก",
+        "id": "Edisi Indonesia memakai 72 model terdokumentasi dan catatan uji sampel kosong yang sama dengan lokal lain. Pertanyaan regional melalui kanal kontak yang dipublikasikan dan alur sampel gratis; jendela pengiriman hanya disebut untuk pelabuhan utama Asia Tenggara dan dikonfirmasi tertulis sebelum pesanan volume.",
+        "ms": "Versi Indonesia menggunakan 72 model berdokumen dan rekod ujian sampel kosong sama dengan lokal lain. Pertanyaan rantau melalui saluran hubungi terbitan dan aliran sampel percuma; tetingkap penghantaran hanya dinyatakan bagi pelabuhan utama Asia Tenggara dan disahkan bertulis sebelum pesanan pukal.",
+        "ar": "تستخدم النسخة الإندونيسية الطرازات الـ72 الموثقة وسجل اختبار العينات الفارغ نفسه المستخدم في النسخ الأخرى؛ وتُعالج الاستفسارات الإقليمية عبر قناة الاتصال المنشورة ومسار العينات المجانية، وتُذكر نوافذ التسليم للموانئ الرئيسية في جنوب شرق آسيا فقط وتُؤكَّد كتابةً قبل الطلبات الكبيرة."
+      },
+      "terms": [
+        {
+          "term": "IndustrialProtectiveFilm",
+          "derived": false
+        },
+        {
+          "term": "PEProtectiveFilm",
+          "derived": false
+        },
+        {
+          "term": "ProtectiveFilmDistributor",
+          "derived": false
+        },
+        {
+          "term": "GlobalSourcing",
+          "derived": false
+        },
+        {
+          "term": "BulkPurchasing",
+          "derived": false
+        },
+        {
+          "term": "OEMManufacturer",
+          "derived": false
+        },
+        {
+          "term": "Indonesia PE protective film",
+          "derived": true
+        },
+        {
+          "term": "distributor film pelindung Indonesia",
+          "derived": true
+        }
+      ]
+    },
+    {
+      "id": "MY",
+      "slug": "malaysia",
+      "countryCode": "MY",
+      "localeHint": "ms",
+      "seaPorts": true,
+      "audienceKeys": [
+        "distributor",
+        "dieCutting",
+        "electronics",
+        "converter"
+      ],
+      "name": {
+        "en": "Malaysia",
+        "zh": "马来西亚",
+        "vi": "Malaysia",
+        "th": "มาเลเซีย",
+        "id": "Malaysia",
+        "ms": "Malaysia",
+        "ar": "ماليزيا"
+      },
+      "lead": {
+        "en": "Malaysia protective film supplier",
+        "zh": "马来西亚保护膜供应商",
+        "vi": "nhà cung cấp màng bảo vệ tại Malaysia",
+        "th": "ผู้จัดจำหน่ายฟิล์มกันรอยในมาเลเซีย",
+        "id": "pemasok film pelindung Malaysia",
+        "ms": "pembekal filem pelindung Malaysia",
+        "ar": "مورد أفلام الحماية في ماليزيا"
+      },
+      "fact": {
+        "en": "The Malay edition shares the documented specification fields, the 60-second selector and the technical documentation center with all other locales. Standard-model delivery to major Southeast Asian ports is the only published window; custom terms, MOQ and pricing are confirmed in writing rather than asserted as catalog figures.",
+        "zh": "马来语版与其它语种共用已公开的参数字段、60 秒选型器与技术文档中心；仅对东南亚主要港口表述标准型号时效，定制条件、MOQ 与价格以书面确认，不作为目录固定数值宣称。",
+        "vi": "Phiên bản tiếng Malaysia dùng chung các trường thông số đã công bố, công cụ chọn màng 60 giây và trung tâm tài liệu kỹ thuật với mọi ngôn ngữ khác. Chỉ nêu khung vận chuyển model tiêu chuẩn tới các cảng chính Đông Nam Á; điều kiện tùy chỉnh, MOQ và giá được xác nhận bằng văn bản thay vì nêu như số liệu cố định trong danh mục.",
+        "th": "ฉบับภาษามาเลย์ใช้ช่องข้อมูลจำเพาะที่เผยแพร่ เครื่องมือเลือกฟิล์ม 60 วินาที และศูนย์เอกสารเทคนิคร่วมกับภาษาอื่นทุกภาษา มีเพียงกรอบส่งมอบรุ่นมาตรฐานถึงท่าเรือหลักในเอเชียตะวันออกเฉียงใต้ที่ระบุไว้ ส่วนเงื่อนไขสั่งทำ MOQ และราคายืนยันเป็นลายลักษณ์อักษร ไม่ประกาศเป็นตัวเลขคงที่ในแคตตาล็อก",
+        "id": "Edisi Melayu berbagi kolom spesifikasi terbitan, pemilih 60 detik, dan pusat dokumentasi teknis dengan semua lokal lain. Satu-satunya jendela yang dipublikasikan adalah pengiriman model standar ke pelabuhan utama Asia Tenggara; syarat kustom, MOQ, dan harga dikonfirmasi tertulis, bukan angka tetap katalog.",
+        "ms": "Versi Melayu berkongsi medan spesifikasi terbitan, pemilih 60 saat dan pusat dokumentasi teknikal dengan semua lokal lain. Satu-satunya tetingkap diterbitkan ialah penghantaran model standard ke pelabuhan utama Asia Tenggara; syarat tersuai, MOQ dan harga disahkan bertulis, bukan angka tetap katalog.",
+        "ar": "تتشارك النسخة الماليزية حقول المواصفات المنشورة وأداة الاختيار في 60 ثانية ومركز الوثائق التقنية مع سائر النسخ؛ والنافذة المنشورة الوحيدة هي تسليم الطرازات القياسية إلى الموانئ الرئيسية في جنوب شرق آسيا، وتُؤكَّد الشروط المخصصة والحد الأدنى والأسعار كتابةً لا كأرقام ثابتة في الكتالوج."
+      },
+      "terms": [
+        {
+          "term": "SurfaceProtectionFilm",
+          "derived": false
+        },
+        {
+          "term": "ProtectiveFilmSupplier",
+          "derived": false
+        },
+        {
+          "term": "IndustrialFilms",
+          "derived": false
+        },
+        {
+          "term": "ChinaSupplier",
+          "derived": false
+        },
+        {
+          "term": "CustomProtectiveFilm",
+          "derived": false
+        },
+        {
+          "term": "FreeSamples",
+          "derived": false
+        },
+        {
+          "term": "Malaysia protective film supplier",
+          "derived": true
+        },
+        {
+          "term": "pembekal filem pelindung Malaysia",
+          "derived": true
+        }
+      ]
+    },
+    {
+      "id": "ME",
+      "slug": "middle-east",
+      "countryCode": "",
+      "localeHint": "ar",
+      "seaPorts": false,
+      "audienceKeys": [
+        "distributor",
+        "aluminum",
+        "importer",
+        "converter"
+      ],
+      "name": {
+        "en": "Middle East & Gulf",
+        "zh": "中东与海湾地区",
+        "vi": "Trung Đông & Vùng Vịnh",
+        "th": "ตะวันออกกลาง & อ่าว",
+        "id": "Timur Tengah & Teluk",
+        "ms": "Timur Tengah & Teluk",
+        "ar": "الشرق الأوسط والخليج"
+      },
+      "lead": {
+        "en": "Middle East protective film importer",
+        "zh": "中东保护膜进口商",
+        "vi": "nhà nhập khẩu màng bảo vệ Trung Đông",
+        "th": "ผู้นำเข้าฟิล์มกันรอยตะวันออกกลาง",
+        "id": "importir film pelindung Timur Tengah",
+        "ms": "pengimport filem pelindung Timur Tengah",
+        "ar": "مستورد أفلام الحماية في الشرق الأوسط"
+      },
+      "fact": {
+        "en": "The Arabic edition serves Gulf and wider Middle East buyers with the same documented catalog and technical documentation center. This region is described as an export and import relationship rather than local manufacturing; no Southeast Asian port delivery window, local office, warehouse or agent name is claimed here.",
+        "zh": "阿拉伯语版面向海湾及更广泛中东买家，使用同一套已公开目录与技术文档中心；本区域描述的是出口与进口关系，而非本地制造，不表述东南亚港口时效，也不宣称本地办公室、仓库或代理名称。",
+        "vi": "Phiên bản tiếng Ả Rập phục vụ người mua vùng Vịnh và Trung Đông rộng hơn với cùng danh mục đã công bố và trung tâm tài liệu kỹ thuật. Khu vực này được mô tả là quan hệ xuất nhập khẩu thay vì sản xuất tại chỗ; không nêu khung giao hàng tới cảng Đông Nam Á, văn phòng, kho hay tên đại lý địa phương.",
+        "th": "ฉบับภาษาอาหรับรองรับผู้ซื้อในอ่าวและตะวันออกกลางในวงกว้างด้วยแคตตาล็อกและศูนย์เอกสารเทคนิคชุดเดียวกัน ภูมิภาคนี้ถูกอธิบายว่าเป็นความสัมพันธ์ด้านส่งออกและนำเข้า ไม่ใช่การผลิตในพื้นที่ จึงไม่ระบุกรอบส่งมอบท่าเรือเอเชียตะวันออกเฉียงใต้ สำนักงาน คลังสินค้า หรือชื่อตัวแทนในพื้นที่",
+        "id": "Edisi Arab melayani pembeli Teluk dan Timur Tengah yang lebih luas dengan katalog terdokumentasi dan pusat dokumentasi teknis yang sama. Kawasan ini dijelaskan sebagai hubungan ekspor-impor, bukan manufaktur lokal; tidak disebut jendela pengiriman pelabuhan Asia Tenggara, kantor, gudang, atau nama agen lokal.",
+        "ms": "Versi Arab melayani pembeli Teluk dan Timur Tengah lebih luas dengan katalog berdokumen dan pusat dokumentasi teknikal yang sama. Rantau ini digambarkan sebagai hubungan eksport-import, bukan pembuatan tempatan; tiada tetingkap penghantaran pelabuhan Asia Tenggara, pejabat, gudang atau nama ejen tempatan dinyatakan.",
+        "ar": "تخدم النسخة العربية مشتري الخليج والشرق الأوسط الأوسع بالكتالوج الموثق ومركز الوثائق التقنية نفسيهما؛ وتُوصف هذه المنطقة كعلاقة تصدير واستيراد لا كتصنيع محلي، ولا يُذكر هنا نافذة تسليم إلى موانئ جنوب شرق آسيا ولا مكتب أو مستودع أو اسم وكيل محلي."
+      },
+      "terms": [
+        {
+          "term": "ProtectiveFilmImporter",
+          "derived": false
+        },
+        {
+          "term": "ProtectiveFilmExporter",
+          "derived": false
+        },
+        {
+          "term": "ChinaExporter",
+          "derived": false
+        },
+        {
+          "term": "GlobalSourcing",
+          "derived": false
+        },
+        {
+          "term": "AluminumProfileProtectiveFilm",
+          "derived": false
+        },
+        {
+          "term": "CurtainWall",
+          "derived": false
+        },
+        {
+          "term": "FacadeEngineering",
+          "derived": false
+        },
+        {
+          "term": "ChinaTradingCompany",
+          "derived": false
+        },
+        {
+          "term": "Middle East protective film importer",
+          "derived": true
+        },
+        {
+          "term": "مستورد أفلام حماية من الصين",
+          "derived": true
+        }
+      ]
+    }
+  ]
+}

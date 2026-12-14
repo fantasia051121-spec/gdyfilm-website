@@ -296,12 +296,14 @@
     "title": "Kualiti & Teknologi",
     "subtitle": "Bagaimana kami mengawal setiap gulungan — pensijilan, peralatan, proses pemeriksaan dan keupayaan R&D.",
     "certsTitle": "Pensijilan & Kelayakan",
-    "certsIntro": "Sistem pengurusan kami diperakui mengikut piawaian antarabangsa. Dokumen sijil sedang dimuat naik dan boleh diminta pada bila-bila masa.",
+    "certsIntro": "Sistem pengurusan kami diperakui mengikut piawaian antarabangsa. Sijil ISO 9001 boleh dilihat dan dimuat turun di bawah; sijil dan laporan ujian lain ditambah semasa dikeluarkan.",
     "certs": [
       {
         "name": "ISO 9001 Pengurusan Kualiti",
-        "desc": "Sistem pengurusan kualiti diperakui merangkumi aliran kerja pengeluaran dan pemeriksaan.",
-        "note": "Ruang muat naik gambar sijil"
+        "desc": "Sijil sistem pengurusan kualiti GB/T 19001-2016 / ISO 9001:2015 meliputi pengeluaran filem pelindung dan filem plastik. Sah sehingga 2027-09-09.",
+        "note": "Ruang muat naik gambar sijil",
+        "image": "/images/certificates/iso9001-2026.jpg",
+        "pdf": "/downloads/iso9001-2026-certificate.pdf"
       },
       {
         "name": "ISO 14001 Pengurusan Alam Sekitar",
@@ -368,7 +370,8 @@
     ],
     "ctaTitle": "Perlukan Data Ujian untuk Bahan Anda?",
     "ctaDesc": "Beritahu kami substrat dan keadaan proses anda — kami boleh mengesyorkan model dan menyediakan sampel atau laporan ujian.",
-    "ctaButton": "Hubungi Kami"
+    "ctaButton": "Hubungi Kami",
+    "certDownload": "Lihat / muat turun sijil (PDF)"
   },
   "freeSample": {
     "metaTitle": "Sampel Percuma | GDY",

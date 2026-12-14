@@ -296,12 +296,14 @@
     "title": "Quality & Technology",
     "subtitle": "How we control every roll — certifications, equipment, inspection process and R&D capability.",
     "certsTitle": "Certifications & Qualifications",
-    "certsIntro": "Our management systems are certified to international standards. Certificate documents are being uploaded and can be provided upon request.",
+    "certsIntro": "Our management systems are certified to international standards. The ISO 9001 certificate is available to view and download below; other certificates and test reports are added as they are issued.",
     "certs": [
       {
         "name": "ISO 9001 Quality Management",
-        "desc": "Certified quality management system covering production and inspection workflows.",
-        "note": "Certificate image placeholder"
+        "desc": "GB/T 19001-2016 / ISO 9001:2015 quality management system certificate covering the production of protective and plastic films. Valid until 2027-09-09.",
+        "note": "Certificate image placeholder",
+        "image": "/images/certificates/iso9001-2026.jpg",
+        "pdf": "/downloads/iso9001-2026-certificate.pdf"
       },
       {
         "name": "ISO 14001 Environmental Management",
@@ -368,7 +370,8 @@
     ],
     "ctaTitle": "Need Test Data for Your Material?",
     "ctaDesc": "Tell us your substrate and process conditions — we can recommend a model and provide samples or test reports.",
-    "ctaButton": "Contact Us"
+    "ctaButton": "Contact Us",
+    "certDownload": "View / download certificate (PDF)"
   },
   "freeSample": {
     "metaTitle": "Free Protective Film Samples | GDY",

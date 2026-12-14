@@ -296,12 +296,14 @@
     "title": "Chất lượng & Công nghệ",
     "subtitle": "Cách chúng tôi kiểm soát từng cuộn màng — chứng nhận, thiết bị, quy trình kiểm tra và năng lực R&D.",
     "certsTitle": "Chứng nhận & Năng lực",
-    "certsIntro": "Hệ thống quản lý của chúng tôi đã đạt chứng nhận tiêu chuẩn quốc tế. Giấy chứng nhận đang được cập nhật và có thể cung cấp theo yêu cầu.",
+    "certsIntro": "Hệ thống quản lý của chúng tôi đạt chứng nhận theo tiêu chuẩn quốc tế. Có thể xem và tải chứng chỉ ISO 9001 bên dưới; các chứng chỉ và báo cáo thử nghiệm khác được bổ sung khi phát hành.",
     "certs": [
       {
         "name": "ISO 9001 Quản lý chất lượng",
-        "desc": "Hệ thống quản lý chất lượng được chứng nhận bao phủ quy trình sản xuất và kiểm tra.",
-        "note": "Khu vực tải ảnh chứng chỉ"
+        "desc": "Chứng nhận hệ thống quản lý chất lượng GB/T 19001-2016 / ISO 9001:2015 cho sản xuất màng bảo vệ và màng nhựa. Có hiệu lực đến 2027-09-09.",
+        "note": "Khu vực tải ảnh chứng chỉ",
+        "image": "/images/certificates/iso9001-2026.jpg",
+        "pdf": "/downloads/iso9001-2026-certificate.pdf"
       },
       {
         "name": "ISO 14001 Quản lý môi trường",
@@ -368,7 +370,8 @@
     ],
     "ctaTitle": "Cần dữ liệu kiểm nghiệm cho vật liệu của bạn?",
     "ctaDesc": "Cho chúng tôi biết loại nền và điều kiện công nghệ — chúng tôi sẽ đề xuất model và cung cấp mẫu hoặc báo cáo kiểm nghiệm.",
-    "ctaButton": "Liên hệ"
+    "ctaButton": "Liên hệ",
+    "certDownload": "Xem / tải chứng chỉ (PDF)"
   },
   "freeSample": {
     "metaTitle": "Mẫu thử miễn phí | GDY",

@@ -63,7 +63,12 @@ export function organizationJsonLd() {
       "surface protection",
     ],
     hasCredential: [
-      "ISO 9001",
+      {
+        "@type": "EducationalOccupationalCredential",
+        credentialCategory: "ISO 9001:2015 / GB/T 19001-2016 Quality Management System",
+        url: `${SITE_URL}/downloads/iso9001-2026-certificate.pdf`,
+      },
+      "ISO 14001",
       "ISO 14001",
       "SGS tested",
       "RoHS compliant",

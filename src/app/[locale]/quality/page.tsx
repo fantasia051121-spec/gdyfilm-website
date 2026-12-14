@@ -5,6 +5,7 @@ import CtaSection from "@/components/CtaSection";
 import { asset } from "@/lib/asset";
 import { slaDict } from "@/lib/sla-i18n";
 import { pageAlternates } from "@/lib/seo";
+import { getImageAlt } from "@/lib/seo-meta";
 import {
   ArrowRight,
   Award,
@@ -35,7 +36,13 @@ export default async function QualityPage({
   const t = await getTranslations("quality");
   const sla = slaDict(locale);
 
-  const certs = t.raw("certs") as { name: string; desc: string; note: string }[];
+  const certs = t.raw("certs") as {
+    name: string;
+    desc: string;
+    note: string;
+    image?: string;
+    pdf?: string;
+  }[];
   const equipment = t.raw("equipment") as { name: string; desc: string }[];
   const steps = t.raw("steps") as { title: string; desc: string }[];
   const rdPoints = t.raw("rdPoints") as string[];
@@ -68,10 +75,28 @@ export default async function QualityPage({
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {certs.map((c) => (
                 <div key={c.name} className="glass rounded-2xl p-6">
-                  {/* 证书图片占位槽：后续在后台/代码中替换为真实证书图 */}
-                  <div className="flex h-36 items-center justify-center rounded-xl border-2 border-dashed border-ink/15 bg-ink/[0.03] text-xs text-muted">
-                    {c.note}
-                  </div>
+                  {/* 证书图与 PDF 由后台 quality 命名空间的 image / pdf 字段驱动；
+                      未配置的证书保留虚线占位槽，不伪造文件 */}
+                  {c.image ? (
+                    <a
+                      href={asset(c.pdf || c.image)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group block overflow-hidden rounded-xl border border-ink/10 bg-white"
+                    >
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={asset(c.image)}
+                        alt={getImageAlt(c.image, locale, c.name)}
+                        loading="lazy"
+                        className="h-56 w-full object-contain object-top transition group-hover:scale-[1.02]"
+                      />
+                    </a>
+                  ) : (
+                    <div className="flex h-56 items-center justify-center rounded-xl border-2 border-dashed border-ink/15 bg-ink/[0.03] text-xs text-muted">
+                      {c.note}
+                    </div>
+                  )}
                   <div className="mt-4 flex items-start gap-2">
                     <BadgeCheck className="mt-0.5 h-5 w-5 shrink-0 text-brand-2" />
                     <div>
@@ -81,6 +106,17 @@ export default async function QualityPage({
                       </p>
                     </div>
                   </div>
+                  {c.pdf && (
+                    <a
+                      href={asset(c.pdf)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-4 inline-flex items-center gap-2 rounded-lg border border-ink/15 bg-white/70 px-3 py-2 text-xs font-semibold text-ink transition hover:border-brand/40 hover:text-brand"
+                    >
+                      <ArrowRight className="h-3.5 w-3.5 rtl:rotate-180" />
+                      {t("certDownload")}
+                    </a>
+                  )}
                 </div>
               ))}
             </div>

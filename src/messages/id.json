@@ -296,12 +296,14 @@
     "title": "Kualitas & Teknologi",
     "subtitle": "Bagaimana kami mengontrol setiap roll — sertifikasi, peralatan, proses inspeksi, dan kemampuan R&D.",
     "certsTitle": "Sertifikasi & Kualifikasi",
-    "certsIntro": "Sistem manajemen kami tersertifikasi standar internasional. Dokumen sertifikat sedang diunggah dan dapat diminta kapan saja.",
+    "certsIntro": "Sistem manajemen kami tersertifikasi sesuai standar internasional. Sertifikat ISO 9001 dapat dilihat dan diunduh di bawah; sertifikat dan laporan uji lainnya ditambahkan saat diterbitkan.",
     "certs": [
       {
         "name": "ISO 9001 Manajemen Mutu",
-        "desc": "Sistem manajemen mutu tersertifikasi yang mencakup alur produksi dan inspeksi.",
-        "note": "Area unggah gambar sertifikat"
+        "desc": "Sertifikat sistem manajemen mutu GB/T 19001-2016 / ISO 9001:2015 untuk produksi film pelindung dan film plastik. Berlaku hingga 2027-09-09.",
+        "note": "Area unggah gambar sertifikat",
+        "image": "/images/certificates/iso9001-2026.jpg",
+        "pdf": "/downloads/iso9001-2026-certificate.pdf"
       },
       {
         "name": "ISO 14001 Manajemen Lingkungan",
@@ -368,7 +370,8 @@
     ],
     "ctaTitle": "Butuh Data Uji untuk Material Anda?",
     "ctaDesc": "Beritahu kami substrat dan kondisi proses Anda — kami dapat merekomendasikan model dan menyediakan sampel atau laporan uji.",
-    "ctaButton": "Hubungi Kami"
+    "ctaButton": "Hubungi Kami",
+    "certDownload": "Lihat / unduh sertifikat (PDF)"
   },
   "freeSample": {
     "metaTitle": "Sampel Gratis | GDY",

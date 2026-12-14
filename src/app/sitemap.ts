@@ -5,6 +5,7 @@ import { getProductSeries } from "@/lib/products";
 import { getIndustryIds } from "@/lib/industries";
 import { getNewsSlugs } from "@/lib/news";
 import { getDocSlugs } from "@/lib/docs";
+import { getTopicSlugs } from "@/lib/geo-topics";
 
 const SITE_URL = "https://www.gdyfilm.com";
 
@@ -16,6 +17,7 @@ const STATIC_PATHS = [
   "/cases",
   "/selector",
   "/docs",
+  "/topics",
   "/quality",
   "/news",
   "/faq",
@@ -69,6 +71,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 技术文档 / 方案 / 案例 / 白皮书详情页（技术权威站核心内容层）
   for (const slug of getDocSlugs()) {
     push(`/docs/${slug}`, 0.7, "monthly");
+  }
+
+  // GEO 关键词主题落地页（12 组术语，7 语种）
+  for (const slug of getTopicSlugs()) {
+    push(`/topics/${slug}`, 0.7, "monthly");
   }
 
   return entries;

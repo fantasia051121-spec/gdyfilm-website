@@ -373,11 +373,12 @@ function UrlManager({ api, pw }: { api: ReturnType<typeof useApi>; pw: string })
 function Rankings({ api, pw }: { api: ReturnType<typeof useApi>; pw: string }) {
   const [d, setD] = useState<any>(null);
   const [kw, setKw] = useState<any>(null);
+  const [geo, setGeo] = useState<any>(null);
   const [s, setS] = useState<Status>({ kind: "idle", msg: "" });
   useEffect(() => {
     if (!pw) return;
     setS({ kind: "loading", msg: "读取关键词分组与 GSC 数据…" });
-    Promise.all([api("keywords"), api("rankings")]).then(([k, r]) => { setKw(k.data); setD(r); setS({ kind: "idle", msg: "" }); }).catch((e) => setS({ kind: "error", msg: e.message }));
+    Promise.all([api("keywords"), api("rankings"), api("geo")]).then(([k, r, g]) => { setKw(k.data); setD(r); setGeo(g); setS({ kind: "idle", msg: "" }); }).catch((e) => setS({ kind: "error", msg: e.message }));
   }, [api, pw]);
   if (!pw) return <p className="text-sm text-slate-500">请先输入后台密码。</p>;
   return (
@@ -385,6 +386,13 @@ function Rankings({ api, pw }: { api: ReturnType<typeof useApi>; pw: string }) {
       <div className="rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs leading-relaxed text-slate-600">
         position 来自 GSC 搜索效果报告的 <strong>28 天平均排名</strong>（官方口径，非实时精确名次），受地域、设备、个性化与搜索波动影响。「进入前 10」作为阶段性努力目标，不作绝对保证。
       </div>
+      {geo?.keywords?.stats && (
+        <div className="rounded-xl border border-blue-200 bg-blue-50 p-3 text-xs leading-relaxed text-blue-800">
+          <strong>GEO 关键词收录：</strong>原始 {geo.keywords.stats.rawTokens} 个标签 → 去重 {geo.keywords.stats.unique} 个唯一词（重复 {geo.keywords.stats.duplicates} 个），分 {geo.topics?.topics?.length || 0} 组；
+          语种分布 EN {geo.keywords.stats.byLang?.en || 0} / TH {geo.keywords.stats.byLang?.th || 0} / VI {geo.keywords.stats.byLang?.vi || 0}。
+          每组对应一个 <code>/topics/[slug]</code> 落地页（7 语种、TechArticle 结构化数据、术语索引、内链），词表不堆进正文。
+        </div>
+      )}
       {d && !d.configured && <div className="rounded-xl border border-amber-200 bg-amber-50 p-3 text-xs text-amber-800">{d.hint}</div>}
       <section>
         <h3 className="mb-2 text-sm font-semibold text-slate-700">关键词分组方案（{kw?.groups?.length || 0} 组）</h3>

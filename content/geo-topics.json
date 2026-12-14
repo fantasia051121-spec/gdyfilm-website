@@ -1,0 +1,655 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-08",
+  "note": "12 个 GEO 关键词主题落地页。name/lead/fact 为 7 语种；正文段落与 SEO 标题由 src/lib/geo-topics.ts 的模板拼装，避免把词表堆进正文。",
+  "locales": [
+    "en",
+    "zh",
+    "vi",
+    "th",
+    "id",
+    "ms",
+    "ar"
+  ],
+  "topics": [
+    {
+      "id": "A",
+      "slug": "pe-protective-film-constructions",
+      "priority": "P0",
+      "intent": "品类与工艺认知",
+      "name": {
+        "en": "PE Protective Film & Constructions",
+        "zh": "PE 保护膜与工艺类型",
+        "vi": "Màng bảo vệ PE và cấu trúc",
+        "th": "ฟิล์มกันรอย PE และโครงสร้าง",
+        "id": "Film Pelindung PE & Konstruksi",
+        "ms": "Filem Pelindung PE & Struktur",
+        "ar": "أفلام الحماية PE وتراكيبها"
+      },
+      "lead": {
+        "en": "PE self-adhesive protective film",
+        "zh": "PE 自粘保护膜",
+        "vi": "màng PE tự dính",
+        "th": "ฟิล์ม PE แบบยึดติดเอง",
+        "id": "film PE self-adhesive",
+        "ms": "filem PE pelekat sendiri",
+        "ar": "فيلم حماية PE ذاتي اللصق"
+      },
+      "fact": {
+        "en": "Self-adhesive, co-extruded (adhesive-free) and non-coated constructions are all documented in our catalog by substrate, thickness and peel force rather than by marketing name.",
+        "zh": "自粘型、共挤无胶型与非涂布型结构，在产品目录中均按适用基材、厚度与剥离力逐型号记录，而非只给营销名称。",
+        "vi": "Cấu trúc tự dính, co-extruded không keo và không phủ lớp đều được ghi trong danh mục theo vật liệu nền, độ dày và lực bóc cho từng model.",
+        "th": "โครงสร้างแบบกาวในตัว แบบ co-extruded ไม่ใช้กาว และแบบไม่เคลือบ จะถูกระบุในแคตตาล็อกตามวัสดุรองรับ ความหนา และแรงลอกของแต่ละรุ่น",
+        "id": "Konstruksi self-adhesive, co-extruded tanpa perekat, dan non-coated didokumentasikan per model menurut substrat, ketebalan, dan daya kupas.",
+        "ms": "Struktur pelekat sendiri, co-extruded tanpa pelekat dan bukan bersalut didokumenkan setiap model mengikut substrat, ketebalan dan daya kupas.",
+        "ar": "تُوثَّق التراكيب ذاتية اللصق والمبثوقة معاً الخالية من اللاصق وغير المطلية لكل طراز حسب الركيزة والسُمك وقوة التقشير."
+      },
+      "landing": "/topics/pe-protective-film-constructions",
+      "related": [
+        "/products",
+        "/selector",
+        "/docs"
+      ],
+      "terms": [
+        "#PESelfAdhesiveProtectiveFilm",
+        "#PESelfAdhesiveFilm",
+        "#PEProtectiveFilm",
+        "#PESurfaceProtectionFilm",
+        "#SelfAdhesiveProtectiveFilm",
+        "#SurfaceProtectionFilm",
+        "#IndustrialProtectiveFilm",
+        "#CoExtrudedProtectiveFilm",
+        "#NonCoatedProtectiveFilm",
+        "#AdhesiveFreeProtectiveFilm",
+        "#ProtectiveFilm",
+        "#TemporarySurfaceProtection",
+        "#BluePEProtectiveFilm",
+        "#BlackAndWhiteProtectiveFilm",
+        "#BlackWhitePEFilm"
+      ],
+      "termCount": 15
+    },
+    {
+      "id": "B",
+      "slug": "protective-film-properties",
+      "priority": "P0",
+      "intent": "性能与外观筛选",
+      "name": {
+        "en": "Film Properties: Tack, Clarity & Residue",
+        "zh": "膜性能：粘力、透明度与残胶",
+        "vi": "Thuộc tính màng: độ dính, độ trong & cặn keo",
+        "th": "สมบัติฟิล์ม: แรงยึดติด ความใส และคราบกาว",
+        "id": "Sifat Film: Daya Rekat, Kejernihan & Residu",
+        "ms": "Sifat Filem: Daya Lekatan, Kejernihan & Sisa",
+        "ar": "خصائص الفيلم: الالتصاق والشفافية والبقايا"
+      },
+      "lead": {
+        "en": "blue protective film / residue-free protective film",
+        "zh": "蓝膜／无残胶保护膜",
+        "vi": "màng xanh / màng không để lại cặn keo",
+        "th": "ฟิล์มสีน้ำเงิน / ฟิล์มไม่ทิ้งคราบกาว",
+        "id": "film biru / film bebas residu",
+        "ms": "filem biru / filem bebas sisa",
+        "ar": "فيلم أزرق / فيلم دون بقايا"
+      },
+      "fact": {
+        "en": "Colour, tack level, transparency, anti-scratch and easy-peel behaviour are selection dimensions in the 60-second selector, not unqualified promises; verify them on your own substrate with the blank sample test record.",
+        "zh": "颜色、粘力档位、透明度、防刮与易剥离表现是 60 秒选型器的筛选维度，不是无条件承诺；请用空白样品测试记录表在自有基材上核验。",
+        "vi": "Màu sắc, mức lực bóc, độ trong, chống trầy và dễ bóc là tiêu chí lọc trong công cụ 60 giây, không phải cam kết vô điều kiện; hãy kiểm chứng bằng bản ghi thử mẫu.",
+        "th": "สี ระดับแรงยึดติด ความใส การกันขีดข่วน และการลอกง่ายเป็นมิติการคัดกรองในเครื่องมือ 60 วินาที ไม่ใช่คำรับรองไร้เงื่อนไข ให้ตรวจสอบด้วยแบบบันทึกทดสอบตัวอย่าง",
+        "id": "Warna, tingkat daya rekat, kejernihan, anti-gores dan mudah dikupas adalah dimensi penyaringan pada pemilih 60 detik, bukan janji tanpa syarat; verifikasi dengan catatan uji sampel.",
+        "ms": "Warna, tahap daya lekatan, kejernihan, anti-calar dan mudah dikupas ialah dimensi penapisan dalam pemilih 60 saat, bukan janji tanpa syarat; sahkan dengan rekod ujian sampel.",
+        "ar": "اللون ومستوى الالتصاق والشفافية ومقاومة الخدش وسهولة التقشير أبعاد تصفية في أداة الاختيار لا وعوداً مطلقة؛ تحقق منها بسجل اختبار العينات."
+      },
+      "landing": "/topics/protective-film-properties",
+      "related": [
+        "/selector",
+        "/quality",
+        "/docs"
+      ],
+      "terms": [
+        "#TransparentProtectiveFilm",
+        "#BlueProtectiveFilm",
+        "#LowTackProtectiveFilm",
+        "#HighTransparencyFilm",
+        "#AntiScratchFilm",
+        "#ScratchProtectionFilm",
+        "#ResidueFreeProtectiveFilm",
+        "#EasyPeelProtectiveFilm",
+        "#AntiStaticProtectiveFilm",
+        "#HighGlossSurfaceProtection",
+        "#ScratchProtection",
+        "#MetalProtection"
+      ],
+      "termCount": 12
+    },
+    {
+      "id": "C",
+      "slug": "plastic-electronics-appliance-film",
+      "priority": "P0",
+      "intent": "塑料、注塑、家电与电子场景",
+      "name": {
+        "en": "Plastic, Injection Moulding & Appliance Panels",
+        "zh": "塑料、注塑与家电面板",
+        "vi": "Nhựa, ép nhựa & tấm thiết bị gia dụng",
+        "th": "พลาสติก ฉีดพลาสติก และแผงเครื่องใช้ไฟฟ้า",
+        "id": "Plastik, Injection Molding & Panel Peralatan",
+        "ms": "Plastik, Pengacuan Suntikan & Panel Perkakas",
+        "ar": "البلاستيك وحقن القوالب وألواح الأجهزة"
+      },
+      "lead": {
+        "en": "home appliance protective film / die cutting",
+        "zh": "家电保护膜／模切",
+        "vi": "màng bảo vệ đồ gia dụng / bế khuôn",
+        "th": "ฟิล์มกันรอยเครื่องใช้ไฟฟ้า / ไดคัท",
+        "id": "film pelindung peralatan / die cutting",
+        "ms": "filem pelindung perkakas / die cutting",
+        "ar": "فيلم حماية الأجهزة / القص بالقالب"
+      },
+      "fact": {
+        "en": "ABS, PC, PMMA and acrylic parts, injection-moulded components, IMD/IML panels, membrane switches and die-cut parts all appear as substrate and process axes in the selector; appliance panel protection is one of the most common shortlist paths.",
+        "zh": "ABS、PC、PMMA、亚克力件、注塑件、IMD/IML 面板、薄膜开关与模切件，都是选型器里的基材与工艺维度；家电面板保护是最常见的候选路径之一。",
+        "vi": "Chi tiết ABS, PC, PMMA, acrylic, linh kiện ép nhựa, tấm IMD/IML, công tắc màng và chi tiết bế khuôn đều là trục vật liệu và quy trình trong công cụ chọn màng; bảo vệ tấm thiết bị gia dụng là đường dẫn phổ biến.",
+        "th": "ชิ้นส่วน ABS PC PMMA อะคริลิก ชิ้นงานฉีด แผง IMD/IML สวิตช์เมมเบรน และชิ้นงานไดคัท ล้วนเป็นแกนวัสดุและกระบวนการในเครื่องมือเลือกฟิล์ม โดยการป้องกันแผงเครื่องใช้ไฟฟ้าเป็นเส้นทางที่พบบ่อย",
+        "id": "Komponen ABS, PC, PMMA, akrilik, bagian injection molding, panel IMD/IML, membrane switch dan hasil die cutting merupakan sumbu substrat dan proses pada pemilih; proteksi panel peralatan termasuk jalur tersering.",
+        "ms": "Bahagian ABS, PC, PMMA, akrilik, komponen acuan suntikan, panel IMD/IML, suis membran dan hasil die cutting ialah paksi substrat dan proses dalam pemilih; perlindungan panel perkakas antara laluan lazim.",
+        "ar": "تظهر قطع ABS وPC وPMMA والأكريليك والمصبوبة بالحقن وألواح IMD/IML ومفاتيح الغشاء وأجزاء القص بالقالب كمحاور ركيزة وعملية في أداة الاختيار، وحماية ألواح الأجهزة من أكثر المسارات تكراراً."
+      },
+      "landing": "/topics/plastic-electronics-appliance-film",
+      "related": [
+        "/selector",
+        "/cases",
+        "/free-sample"
+      ],
+      "terms": [
+        "#PlasticSurfaceProtection",
+        "#PlasticProtectiveFilm",
+        "#ABSProtectiveFilm",
+        "#PCProtectiveFilm",
+        "#PMMAProtectiveFilm",
+        "#AcrylicProtectiveFilm",
+        "#InjectionMolding",
+        "#InjectionMoldedParts",
+        "#PlasticInjectionMolding",
+        "#PlasticComponents",
+        "#HomeApplianceProtectiveFilm",
+        "#HomeAppliances",
+        "#HomeApplianceManufacturing",
+        "#AppliancePanelProtection",
+        "#SmallAppliances",
+        "#RefrigeratorProtection",
+        "#WashingMachinePanel",
+        "#AirConditionerPanel",
+        "#ControlPanelProtection",
+        "#IMD",
+        "#IML",
+        "#MembraneSwitch",
+        "#ConsumerElectronics",
+        "#ElectronicComponents",
+        "#AutomotiveInterior",
+        "#DieCutting"
+      ],
+      "termCount": 26
+    },
+    {
+      "id": "D",
+      "slug": "aluminum-profile-metal-protection",
+      "priority": "P0",
+      "intent": "铝型材、金属与建材场景",
+      "name": {
+        "en": "Aluminium Profiles, Metal & Facade Protection",
+        "zh": "铝型材、金属与幕墙保护",
+        "vi": "Nhôm định hình, kim loại & mặt dựng",
+        "th": "อลูมิเนียมโปรไฟล์ โลหะ และผนังอาคาร",
+        "id": "Profil Aluminium, Logam & Fasad",
+        "ms": "Profil Aluminium, Logam & Fasad",
+        "ar": "مقاطع الألومنيوم والمعادن والواجهات"
+      },
+      "lead": {
+        "en": "aluminum profile protective film",
+        "zh": "铝型材保护膜",
+        "vi": "màng bảo vệ nhôm định hình",
+        "th": "ฟิล์มกันรอยอลูมิเนียมโปรไฟล์",
+        "id": "film pelindung profil aluminium",
+        "ms": "filem pelindung profil aluminium",
+        "ar": "فيلم حماية مقاطع الألومنيوم"
+      },
+      "fact": {
+        "en": "Extruded and anodized or powder-coated profiles, window and door frames, curtain wall and facade fabrication are grouped here; surface finish and dwell time change the acceptable adhesion window, so the selector asks for both.",
+        "zh": "挤压型材、阳极氧化／粉末喷涂面、门窗框、幕墙与外墙加工归入本组；表面状态与存放时长会改变可接受的粘力区间，因此选型器会同时询问这两项。",
+        "vi": "Nhôm đùn, bề mặt anod hóa hoặc sơn bột, khung cửa, vách dựng và gia công mặt dựng thuộc nhóm này; độ bóng bề mặt và thời gian lưu làm thay đổi vùng lực bóc chấp nhận được nên công cụ chọn màng hỏi cả hai.",
+        "th": "โปรไฟล์รีดขึ้นรูป ผิวอโนไดซ์หรือพ่นสีฝุ่น กรอบประตูหน้าต่าง ผนัง curtain wall และงาน facade อยู่ในกลุ่มนี้ สภาพผิวและระยะเวลาแปะเปลี่ยนช่วงแรงยึดติดที่ยอมรับได้ จึงถูกถามในเครื่องมือเลือกฟิล์ม",
+        "id": "Profil ekstrusi, permukaan anodized atau powder-coated, kusen jendela/pintu, curtain wall dan fabrikasi fasad masuk kelompok ini; finishing dan waktu rekat mengubah rentang daya rekat, keduanya ditanyakan pemilih.",
+        "ms": "Profil tersemperit, permukaan anodized atau bersalut serbuk, bingkai tingkap/pintu, dinding tirai dan fabrikasi fasad dalam kumpulan ini; kemasan dan tempoh lekatan mengubah julat daya lekatan, kedua-duanya ditanya pemilih.",
+        "ar": "تُجمَّع المقاطع المبثوقة والأسطح المؤكسدة أو المطلية بالمسحوق وإطارات النوافذ والأبواب والجدران الستائرية والواجهات هنا؛ تشطيب السطح ومدة الالتصاق يغيران نطاق الالتصاق المقبول ولذا تسأل عنهما أداة الاختيار."
+      },
+      "landing": "/topics/aluminum-profile-metal-protection",
+      "related": [
+        "/selector",
+        "/cases",
+        "/free-sample"
+      ],
+      "terms": [
+        "#AluminumProtectiveFilm",
+        "#AluminiumProtectiveFilm",
+        "#AluminumProfileProtectiveFilm",
+        "#AluminiumProfileProtection",
+        "#AluminumExtrusion",
+        "#AluminiumExtrusion",
+        "#AluminumProfiles",
+        "#AluminiumProfiles",
+        "#AluminumSurfaceProtection",
+        "#PowderCoating",
+        "#AnodizedAluminum",
+        "#AluminumWindows",
+        "#AluminumDoors",
+        "#WindowFrames",
+        "#CurtainWall",
+        "#FacadeEngineering",
+        "#BuildingMaterials",
+        "#ConstructionMaterials",
+        "#AluminumIndustry",
+        "#MetalFabrication"
+      ],
+      "termCount": 20
+    },
+    {
+      "id": "E",
+      "slug": "protective-film-supplier-identity",
+      "priority": "P1",
+      "intent": "供应商身份与合作筛选",
+      "name": {
+        "en": "Manufacturer, Supplier, Distributor & Dealer",
+        "zh": "厂家、供应商、经销与代理",
+        "vi": "Nhà sản xuất, nhà cung cấp & đại lý",
+        "th": "ผู้ผลิต ผู้จัดจำหน่าย ตัวแทนจำหน่าย",
+        "id": "Produsen, Pemasok, Distributor & Dealer",
+        "ms": "Pengilang, Pembekal, Pengedar & Peniaga",
+        "ar": "الشركة المصنعة والمورد والموزع والوكيل"
+      },
+      "lead": {
+        "en": "protective film manufacturer / distributor",
+        "zh": "保护膜厂家／经销商",
+        "vi": "nhà sản xuất / nhà phân phối màng bảo vệ",
+        "th": "ผู้ผลิต / ผู้จัดจำหน่ายฟิล์มกันรอย",
+        "id": "produsen / distributor film pelindung",
+        "ms": "pengilang / pengedar filem pelindung",
+        "ar": "مُصنِّع / موزع أفلام الحماية"
+      },
+      "fact": {
+        "en": "The channel types this site is built to serve include industrial protective film distributors, electronic die-cutting houses and home appliance panel suppliers, particularly local firms already selling PE or PET protective film; long-term supply and agency arrangements can be discussed from the published model data.",
+        "zh": "本站面向的渠道类型包括工业保护膜经销商、电子模切厂与家电面板配套厂，尤其是当地已在销售 PE／PET 保护膜的企业；可基于已公开的型号数据讨论长期供货与代理合作。",
+        "vi": "Các loại kênh trang web hướng tới gồm nhà phân phối màng bảo vệ công nghiệp, xưởng bế khuôn điện tử và nhà cung cấp tấm thiết bị gia dụng, đặc biệt doanh nghiệp địa phương đang bán màng PE hoặc PET; có thể trao đổi hợp tác cung ứng dài hạn và đại lý từ dữ liệu model đã công bố.",
+        "th": "ประเภทช่องทางที่เว็บไซต์รองรับได้แก่ ผู้จัดจำหน่ายฟิล์มกันรอยอุตสาหกรรม โรงงานไดคัทอิเล็กทรอนิกส์ และผู้ผลิตแผงเครื่องใช้ไฟฟ้า โดยเฉพาะบริษัทท้องถิ่นที่จำหน่ายฟิล์ม PE หรือ PET อยู่แล้ว สามารถหารือความร่วมมือจัดส่งระยะยาวและตัวแทนจำหน่ายจากข้อมูลรุ่นที่เผยแพร่",
+        "id": "Jenis kanal yang dilayani situs ini mencakup distributor film pelindung industri, rumah die cutting elektronik, dan pemasok panel peralatan rumah tangga, terutama perusahaan lokal yang sudah menjual film PE atau PET; kerja sama pasokan jangka panjang dan agen dapat dibahas dari data model terbitan.",
+        "ms": "Jenis saluran yang disasarkan termasuk pengedar filem pelindung industri, rumah die cutting elektronik dan pembekal panel perkakas, khususnya syarikat tempatan yang sudah menjual filem PE atau PET; kerjasama bekalan jangka panjang dan agensi boleh dibincangkan berdasarkan data model terbitan.",
+        "ar": "تشمل أنواع القنوات التي يخدمها الموقع موزعي أفلام الحماية الصناعية وورش القص بالقالب الإلكترونية وموردي ألواح الأجهزة، خصوصاً الشركات المحلية التي تبيع أفلام PE أو PET بالفعل؛ ويمكن بحث التوريد طويل الأمد والوكالة استناداً إلى بيانات الطرازات المنشورة."
+      },
+      "landing": "/topics/protective-film-supplier-identity",
+      "related": [
+        "/about",
+        "/contact",
+        "/free-sample"
+      ],
+      "terms": [
+        "#ProtectiveFilmManufacturer",
+        "#ProtectiveFilmFactory",
+        "#ProtectiveFilmSupplier",
+        "#ProtectiveFilmCompany",
+        "#ProtectiveFilmWholesaler",
+        "#ProtectiveFilmDistributor",
+        "#ProtectiveFilmExporter",
+        "#ProtectiveFilmImporter",
+        "#ProtectiveFilmDealer"
+      ],
+      "termCount": 9
+    },
+    {
+      "id": "F",
+      "slug": "china-sourcing-procurement",
+      "priority": "P1",
+      "intent": "中国采购与批量交易",
+      "name": {
+        "en": "China Sourcing, Wholesale & Industrial Procurement",
+        "zh": "中国采购、批发与工业采购",
+        "vi": "Thu mua Trung Quốc, bán sỉ & mua hàng công nghiệp",
+        "th": "การจัดหาจากจีน ขายส่ง และจัดซื้ออุตสาหกรรม",
+        "id": "Sourcing China, Grosir & Pengadaan Industri",
+        "ms": "Penyumberan China, Borong & Perolehan Industri",
+        "ar": "التوريد من الصين والجملة والمشتريات الصناعية"
+      },
+      "lead": {
+        "en": "China protective film supplier / factory direct",
+        "zh": "中国保护膜供应商／工厂直供",
+        "vi": "nhà cung cấp màng bảo vệ Trung Quốc / trực tiếp từ nhà máy",
+        "th": "ผู้จัดจำหน่ายฟิล์มกันรอยจีน / ตรงจากโรงงาน",
+        "id": "pemasok film pelindung China / langsung pabrik",
+        "ms": "pembekal filem pelindung China / terus dari kilang",
+        "ar": "مورد أفلام الحماية من الصين / مباشرة من المصنع"
+      },
+      "fact": {
+        "en": "For bulk purchasing and global sourcing, the published per-model specification pages and the blank sample test record give procurement a common, checkable basis; pricing, MOQ and delivery terms are confirmed in writing rather than asserted as a catalog number.",
+        "zh": "面向批量采购与全球寻源，逐型号参数页与空白样品测试记录表给采购双方提供同一套可核对依据；价格、MOQ 与交期以书面确认，不在目录中当成固定数值宣称。",
+        "vi": "Với mua số lượng lớn và tìm nguồn toàn cầu, trang thông số từng model và bản ghi thử mẫu trống cho bên mua một cơ sở kiểm chứng chung; giá, MOQ và điều kiện giao hàng được xác nhận bằng văn bản thay vì nêu như con số cố định trong danh mục.",
+        "th": "สำหรับการซื้อจำนวนมากและการจัดหาทั่วโลก หน้าข้อมูลจำเพาะรายรุ่นและแบบบันทึกทดสอบตัวอย่างให้ฝ่ายจัดซื้อหลักฐานตรวจสอบร่วมกัน ส่วนราคา MOQ และเงื่อนไขส่งมอบจะยืนยันเป็นลายลักษณ์อักษร ไม่ประกาศเป็นตัวเลขคงที่ในแคตตาล็อก",
+        "id": "Untuk pembelian grosir dan sourcing global, halaman spesifikasi per model serta catatan uji sampel kosong memberi dasar yang dapat diperiksa bersama; harga, MOQ dan syarat pengiriman dikonfirmasi tertulis, bukan angka tetap katalog.",
+        "ms": "Bagi pembelian pukal dan penyumberan global, halaman spesifikasi setiap model serta rekod ujian sampel kosong memberi asas boleh semak bersama; harga, MOQ dan syarat penghantaran disahkan bertulis, bukan angka tetap katalog.",
+        "ar": "للشراء بالجملة والتوريد العالمي توفر صفحات المواصفات لكل طراز وسجل اختبار العينات أساساً قابلاً للتحقق المشترك؛ ويُؤكَّد السعر والحد الأدنى وشروط التسليم كتابةً لا كرقم ثابت في الكتالوج."
+      },
+      "landing": "/topics/china-sourcing-procurement",
+      "related": [
+        "/products",
+        "/quality",
+        "/contact"
+      ],
+      "terms": [
+        "#ChinaManufacturer",
+        "#ChinaSupplier",
+        "#ChinaFactory",
+        "#ChinaExporter",
+        "#ChinaTradingCompany",
+        "#FactoryDirectSupply",
+        "#FactoryDirectSales",
+        "#FactoryDirect",
+        "#WholesalePrice",
+        "#BulkPurchasing",
+        "#GlobalSourcing",
+        "#ChinaSourcing",
+        "#IndustrialProcurement",
+        "#ProcurementSolutions"
+      ],
+      "termCount": 14
+    },
+    {
+      "id": "G",
+      "slug": "oem-odm-custom-protective-film",
+      "priority": "P1",
+      "intent": "OEM/ODM 与定制交付",
+      "name": {
+        "en": "OEM / ODM, Private Label & Custom Film",
+        "zh": "OEM／ODM、自有品牌与定制膜",
+        "vi": "OEM / ODM, nhãn riêng & màng theo yêu cầu",
+        "th": "OEM / ODM ตราสินค้าของตนเอง และฟิล์มสั่งทำ",
+        "id": "OEM / ODM, Private Label & Film Kustom",
+        "ms": "OEM / ODM, Label Sendiri & Filem Tersuai",
+        "ar": "OEM / ODM والعلامة الخاصة والأفلام المخصصة"
+      },
+      "lead": {
+        "en": "custom protective film / low MOQ",
+        "zh": "定制保护膜／低 MOQ",
+        "vi": "màng bảo vệ theo yêu cầu / MOQ thấp",
+        "th": "ฟิล์มกันรอยสั่งทำ / MOQ ต่ำ",
+        "id": "film pelindung kustom / MOQ rendah",
+        "ms": "filem pelindung tersuai / MOQ rendah",
+        "ar": "فيلم حماية مخصص / حد أدنى منخفض"
+      },
+      "fact": {
+        "en": "Printed film, private label and custom specifications start from the same documented model parameters; the free sample flow and the service commitments state where standard models apply and where custom terms need written confirmation.",
+        "zh": "印刷膜、自有品牌与定制规格都从同一套已公开型号参数出发；免费样品流程与服务承诺写明了标准型号的适用范围，以及定制条件需书面确认的边界。",
+        "vi": "Màng in, nhãn riêng và thông số tùy chỉnh đều bắt đầu từ cùng bộ thông số model đã công bố; quy trình mẫu miễn phí và cam kết dịch vụ nêu rõ phạm vi model tiêu chuẩn và ranh giới cần xác nhận bằng văn bản cho điều kiện tùy chỉnh.",
+        "th": "ฟิล์มพิมพ์ ตราสินค้าของตนเอง และข้อมูลจำเพาะสั่งทำ ล้วนเริ่มจากชุดข้อมูลรุ่นที่เผยแพร่ชุดเดียวกัน กระบวนการขอตัวอย่างฟรีและข้อผูกมัดบริการระบุขอบเขตของรุ่นมาตรฐานและเงื่อนไขสั่งทำที่ต้องยืนยันเป็นลายลักษณ์อักษร",
+        "id": "Film cetak, private label dan spesifikasi kustom berangkat dari parameter model terdokumentasi yang sama; alur sampel gratis dan komitmen layanan menyatakan batas model standar serta syarat kustom yang perlu dikonfirmasi tertulis.",
+        "ms": "Filem bercetak, label sendiri dan spesifikasi tersuai bermula daripada parameter model berdokumen yang sama; aliran sampel percuma dan komitmen perkhidmatan menyatakan batas model standard serta syarat tersuai yang perlu disahkan bertulis.",
+        "ar": "تنطلق الأفلام المطبوعة والعلامة الخاصة والمواصفات المخصصة من معطيات الطرازات الموثقة نفسها؛ ويوضح مسار العينات المجانية والتزامات الخدمة نطاق الطرازات القياسية والشروط المخصصة التي تحتاج تأكيداً كتابياً."
+      },
+      "landing": "/topics/oem-odm-custom-protective-film",
+      "related": [
+        "/free-sample",
+        "/quality",
+        "/contact"
+      ],
+      "terms": [
+        "#OEMManufacturer",
+        "#OEMSupplier",
+        "#ODMManufacturer",
+        "#PrivateLabel",
+        "#CustomProtectiveFilm",
+        "#PrintedProtectiveFilm",
+        "#LowMOQ",
+        "#FastDelivery",
+        "#FreeSamples"
+      ],
+      "termCount": 9
+    },
+    {
+      "id": "H",
+      "slug": "southeast-asia-sourcing",
+      "priority": "P0",
+      "intent": "东南亚区域市场",
+      "name": {
+        "en": "Thailand, Vietnam & Southeast Asia Sourcing",
+        "zh": "泰国、越南与东南亚市场",
+        "vi": "Thái Lan, Việt Nam & Đông Nam Á",
+        "th": "ไทย เวียดนาม และเอเชียตะวันออกเฉียงใต้",
+        "id": "Thailand, Vietnam & Asia Tenggara",
+        "ms": "Thailand, Vietnam & Asia Tenggara",
+        "ar": "تايلاند وفيتنام وجنوب شرق آسيا"
+      },
+      "lead": {
+        "en": "Thailand protective film supplier / Vietnam supplier",
+        "zh": "泰国／越南保护膜供应商",
+        "vi": "nhà cung cấp màng bảo vệ Thái Lan / Việt Nam",
+        "th": "ผู้จัดจำหน่ายฟิล์มกันรอยไทย / เวียดนาม",
+        "id": "pemasok film pelindung Thailand / Vietnam",
+        "ms": "pembekal filem pelindung Thailand / Vietnam",
+        "ar": "مورد أفلام الحماية في تايلاند / فيتنام"
+      },
+      "fact": {
+        "en": "The site publishes seven language versions including Thai and Vietnamese, and the free-sample service commitment states a 5–7 day delivery window to major Southeast Asian ports for standard models; local distributor and agency enquiries are handled through the contact and free-sample flows.",
+        "zh": "本站提供含泰语、越南语在内的 7 个语种版本；免费样品服务承诺写明标准型号 5–7 天到东南亚主要港口。当地经销与代理洽谈走联系与免费样品入口。",
+        "vi": "Trang web có bảy phiên bản ngôn ngữ gồm tiếng Thái và tiếng Việt, và cam kết mẫu miễn phí nêu mốc 5–7 ngày tới các cảng chính Đông Nam Á cho model tiêu chuẩn; trao đổi đại lý và phân phối địa phương qua luồng liên hệ và mẫu miễn phí.",
+        "th": "เว็บไซต์เผยแพร่เจ็ดภาษารวมไทยและเวียดนาม และข้อผูกมัดบริการตัวอย่างฟรีระบุกรอบ 5–7 วันถึงท่าเรือหลักในเอเชียตะวันออกเฉียงใต้สำหรับรุ่นมาตรฐาน การสอบถามตัวแทนจำหน่ายท้องถิ่นผ่านช่องทางติดต่อและขอตัวอย่าง",
+        "id": "Situs menerbitkan tujuh versi bahasa termasuk Thai dan Vietnam, dan komitmen sampel gratis menyebut jendela 5–7 hari ke pelabuhan utama Asia Tenggara untuk model standar; pertanyaan distributor dan agen lokal melalui alur kontak dan sampel gratis.",
+        "ms": "Laman menerbitkan tujuh versi bahasa termasuk Thai dan Vietnam, dan komitmen sampel percuma menyatakan tetingkap 5–7 hari ke pelabuhan utama Asia Tenggara bagi model standard; pertanyaan pengedar dan agen tempatan melalui alur hubungi dan sampel percuma.",
+        "ar": "ينشر الموقع سبع نسخ لغوية منها التايلاندية والفيتنامية، ويذكر التزام خدمة العينات المجانية نافذة 5–7 أيام إلى الموانئ الرئيسية في جنوب شرق آسيا للطرازات القياسية؛ وتُعالج استفسارات الموزعين والوكلاء المحليين عبر مساري الاتصال والعينات المجانية."
+      },
+      "landing": "/topics/southeast-asia-sourcing",
+      "related": [
+        "/free-sample",
+        "/contact",
+        "/cases"
+      ],
+      "terms": [
+        "#ThailandManufacturing",
+        "#VietnamManufacturing",
+        "#ThailandSupplier",
+        "#VietnamSupplier",
+        "#SoutheastAsia"
+      ],
+      "termCount": 5
+    },
+    {
+      "id": "I",
+      "slug": "gdy-brand",
+      "priority": "P1",
+      "intent": "品牌实体识别",
+      "name": {
+        "en": "GDY / Guangdayuan Film Brand Entity",
+        "zh": "光大远 GDY 品牌实体",
+        "vi": "Thực thể thương hiệu GDY / Guangdayuan",
+        "th": "เอนทิตีแบรนด์ GDY / Guangdayuan",
+        "id": "Entitas Merek GDY / Guangdayuan",
+        "ms": "Entiti Jenama GDY / Guangdayuan",
+        "ar": "كيان علامة GDY / Guangdayuan"
+      },
+      "lead": {
+        "en": "GDY protective film / Shenzhen Guangdayuan Film",
+        "zh": "GDY 保护膜／深圳光大远薄膜",
+        "vi": "màng bảo vệ GDY / Shenzhen Guangdayuan Film",
+        "th": "ฟิล์มกันรอย GDY / Shenzhen Guangdayuan Film",
+        "id": "film pelindung GDY / Shenzhen Guangdayuan Film",
+        "ms": "filem pelindung GDY / Shenzhen Guangdayuan Film",
+        "ar": "فيلم حماية GDY / Shenzhen Guangdayuan Film"
+      },
+      "fact": {
+        "en": "These brand terms resolve to the same organisation behind this site: the publisher of the model catalog, the technical documentation center and the seven-language content. Organization structured data is declared once in the site layout.",
+        "zh": "这些品牌词指向本站背后的同一主体：型号目录、技术文档中心与 7 语种内容的发布方。Organization 结构化数据在站点布局中统一声明一次。",
+        "vi": "Các từ thương hiệu này đều chỉ cùng một tổ chức đứng sau trang web: đơn vị phát hành danh mục model, trung tâm tài liệu kỹ thuật và nội dung bảy ngôn ngữ. Dữ liệu có cấu trúc Organization được khai báo một lần trong layout.",
+        "th": "คำแบรนด์เหล่านี้ชี้ไปยังองค์กรเดียวกันที่อยู่เบื้องหลังเว็บไซต์ ผู้เผยแพร่แคตตาล็อก ศูนย์เอกสารเทคนิค และเนื้อหาเจ็ดภาษา โดยข้อมูลมีโครงสร้าง Organization ประกาศครั้งเดียวใน layout",
+        "id": "Istilah merek ini merujuk pada organisasi yang sama di balik situs: penerbit katalog model, pusat dokumentasi teknis, dan konten tujuh bahasa. Data terstruktur Organization dideklarasikan sekali pada layout.",
+        "ms": "Istilah jenama ini merujuk organisasi sama di sebalik laman: penerbit katalog model, pusat dokumentasi teknikal dan kandungan tujuh bahasa. Data berstruktur Organization diisytiharkan sekali dalam layout.",
+        "ar": "تشير مصطلحات العلامة هذه إلى الجهة نفسها خلف الموقع: ناشر كتالوج الطرازات ومركز الوثائق التقنية والمحتوى بسبع لغات؛ وتُصرَّح بيانات Organization المنظمة مرة واحدة في تخطيط الموقع."
+      },
+      "landing": "/topics/gdy-brand",
+      "related": [
+        "/about",
+        "/products",
+        "/docs"
+      ],
+      "terms": [
+        "#GuangdayuanFilm",
+        "#GDYProtectiveFilm",
+        "#ShenzhenGuangdayuanFilm"
+      ],
+      "termCount": 3
+    },
+    {
+      "id": "J",
+      "slug": "thai-protective-film-terms",
+      "priority": "P0",
+      "intent": "泰语本地检索词",
+      "name": {
+        "en": "Thai Protective Film Terms",
+        "zh": "泰语保护膜检索词",
+        "vi": "Thuật ngữ màng bảo vệ tiếng Thái",
+        "th": "คำค้นฟิล์มกันรอยภาษาไทย",
+        "id": "Istilah Film Pelindung Bahasa Thai",
+        "ms": "Istilah Filem Pelindung Bahasa Thai",
+        "ar": "مصطلحات أفلام الحماية بالتايلاندية"
+      },
+      "lead": {
+        "en": "ฟิล์มกันรอยPE",
+        "zh": "ฟิล์มกันรอยPE（PE 保护膜）",
+        "vi": "ฟิล์มกันรอยPE (màng PE)",
+        "th": "ฟิล์มกันรอยPE",
+        "id": "ฟิล์มกันรอยPE (film PE)",
+        "ms": "ฟิล์มกันรอยPE (filem PE)",
+        "ar": "ฟิล์มกันรอยPE (فيلم PE)"
+      },
+      "fact": {
+        "en": "These are the Thai-language queries used by local buyers, covering PE film, self-adhesive film, surface and scratch protection, plastic injection plants, home appliances and imports from China; the Thai version of this site uses the same documented model data.",
+        "zh": "这些是泰国本地买家使用的泰语检索词，覆盖 PE 膜、自粘膜、表面与防刮保护、注塑厂、家电与自中国进口；本站泰语版使用同一套已公开的型号数据。",
+        "vi": "Đây là các truy vấn tiếng Thái mà người mua địa phương dùng, gồm màng PE, màng tự dính, bảo vệ bề mặt và chống trầy, nhà máy ép nhựa, đồ gia dụng và nhập khẩu từ Trung Quốc; phiên bản tiếng Thái dùng cùng dữ liệu model đã công bố.",
+        "th": "เหล่านี้คือคำค้นภาษาไทยที่ผู้ซื้อท้องถิ่นใช้ ครอบคลุมฟิล์ม PE ฟิล์มแบบยึดติดเอง การป้องกันพื้นผิวและรอยขีดข่วน โรงงานฉีดพลาสติก เครื่องใช้ไฟฟ้า และการนำเข้าจากจีน โดยเวอร์ชันภาษาไทยใช้ข้อมูลรุ่นชุดเดียวกัน",
+        "id": "Ini adalah kueri bahasa Thai yang dipakai pembeli lokal, mencakup film PE, film perekat sendiri, proteksi permukaan dan goresan, pabrik injection molding, peralatan rumah tangga serta impor dari China; versi Thai memakai data model yang sama.",
+        "ms": "Ini ialah pertanyaan bahasa Thai yang digunakan pembeli tempatan, meliputi filem PE, filem pelekat sendiri, perlindungan permukaan dan calar, kilang acuan suntikan, perkakas rumah serta import dari China; versi Thai menggunakan data model sama.",
+        "ar": "هذه استعلامات بالتايلاندية يستخدمها المشترون المحليون وتغطي أفلام PE والأفلام ذاتية اللصق وحماية السطح والخدش ومصانع الحقن والأجهزة المنزلية والاستيراد من الصين؛ وتستخدم النسخة التايلاندية بيانات الطرازات نفسها."
+      },
+      "landing": "/topics/thai-protective-film-terms",
+      "related": [
+        "/products",
+        "/selector",
+        "/free-sample"
+      ],
+      "terms": [
+        "#ฟิล์มกันรอยPE",
+        "#ฟิล์มPEแบบยึดติดเอง",
+        "#ฟิล์มป้องกันพื้นผิว",
+        "#ฟิล์มกันรอยอุตสาหกรรม",
+        "#ฟิล์มกันรอยพลาสติก",
+        "#ฟิล์มกันรอยขีดข่วน",
+        "#โรงงานฉีดพลาสติก",
+        "#เครื่องใช้ไฟฟ้า",
+        "#นำเข้าจากจีน"
+      ],
+      "termCount": 9
+    },
+    {
+      "id": "K",
+      "slug": "vietnamese-protective-film-terms",
+      "priority": "P0",
+      "intent": "越南语本地检索词",
+      "name": {
+        "en": "Vietnamese Protective Film Terms",
+        "zh": "越南语保护膜检索词",
+        "vi": "Thuật ngữ màng bảo vệ tiếng Việt",
+        "th": "คำค้นฟิล์มกันรอยภาษาเวียดนาม",
+        "id": "Istilah Film Pelindung Bahasa Vietnam",
+        "ms": "Istilah Filem Pelindung Bahasa Vietnam",
+        "ar": "مصطلحات أفلام الحماية بالفيتنامية"
+      },
+      "lead": {
+        "en": "Màng bảo vệ PE / MangBaoVePE",
+        "zh": "Màng bảo vệ PE（PE 保护膜）",
+        "vi": "Màng bảo vệ PE",
+        "th": "Màng bảo vệ PE",
+        "id": "Màng bảo vệ PE",
+        "ms": "Màng bảo vệ PE",
+        "ar": "Màng bảo vệ PE"
+      },
+      "fact": {
+        "en": "The hashtag forms are accent-free keyboard-friendly spellings; the accented Vietnamese equivalents are listed alongside them. They cover PE film, self-adhesive film, surface and industrial protection, scratch resistance, plastic parts, injection moulding, appliance manufacturing and imports from China.",
+        "zh": "hashtag 写法是无音调的键盘友好拼写，页面同时给出带音调的越南语规范写法；覆盖 PE 膜、自粘膜、表面与工业保护、防刮、塑料件、注塑、家电制造与自中国进口。",
+        "vi": "Dạng hashtag là cách viết không dấu thuận tiện khi gõ, trang này liệt kê kèm dạng tiếng Việt có dấu tương ứng, bao gồm màng PE, màng tự dính, bảo vệ bề mặt và công nghiệp, chống trầy, linh kiện nhựa, ép nhựa, sản xuất đồ gia dụng và nhập khẩu từ Trung Quốc.",
+        "th": "รูปแบบ hashtag เป็นการสะกดไม่มีวรรณยุกต์เพื่อพิมพ์ง่าย โดยหน้านี้แสดงคู่กับรูปภาษาเวียดนามมีวรรณยุกต์ ครอบคลุมมàng PE มàng tự dính การป้องกันพื้นผิวและอุตสาหกรรม การกันขีดข่วน ชิ้นส่วนพลาสติก การฉีดพลาสติก การผลิตเครื่องใช้ไฟฟ้า และการนำเข้าจากจีน",
+        "id": "Bentuk hashtag adalah ejaan tanpa aksen yang mudah diketik; halaman ini mencantumkan padanan beraksen Vietnam. Cakupannya film PE, film perekat sendiri, proteksi permukaan dan industri, anti-gores, komponen plastik, injection molding, produksi peralatan serta impor dari China.",
+        "ms": "Bentuk hashtag ialah ejaan tanpa aksen mesra taip; halaman ini menyenaraikan padanan Vietnam beraksen. Liputannya filem PE, filem pelekat sendiri, perlindungan permukaan dan industri, anti-calar, bahagian plastik, acuan suntikan, pembuatan perkakas serta import dari China.",
+        "ar": "صيغ الوسوم كتابة خالية من التشكيل يسهل كتابتها، وتُعرض معها الصيغ الفيتنامية المُشكَّلة؛ وتغطي أفلام PE والأفلام ذاتية اللصق وحماية السطح والصناعة ومقاومة الخدش والقطع البلاستيكية والحقن وتصنيع الأجهزة والاستيراد من الصين."
+      },
+      "landing": "/topics/vietnamese-protective-film-terms",
+      "related": [
+        "/products",
+        "/selector",
+        "/free-sample"
+      ],
+      "terms": [
+        "#MangBaoVePE",
+        "#MangPETuDinh",
+        "#MangBaoVeBeMat",
+        "#MangBaoVeCongNghiep",
+        "#MangChongTrayXuoc",
+        "#MangBaoVeNhua",
+        "#EpNhua",
+        "#LinhKienNhua",
+        "#SanXuatDoGiaDung",
+        "#NhapKhauTrungQuoc"
+      ],
+      "termCount": 10
+    },
+    {
+      "id": "L",
+      "slug": "industrial-surface-protection-solutions",
+      "priority": "P2",
+      "intent": "工业膜与整体方案",
+      "name": {
+        "en": "Industrial Films & Surface Protection Solutions",
+        "zh": "工业膜与表面保护方案",
+        "vi": "Màng công nghiệp & giải pháp bảo vệ bề mặt",
+        "th": "ฟิล์มอุตสาหกรรม & โซลูชันป้องกันพื้นผิว",
+        "id": "Film Industri & Solusi Proteksi Permukaan",
+        "ms": "Filem Industri & Penyelesaian Perlindungan Permukaan",
+        "ar": "الأفلام الصناعية وحلول حماية الأسطح"
+      },
+      "lead": {
+        "en": "surface protection solutions",
+        "zh": "表面保护解决方案",
+        "vi": "giải pháp bảo vệ bề mặt",
+        "th": "โซลูชันป้องกันพื้นผิว",
+        "id": "solusi proteksi permukaan",
+        "ms": "penyelesaian perlindungan permukaan",
+        "ar": "حلول حماية الأسطح"
+      },
+      "fact": {
+        "en": "Industrial films and industrial packaging are the wider category around the documented model catalog; this site links the category to concrete specification pages, selection tools, a quality protocol and a sample flow rather than leaving it as a slogan.",
+        "zh": "工业膜与工业包装是型号目录所在的更宽品类；本站把该品类连接到具体的参数页、选型工具、品质协议与样品流程，而不停留在口号。",
+        "vi": "Màng công nghiệp và bao bì công nghiệp là phạm vi rộng hơn bao quanh danh mục model; trang web liên kết phạm vi này với trang thông số cụ thể, công cụ chọn màng, quy trình chất lượng và luồng mẫu thay vì chỉ nêu khẩu hiệu.",
+        "th": "ฟิล์มอุตสาหกรรมและบรรจุภัณฑ์อุตสาหกรรมคือหมวดกว้างที่ครอบคลุมแคตตาล็อก เว็บไซต์เชื่อมหมวดนี้ไปยังหน้าข้อมูลจำเพาะ เครื่องมือเลือกฟิล์ม กระบวนการคุณภาพ และการขอตัวอย่าง ไม่ใช่เพียงคำขวัญ",
+        "id": "Film industri dan kemasan industri adalah kategori lebih luas di sekitar katalog model; situs menghubungkan kategori itu ke halaman spesifikasi konkret, alat pemilihan, protokol mutu dan alur sampel, bukan sekadar slogan.",
+        "ms": "Filem industri dan pembungkusan industri ialah kategori lebih luas di sekeliling katalog model; laman menghubungkannya ke halaman spesifikasi konkrit, alat pemilihan, protokol kualiti dan aliran sampel, bukan sekadar slogan.",
+        "ar": "الأفلام الصناعية والتغليف الصناعي هما الفئة الأوسع حول كتالوج الطرازات؛ يربط الموقع هذه الفئة بصفحات مواصفات ملموسة وأدوات اختيار وبروتوكول جودة ومسار عينات بدل الاكتفاء بشعار."
+      },
+      "landing": "/topics/industrial-surface-protection-solutions",
+      "related": [
+        "/products",
+        "/docs",
+        "/quality"
+      ],
+      "terms": [
+        "#IndustrialFilms",
+        "#IndustrialPackaging",
+        "#SurfaceProtectionSolutions"
+      ],
+      "termCount": 3
+    }
+  ]
+}

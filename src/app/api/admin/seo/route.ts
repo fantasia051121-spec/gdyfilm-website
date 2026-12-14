@@ -37,6 +37,7 @@ function groupOf(path: string): string {
   if (/^\/(zh|en|vi|th|id|ms|ar)\/news\//.test(path)) return "news";
   if (/^\/(zh|en|vi|th|id|ms|ar)\/cases\//.test(path)) return "cases";
   if (/^\/(zh|en|vi|th|id|ms|ar)\/docs\//.test(path)) return "docs";
+  if (/^\/(zh|en|vi|th|id|ms|ar)\/topics\//.test(path)) return "topics";
   if (/^\/(zh|en|vi|th|id|ms|ar)\/guides\//.test(path)) return "guides";
   return "core";
 }
@@ -83,6 +84,7 @@ export async function GET(req: NextRequest) {
           { name: "URL 管理（sitemap 全量清单）", ready: true },
           { name: "SEO 自检（线上 HTML 扫描）", ready: true },
           { name: "关键词分组方案", ready: true },
+          { name: "GEO 关键词收录（135 词 / 12 主题页）", ready: true },
           { name: "收录状态查看（GSC 网址检查）", ready: gscConfigured() },
           { name: "关键词排名跟踪（GSC 搜索效果）", ready: gscConfigured() },
           { name: "批量提交收录（站点地图 + 网址检查）", ready: gscConfigured() },
@@ -92,6 +94,19 @@ export async function GET(req: NextRequest) {
 
     if (action === "meta") return ok({ data: await readConfig("seo-meta.json", loadSeoMeta()) });
     if (action === "keywords") return ok({ data: await readConfig("seo-keywords.json", { groups: [] }) });
+
+    if (action === "geo") {
+      const [kw, tp] = await Promise.all([
+        readConfig("geo-keywords.json", null),
+        readConfig("geo-topics.json", null),
+      ]);
+      return ok({
+        keywords: kw,
+        topics: tp,
+        site: SITE,
+        note: "关键词全量收录与 12 个主题落地页的只读概览；排名不承诺，GSC position 为 28 天平均位次。",
+      });
+    }
 
     if (action === "urls") {
       const urls = await fetchSitemapUrls();

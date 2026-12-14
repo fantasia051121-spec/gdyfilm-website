@@ -1,0 +1,964 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-08",
+  "source": "用户提供的 hashtag 关键词清单（168 个 token，去重后 135 个唯一词）",
+  "note": "仅作关键词分组、内链锚文本与 GSC 排名跟踪参考；全部为行业通用词，不含无法证实的排名承诺，不在正文做关键词堆砌。泰语词保留原文，越南语无音调 hashtag 另给出带音调的规范写法。",
+  "stats": {
+    "rawTokens": 168,
+    "unique": 135,
+    "duplicates": 33,
+    "byLang": {
+      "en": 116,
+      "th": 9,
+      "vi": 10
+    },
+    "groups": 12
+  },
+  "terms": [
+    {
+      "raw": "#PESelfAdhesiveProtectiveFilm",
+      "display": "PE Self-Adhesive Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#PESelfAdhesiveFilm",
+      "display": "PE Self-Adhesive Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#PEProtectiveFilm",
+      "display": "PE Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#PESurfaceProtectionFilm",
+      "display": "PE Surface Protection Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#SelfAdhesiveProtectiveFilm",
+      "display": "Self-Adhesive Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#SurfaceProtectionFilm",
+      "display": "Surface Protection Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#IndustrialProtectiveFilm",
+      "display": "Industrial Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#CoExtrudedProtectiveFilm",
+      "display": "Co-Extruded Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#NonCoatedProtectiveFilm",
+      "display": "Non-Coated Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#AdhesiveFreeProtectiveFilm",
+      "display": "Adhesive-Free Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#ProtectiveFilm",
+      "display": "Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#TemporarySurfaceProtection",
+      "display": "Temporary Surface Protection",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#BluePEProtectiveFilm",
+      "display": "Blue PE Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#BlackAndWhiteProtectiveFilm",
+      "display": "Black & White Protective Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#BlackWhitePEFilm",
+      "display": "Black White PE Film",
+      "lang": "en",
+      "group": "A",
+      "landing": "/topics/pe-protective-film-constructions"
+    },
+    {
+      "raw": "#TransparentProtectiveFilm",
+      "display": "Transparent Protective Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#BlueProtectiveFilm",
+      "display": "Blue Protective Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#LowTackProtectiveFilm",
+      "display": "Low-Tack Protective Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#HighTransparencyFilm",
+      "display": "High-Transparency Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#AntiScratchFilm",
+      "display": "Anti-Scratch Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#ScratchProtectionFilm",
+      "display": "Scratch Protection Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#ResidueFreeProtectiveFilm",
+      "display": "Residue-Free Protective Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#EasyPeelProtectiveFilm",
+      "display": "Easy-Peel Protective Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#AntiStaticProtectiveFilm",
+      "display": "Anti-Static Protective Film",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#HighGlossSurfaceProtection",
+      "display": "High-Gloss Surface Protection",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#ScratchProtection",
+      "display": "Scratch Protection",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#MetalProtection",
+      "display": "Metal Protection",
+      "lang": "en",
+      "group": "B",
+      "landing": "/topics/protective-film-properties"
+    },
+    {
+      "raw": "#PlasticSurfaceProtection",
+      "display": "Plastic Surface Protection",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#PlasticProtectiveFilm",
+      "display": "Plastic Protective Film",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#ABSProtectiveFilm",
+      "display": "ABS Protective Film",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#PCProtectiveFilm",
+      "display": "PC Protective Film",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#PMMAProtectiveFilm",
+      "display": "PMMA Protective Film",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#AcrylicProtectiveFilm",
+      "display": "Acrylic Protective Film",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#InjectionMolding",
+      "display": "Injection Molding",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#InjectionMoldedParts",
+      "display": "Injection Molded Parts",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#PlasticInjectionMolding",
+      "display": "Plastic Injection Molding",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#PlasticComponents",
+      "display": "Plastic Components",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#HomeApplianceProtectiveFilm",
+      "display": "Home Appliance Protective Film",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#HomeAppliances",
+      "display": "Home Appliances",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#HomeApplianceManufacturing",
+      "display": "Home Appliance Manufacturing",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#AppliancePanelProtection",
+      "display": "Appliance Panel Protection",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#SmallAppliances",
+      "display": "Small Appliances",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#RefrigeratorProtection",
+      "display": "Refrigerator Protection",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#WashingMachinePanel",
+      "display": "Washing Machine Panel",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#AirConditionerPanel",
+      "display": "Air Conditioner Panel",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#ControlPanelProtection",
+      "display": "Control Panel Protection",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#IMD",
+      "display": "IMD",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#IML",
+      "display": "IML",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#MembraneSwitch",
+      "display": "Membrane Switch",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#ConsumerElectronics",
+      "display": "Consumer Electronics",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#ElectronicComponents",
+      "display": "Electronic Components",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#AutomotiveInterior",
+      "display": "Automotive Interior",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#DieCutting",
+      "display": "Die Cutting",
+      "lang": "en",
+      "group": "C",
+      "landing": "/topics/plastic-electronics-appliance-film"
+    },
+    {
+      "raw": "#AluminumProtectiveFilm",
+      "display": "Aluminum Protective Film",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminiumProtectiveFilm",
+      "display": "Aluminium Protective Film",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminumProfileProtectiveFilm",
+      "display": "Aluminum Profile Protective Film",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminiumProfileProtection",
+      "display": "Aluminium Profile Protection",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminumExtrusion",
+      "display": "Aluminum Extrusion",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminiumExtrusion",
+      "display": "Aluminium Extrusion",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminumProfiles",
+      "display": "Aluminum Profiles",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminiumProfiles",
+      "display": "Aluminium Profiles",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminumSurfaceProtection",
+      "display": "Aluminum Surface Protection",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#PowderCoating",
+      "display": "Powder Coating",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AnodizedAluminum",
+      "display": "Anodized Aluminum",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminumWindows",
+      "display": "Aluminum Windows",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminumDoors",
+      "display": "Aluminum Doors",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#WindowFrames",
+      "display": "Window Frames",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#CurtainWall",
+      "display": "Curtain Wall",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#FacadeEngineering",
+      "display": "Facade Engineering",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#BuildingMaterials",
+      "display": "Building Materials",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#ConstructionMaterials",
+      "display": "Construction Materials",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#AluminumIndustry",
+      "display": "Aluminum Industry",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#MetalFabrication",
+      "display": "Metal Fabrication",
+      "lang": "en",
+      "group": "D",
+      "landing": "/topics/aluminum-profile-metal-protection"
+    },
+    {
+      "raw": "#ProtectiveFilmManufacturer",
+      "display": "Protective Film Manufacturer",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ProtectiveFilmFactory",
+      "display": "Protective Film Factory",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ProtectiveFilmSupplier",
+      "display": "Protective Film Supplier",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ProtectiveFilmCompany",
+      "display": "Protective Film Company",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ProtectiveFilmWholesaler",
+      "display": "Protective Film Wholesaler",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ProtectiveFilmDistributor",
+      "display": "Protective Film Distributor",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ProtectiveFilmExporter",
+      "display": "Protective Film Exporter",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ProtectiveFilmImporter",
+      "display": "Protective Film Importer",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ProtectiveFilmDealer",
+      "display": "Protective Film Dealer",
+      "lang": "en",
+      "group": "E",
+      "landing": "/topics/protective-film-supplier-identity"
+    },
+    {
+      "raw": "#ChinaManufacturer",
+      "display": "China Manufacturer",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#ChinaSupplier",
+      "display": "China Supplier",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#ChinaFactory",
+      "display": "China Factory",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#ChinaExporter",
+      "display": "China Exporter",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#ChinaTradingCompany",
+      "display": "China Trading Company",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#FactoryDirectSupply",
+      "display": "Factory Direct Supply",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#FactoryDirectSales",
+      "display": "Factory Direct Sales",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#FactoryDirect",
+      "display": "Factory Direct",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#WholesalePrice",
+      "display": "Wholesale Price",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#BulkPurchasing",
+      "display": "Bulk Purchasing",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#GlobalSourcing",
+      "display": "Global Sourcing",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#ChinaSourcing",
+      "display": "China Sourcing",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#IndustrialProcurement",
+      "display": "Industrial Procurement",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#ProcurementSolutions",
+      "display": "Procurement Solutions",
+      "lang": "en",
+      "group": "F",
+      "landing": "/topics/china-sourcing-procurement"
+    },
+    {
+      "raw": "#OEMManufacturer",
+      "display": "OEM Manufacturer",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#OEMSupplier",
+      "display": "OEM Supplier",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#ODMManufacturer",
+      "display": "ODM Manufacturer",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#PrivateLabel",
+      "display": "Private Label",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#CustomProtectiveFilm",
+      "display": "Custom Protective Film",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#PrintedProtectiveFilm",
+      "display": "Printed Protective Film",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#LowMOQ",
+      "display": "Low MOQ",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#FastDelivery",
+      "display": "Fast Delivery",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#FreeSamples",
+      "display": "Free Samples",
+      "lang": "en",
+      "group": "G",
+      "landing": "/topics/oem-odm-custom-protective-film"
+    },
+    {
+      "raw": "#ThailandManufacturing",
+      "display": "Thailand Manufacturing",
+      "lang": "en",
+      "group": "H",
+      "landing": "/topics/southeast-asia-sourcing"
+    },
+    {
+      "raw": "#VietnamManufacturing",
+      "display": "Vietnam Manufacturing",
+      "lang": "en",
+      "group": "H",
+      "landing": "/topics/southeast-asia-sourcing"
+    },
+    {
+      "raw": "#ThailandSupplier",
+      "display": "Thailand Supplier",
+      "lang": "en",
+      "group": "H",
+      "landing": "/topics/southeast-asia-sourcing"
+    },
+    {
+      "raw": "#VietnamSupplier",
+      "display": "Vietnam Supplier",
+      "lang": "en",
+      "group": "H",
+      "landing": "/topics/southeast-asia-sourcing"
+    },
+    {
+      "raw": "#SoutheastAsia",
+      "display": "Southeast Asia",
+      "lang": "en",
+      "group": "H",
+      "landing": "/topics/southeast-asia-sourcing"
+    },
+    {
+      "raw": "#GuangdayuanFilm",
+      "display": "Guangdayuan Film",
+      "lang": "en",
+      "group": "I",
+      "landing": "/topics/gdy-brand"
+    },
+    {
+      "raw": "#GDYProtectiveFilm",
+      "display": "GDY Protective Film",
+      "lang": "en",
+      "group": "I",
+      "landing": "/topics/gdy-brand"
+    },
+    {
+      "raw": "#ShenzhenGuangdayuanFilm",
+      "display": "Shenzhen Guangdayuan Film",
+      "lang": "en",
+      "group": "I",
+      "landing": "/topics/gdy-brand"
+    },
+    {
+      "raw": "#ฟิล์มกันรอยPE",
+      "display": "ฟิล์มกันรอยPE",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#ฟิล์มPEแบบยึดติดเอง",
+      "display": "ฟิล์มPEแบบยึดติดเอง",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#ฟิล์มป้องกันพื้นผิว",
+      "display": "ฟิล์มป้องกันพื้นผิว",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#ฟิล์มกันรอยอุตสาหกรรม",
+      "display": "ฟิล์มกันรอยอุตสาหกรรม",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#ฟิล์มกันรอยพลาสติก",
+      "display": "ฟิล์มกันรอยพลาสติก",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#ฟิล์มกันรอยขีดข่วน",
+      "display": "ฟิล์มกันรอยขีดข่วน",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#โรงงานฉีดพลาสติก",
+      "display": "โรงงานฉีดพลาสติก",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#เครื่องใช้ไฟฟ้า",
+      "display": "เครื่องใช้ไฟฟ้า",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#นำเข้าจากจีน",
+      "display": "นำเข้าจากจีน",
+      "lang": "th",
+      "group": "J",
+      "landing": "/topics/thai-protective-film-terms"
+    },
+    {
+      "raw": "#MangBaoVePE",
+      "display": "Màng bảo vệ PE",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#MangPETuDinh",
+      "display": "Màng PE tự dính",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#MangBaoVeBeMat",
+      "display": "Màng bảo vệ bề mặt",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#MangBaoVeCongNghiep",
+      "display": "Màng bảo vệ công nghiệp",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#MangChongTrayXuoc",
+      "display": "Màng chống trầy xước",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#MangBaoVeNhua",
+      "display": "Màng bảo vệ nhựa",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#EpNhua",
+      "display": "Ép nhựa",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#LinhKienNhua",
+      "display": "Linh kiện nhựa",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#SanXuatDoGiaDung",
+      "display": "Sản xuất đồ gia dụng",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#NhapKhauTrungQuoc",
+      "display": "Nhập khẩu Trung Quốc",
+      "lang": "vi",
+      "group": "K",
+      "landing": "/topics/vietnamese-protective-film-terms"
+    },
+    {
+      "raw": "#IndustrialFilms",
+      "display": "Industrial Films",
+      "lang": "en",
+      "group": "L",
+      "landing": "/topics/industrial-surface-protection-solutions"
+    },
+    {
+      "raw": "#IndustrialPackaging",
+      "display": "Industrial Packaging",
+      "lang": "en",
+      "group": "L",
+      "landing": "/topics/industrial-surface-protection-solutions"
+    },
+    {
+      "raw": "#SurfaceProtectionSolutions",
+      "display": "Surface Protection Solutions",
+      "lang": "en",
+      "group": "L",
+      "landing": "/topics/industrial-surface-protection-solutions"
+    }
+  ]
+}

@@ -1,15 +1,266 @@
 {
-  "version": 1,
-  "updatedAt": "2026-10-20",
-  "note": "关键词分组用于 Meta 布局、内链锚文本与 GSC 排名跟踪分组。均为行业通用词，不含无法证实的排名承诺。",
+  "version": 2,
+  "updatedAt": "2026-11-08",
+  "note": "12 组 GEO 关键词分组，对应 /topics/[slug] 落地页；terms 为规范小写短语，用于 Meta 布局、内链锚文本与 GSC 排名跟踪分组。不含排名承诺。legacyGroups 保留上一版 6 组技术/选型词供参考。",
   "groups": [
+    {
+      "id": "A",
+      "name": "PE Protective Film & Constructions",
+      "intent": "品类与工艺认知",
+      "landing": "/topics/pe-protective-film-constructions",
+      "priority": "P0",
+      "terms": [
+        "pe self-adhesive protective film",
+        "pe self-adhesive film",
+        "pe protective film",
+        "pe surface protection film",
+        "self-adhesive protective film",
+        "surface protection film",
+        "industrial protective film",
+        "co-extruded protective film",
+        "non-coated protective film",
+        "adhesive-free protective film",
+        "protective film",
+        "temporary surface protection",
+        "blue pe protective film",
+        "black & white protective film",
+        "black white pe film"
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Film Properties: Tack, Clarity & Residue",
+      "intent": "性能与外观筛选",
+      "landing": "/topics/protective-film-properties",
+      "priority": "P0",
+      "terms": [
+        "transparent protective film",
+        "blue protective film",
+        "low-tack protective film",
+        "high-transparency film",
+        "anti-scratch film",
+        "scratch protection film",
+        "residue-free protective film",
+        "easy-peel protective film",
+        "anti-static protective film",
+        "high-gloss surface protection",
+        "scratch protection",
+        "metal protection"
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Plastic, Injection Moulding & Appliance Panels",
+      "intent": "塑料、注塑、家电与电子场景",
+      "landing": "/topics/plastic-electronics-appliance-film",
+      "priority": "P0",
+      "terms": [
+        "plastic surface protection",
+        "plastic protective film",
+        "abs protective film",
+        "pc protective film",
+        "pmma protective film",
+        "acrylic protective film",
+        "injection molding",
+        "injection molded parts",
+        "plastic injection molding",
+        "plastic components",
+        "home appliance protective film",
+        "home appliances",
+        "home appliance manufacturing",
+        "appliance panel protection",
+        "small appliances",
+        "refrigerator protection",
+        "washing machine panel",
+        "air conditioner panel",
+        "control panel protection",
+        "imd",
+        "iml",
+        "membrane switch",
+        "consumer electronics",
+        "electronic components",
+        "automotive interior",
+        "die cutting"
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Aluminium Profiles, Metal & Facade Protection",
+      "intent": "铝型材、金属与建材场景",
+      "landing": "/topics/aluminum-profile-metal-protection",
+      "priority": "P0",
+      "terms": [
+        "aluminum protective film",
+        "aluminium protective film",
+        "aluminum profile protective film",
+        "aluminium profile protection",
+        "aluminum extrusion",
+        "aluminium extrusion",
+        "aluminum profiles",
+        "aluminium profiles",
+        "aluminum surface protection",
+        "powder coating",
+        "anodized aluminum",
+        "aluminum windows",
+        "aluminum doors",
+        "window frames",
+        "curtain wall",
+        "facade engineering",
+        "building materials",
+        "construction materials",
+        "aluminum industry",
+        "metal fabrication"
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Manufacturer, Supplier, Distributor & Dealer",
+      "intent": "供应商身份与合作筛选",
+      "landing": "/topics/protective-film-supplier-identity",
+      "priority": "P1",
+      "terms": [
+        "protective film manufacturer",
+        "protective film factory",
+        "protective film supplier",
+        "protective film company",
+        "protective film wholesaler",
+        "protective film distributor",
+        "protective film exporter",
+        "protective film importer",
+        "protective film dealer"
+      ]
+    },
+    {
+      "id": "F",
+      "name": "China Sourcing, Wholesale & Industrial Procurement",
+      "intent": "中国采购与批量交易",
+      "landing": "/topics/china-sourcing-procurement",
+      "priority": "P1",
+      "terms": [
+        "china manufacturer",
+        "china supplier",
+        "china factory",
+        "china exporter",
+        "china trading company",
+        "factory direct supply",
+        "factory direct sales",
+        "factory direct",
+        "wholesale price",
+        "bulk purchasing",
+        "global sourcing",
+        "china sourcing",
+        "industrial procurement",
+        "procurement solutions"
+      ]
+    },
+    {
+      "id": "G",
+      "name": "OEM / ODM, Private Label & Custom Film",
+      "intent": "OEM/ODM 与定制交付",
+      "landing": "/topics/oem-odm-custom-protective-film",
+      "priority": "P1",
+      "terms": [
+        "oem manufacturer",
+        "oem supplier",
+        "odm manufacturer",
+        "private label",
+        "custom protective film",
+        "printed protective film",
+        "low moq",
+        "fast delivery",
+        "free samples"
+      ]
+    },
+    {
+      "id": "H",
+      "name": "Thailand, Vietnam & Southeast Asia Sourcing",
+      "intent": "东南亚区域市场",
+      "landing": "/topics/southeast-asia-sourcing",
+      "priority": "P0",
+      "terms": [
+        "thailand manufacturing",
+        "vietnam manufacturing",
+        "thailand supplier",
+        "vietnam supplier",
+        "southeast asia"
+      ]
+    },
+    {
+      "id": "I",
+      "name": "GDY / Guangdayuan Film Brand Entity",
+      "intent": "品牌实体识别",
+      "landing": "/topics/gdy-brand",
+      "priority": "P1",
+      "terms": [
+        "guangdayuan film",
+        "gdy protective film",
+        "shenzhen guangdayuan film"
+      ]
+    },
+    {
+      "id": "J",
+      "name": "Thai Protective Film Terms",
+      "intent": "泰语本地检索词",
+      "landing": "/topics/thai-protective-film-terms",
+      "priority": "P0",
+      "terms": [
+        "ฟิล์มกันรอยpe",
+        "ฟิล์มpeแบบยึดติดเอง",
+        "ฟิล์มป้องกันพื้นผิว",
+        "ฟิล์มกันรอยอุตสาหกรรม",
+        "ฟิล์มกันรอยพลาสติก",
+        "ฟิล์มกันรอยขีดข่วน",
+        "โรงงานฉีดพลาสติก",
+        "เครื่องใช้ไฟฟ้า",
+        "นำเข้าจากจีน"
+      ]
+    },
+    {
+      "id": "K",
+      "name": "Vietnamese Protective Film Terms",
+      "intent": "越南语本地检索词",
+      "landing": "/topics/vietnamese-protective-film-terms",
+      "priority": "P0",
+      "terms": [
+        "màng bảo vệ pe",
+        "màng pe tự dính",
+        "màng bảo vệ bề mặt",
+        "màng bảo vệ công nghiệp",
+        "màng chống trầy xước",
+        "màng bảo vệ nhựa",
+        "ép nhựa",
+        "linh kiện nhựa",
+        "sản xuất đồ gia dụng",
+        "nhập khẩu trung quốc"
+      ]
+    },
+    {
+      "id": "L",
+      "name": "Industrial Films & Surface Protection Solutions",
+      "intent": "工业膜与整体方案",
+      "landing": "/topics/industrial-surface-protection-solutions",
+      "priority": "P2",
+      "terms": [
+        "industrial films",
+        "industrial packaging",
+        "surface protection solutions"
+      ]
+    }
+  ],
+  "legacyGroups": [
     {
       "id": "A",
       "name": "品类核心词 / Category head terms",
       "intent": "交易 + 供应商筛选",
       "landing": "/products",
       "priority": "P0",
-      "terms": ["protective film manufacturer", "PE protective film", "PET protective film", "surface protection film", "protective film supplier"]
+      "terms": [
+        "protective film manufacturer",
+        "PE protective film",
+        "PET protective film",
+        "surface protection film",
+        "protective film supplier"
+      ]
     },
     {
       "id": "B",
@@ -17,7 +268,13 @@
       "intent": "场景匹配",
       "landing": "/cases",
       "priority": "P0",
-      "terms": ["stainless steel protective film", "aluminum protective film", "glass protective film", "mirror finish protective film", "plastic sheet protective film"]
+      "terms": [
+        "stainless steel protective film",
+        "aluminum protective film",
+        "glass protective film",
+        "mirror finish protective film",
+        "plastic sheet protective film"
+      ]
     },
     {
       "id": "C",
@@ -25,7 +282,13 @@
       "intent": "工程师查证",
       "landing": "/docs",
       "priority": "P0",
-      "terms": ["peel force g/in to N/25mm", "protective film thickness micron", "adhesion units conversion", "protective film residue test", "UV resistance protective film"]
+      "terms": [
+        "peel force g/in to N/25mm",
+        "protective film thickness micron",
+        "adhesion units conversion",
+        "protective film residue test",
+        "UV resistance protective film"
+      ]
     },
     {
       "id": "D",
@@ -33,7 +296,13 @@
       "intent": "决策辅助",
       "landing": "/selector",
       "priority": "P1",
-      "terms": ["how to choose protective film", "PET vs PE protective film", "protective film selection guide", "protective film for laser cutting", "protective film dwell time"]
+      "terms": [
+        "how to choose protective film",
+        "PET vs PE protective film",
+        "protective film selection guide",
+        "protective film for laser cutting",
+        "protective film dwell time"
+      ]
     },
     {
       "id": "E",
@@ -41,7 +310,13 @@
       "intent": "区域采购",
       "landing": "/cases",
       "priority": "P1",
-      "terms": ["Vietnam protective film supplier", "Thailand protective film manufacturer", "Indonesia PE protective film", "Malaysia protective film supplier", "Middle East protective film"]
+      "terms": [
+        "Vietnam protective film supplier",
+        "Thailand protective film manufacturer",
+        "Indonesia PE protective film",
+        "Malaysia protective film supplier",
+        "Middle East protective film"
+      ]
     },
     {
       "id": "F",
@@ -49,7 +324,13 @@
       "intent": "资质核验",
       "landing": "/quality",
       "priority": "P1",
-      "terms": ["ISO 9001 protective film manufacturer", "custom protective film", "protective film test report", "RoHS REACH protective film", "protective film MOQ"]
+      "terms": [
+        "ISO 9001 protective film manufacturer",
+        "custom protective film",
+        "protective film test report",
+        "RoHS REACH protective film",
+        "protective film MOQ"
+      ]
     }
   ]
 }

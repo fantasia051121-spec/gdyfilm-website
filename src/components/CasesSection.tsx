@@ -4,7 +4,8 @@ import CaseCard from "./CaseCard";
 import Reveal from "./ui/Reveal";
 import { industryIds } from "@/lib/site";
 
-export default async function CasesSection() {
+export default async function CasesSection({ headingLevel = "h2" }: { headingLevel?: "h1" | "h2" }) {
+  const Heading = headingLevel;
   const t = await getTranslations("cases");
   const items = t.raw("items") as {
     title: string;
@@ -17,9 +18,9 @@ export default async function CasesSection() {
       <div className="container-x">
         <Reveal>
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-3xl font-bold text-ink sm:text-4xl">
+            <Heading className="text-3xl font-bold text-ink sm:text-4xl">
               {t("title")}
-            </h2>
+            </Heading>
             <p className="mt-3 text-muted">{t("subtitle")}</p>
           </div>
         </Reveal>

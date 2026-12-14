@@ -12,6 +12,12 @@ import {
   Globe,
 } from "lucide-react";
 import { site } from "@/lib/site";
+import { pageAlternates } from "@/lib/seo";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  return { alternates: pageAlternates(locale, "/contact") };
+}
 
 export default async function ContactPage({
   params,

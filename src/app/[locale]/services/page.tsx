@@ -4,6 +4,12 @@ import { getTranslations } from "next-intl/server";
 import ProductCatalog from "@/components/ProductCatalog";
 import CtaSection from "@/components/CtaSection";
 import { getModelCount } from "@/lib/products";
+import { pageAlternates } from "@/lib/seo";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  return { alternates: pageAlternates(locale, "/services") };
+}
 
 export default async function ServicesPage({
   params,

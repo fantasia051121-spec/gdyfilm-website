@@ -4,6 +4,7 @@ import Reveal from "@/components/ui/Reveal";
 import CtaSection from "@/components/CtaSection";
 import { asset } from "@/lib/asset";
 import { slaDict } from "@/lib/sla-i18n";
+import { pageAlternates } from "@/lib/seo";
 import {
   ArrowRight,
   Award,
@@ -21,7 +22,7 @@ export async function generateMetadata({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "quality" });
-  return { title: t("metaTitle"), description: t("metaDesc") };
+  return { title: t("metaTitle"), description: t("metaDesc"), alternates: pageAlternates(locale, "/quality") };
 }
 
 export default async function QualityPage({

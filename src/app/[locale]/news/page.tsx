@@ -4,6 +4,12 @@ import type { Locale } from "@/i18n/routing";
 import Reveal from "@/components/ui/Reveal";
 import NewsCard from "@/components/NewsCard";
 import { Newspaper } from "lucide-react";
+import { pageAlternates } from "@/lib/seo";
+
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params;
+  return { alternates: pageAlternates(locale, "/news") };
+}
 
 export default async function NewsPage({
   params,

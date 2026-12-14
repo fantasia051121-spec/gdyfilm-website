@@ -15,9 +15,9 @@ export default async function AboutSection() {
             <span className="text-sm font-semibold uppercase tracking-wider text-brand-2">
               {t("subtitle")}
             </span>
-            <h2 className="mt-3 text-3xl font-bold text-ink sm:text-4xl">
+            <h1 className="mt-3 text-3xl font-bold text-ink sm:text-4xl">
               {t("title")}
-            </h2>
+            </h1>
             <p className="mt-5 text-lg leading-relaxed text-ink/90">
               {t("lead")}
             </p>

@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-20",
+  "note": "关键词分组用于 Meta 布局、内链锚文本与 GSC 排名跟踪分组。均为行业通用词，不含无法证实的排名承诺。",
+  "groups": [
+    {
+      "id": "A",
+      "name": "品类核心词 / Category head terms",
+      "intent": "交易 + 供应商筛选",
+      "landing": "/products",
+      "priority": "P0",
+      "terms": ["protective film manufacturer", "PE protective film", "PET protective film", "surface protection film", "protective film supplier"]
+    },
+    {
+      "id": "B",
+      "name": "基材与应用词 / Substrate & application",
+      "intent": "场景匹配",
+      "landing": "/cases",
+      "priority": "P0",
+      "terms": ["stainless steel protective film", "aluminum protective film", "glass protective film", "mirror finish protective film", "plastic sheet protective film"]
+    },
+    {
+      "id": "C",
+      "name": "技术参数词 / Technical specification",
+      "intent": "工程师查证",
+      "landing": "/docs",
+      "priority": "P0",
+      "terms": ["peel force g/in to N/25mm", "protective film thickness micron", "adhesion units conversion", "protective film residue test", "UV resistance protective film"]
+    },
+    {
+      "id": "D",
+      "name": "选型与比较词 / Selection & comparison",
+      "intent": "决策辅助",
+      "landing": "/selector",
+      "priority": "P1",
+      "terms": ["how to choose protective film", "PET vs PE protective film", "protective film selection guide", "protective film for laser cutting", "protective film dwell time"]
+    },
+    {
+      "id": "E",
+      "name": "区域与本地化词 / Regional",
+      "intent": "区域采购",
+      "landing": "/cases",
+      "priority": "P1",
+      "terms": ["Vietnam protective film supplier", "Thailand protective film manufacturer", "Indonesia PE protective film", "Malaysia protective film supplier", "Middle East protective film"]
+    },
+    {
+      "id": "F",
+      "name": "供应商与准入词 / Supplier & compliance",
+      "intent": "资质核验",
+      "landing": "/quality",
+      "priority": "P1",
+      "terms": ["ISO 9001 protective film manufacturer", "custom protective film", "protective film test report", "RoHS REACH protective film", "protective film MOQ"]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "updatedAt": "2026-10-20",
+  "routes": {
+    "/": {
+      "en": {
+        "title": "GDY — PET & PE Protective Film Manufacturer | Technical Reference",
+        "description": "Shenzhen Guangdayuan Film Co., Ltd. — 72 documented protective film models across 6 series, with peel force, thickness and substrate data, test protocols and selection guidance for industrial buyers.",
+        "h1": "Protective Film Specifications, Selection & Test Data",
+        "keywords": ["protective film manufacturer", "PE protective film", "PET protective film", "surface protection film"]
+      },
+      "zh": {
+        "title": "光大远 GDY — PE/PET 保护膜制造商｜技术参数与选型资料",
+        "description": "深圳光大远薄膜：6 大系列 72 个型号，公开剥离力、厚度、适用基材等参数，提供测试协议、选型器与技术文档，面向工业采购与工程师。",
+        "h1": "保护膜技术参数、选型与测试资料",
+        "keywords": ["保护膜厂家", "PE保护膜", "PET保护膜", "表面保护膜"]
+      }
+    },
+    "/products": {
+      "en": {
+        "title": "Protective Film Models & Specifications | GDY Product Catalog",
+        "description": "Browse 72 protective film models by series, substrate, thickness, peel force and application. Every model has its own indexable specification page.",
+        "h1": "Protective Film Models & Specifications",
+        "keywords": ["protective film specifications", "protective film catalog", "PE film models"]
+      },
+      "zh": {
+        "title": "保护膜型号与技术参数｜光大远产品目录",
+        "description": "按系列、基材、厚度、剥离力与应用场景检索 72 个保护膜型号，每个型号均有独立参数页。",
+        "h1": "保护膜型号与技术参数"
+      }
+    },
+    "/quality": {
+      "en": {
+        "title": "Quality Control, Certifications & Sample Test Protocol | GDY",
+        "description": "Quality system, coating and inspection equipment, incoming-to-outgoing QC flow, certification disclosures and a downloadable blank sample test record template.",
+        "h1": "Quality Control & Test Protocol",
+        "keywords": ["protective film quality control", "ISO 9001 protective film", "sample test protocol"]
+      },
+      "zh": {
+        "title": "品质管控、认证与样品测试协议｜光大远",
+        "description": "质量体系、涂布与检测设备、来料到出货质检流程、认证披露，以及可下载的空白样品测试记录表。",
+        "h1": "品质管控与测试协议"
+      }
+    },
+    "/selector": {
+      "en": {
+        "title": "Protective Film Selector — Find a Model in 60 Seconds",
+        "description": "Answer five questions on substrate, surface finish, process, dwell time and peel force to shortlist matching GDY models from the 72-model catalog.",
+        "h1": "Find the Right Protective Film in 60 Seconds",
+        "keywords": ["how to choose protective film", "protective film selector", "protective film selection guide"]
+      },
+      "zh": {
+        "title": "保护膜选型器 — 60 秒匹配型号｜光大远",
+        "description": "按基材、表面、工艺、存放周期与粘力五步筛选，从 72 个型号中得到候选清单。",
+        "h1": "60 秒找到合适的保护膜"
+      }
+    },
+    "/docs": {
+      "en": {
+        "title": "Technical Documentation, Solutions & Whitepapers | GDY",
+        "description": "Technical documents on peel force units, adhesion drift, substrate compatibility and test methods, plus application solutions and whitepapers for protective film buyers.",
+        "h1": "Technical Documentation & Solutions",
+        "keywords": ["protective film technical documentation", "peel force units", "protective film whitepaper"]
+      },
+      "zh": {
+        "title": "技术文档、方案与白皮书｜光大远",
+        "description": "剥离力单位换算、粘力增长、基材适配与测试方法等技术文档，以及应用方案与白皮书。",
+        "h1": "技术文档与解决方案"
+      }
+    },
+    "/cases": {
+      "en": {
+        "title": "Protective Film Application Cases by Industry | GDY",
+        "description": "Six industry application scenarios with the substrate, process and film selection logic behind each case.",
+        "h1": "Application Cases by Industry"
+      }
+    },
+    "/news": {
+      "en": {
+        "title": "Industry Notes & Technical Articles | GDY",
+        "description": "Daily-published technical and industry articles on protective film sourcing, process and specifications in seven languages.",
+        "h1": "Industry Notes & Technical Articles"
+      }
+    },
+    "/free-sample": {
+      "en": {
+        "title": "Free Protective Film Samples & Service Commitments | GDY",
+        "description": "Request samples of standard models, with written response, dispatch and delivery commitments and their scope of application.",
+        "h1": "Free Samples & Service Commitments"
+      }
+    }
+  },
+  "alt": {
+    "/images/products/gdy-007.jpg": {
+      "en": "GDY-007 PET protective film roll for optical and electronics surface protection",
+      "zh": "GDY-007 PET 保护膜卷，用于光学与电子表面保护"
+    }
+  }
+}

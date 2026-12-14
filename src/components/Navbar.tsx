@@ -7,6 +7,7 @@ import { Menu, X } from "lucide-react";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { asset } from "@/lib/asset";
 import { selectorDict } from "@/lib/selector-i18n";
+import { docsDict } from "@/lib/docs-i18n";
 
 const items = [
   { key: "home", href: "/" },
@@ -14,6 +15,7 @@ const items = [
   { key: "services", href: "/services" },
   { key: "cases", href: "/cases" },
   { key: "selector", href: "/selector" },
+  { key: "docs", href: "/docs" },
   { key: "quality", href: "/quality" },
   { key: "news", href: "/news" },
   { key: "faq", href: "/faq" },
@@ -24,7 +26,11 @@ export default function Navbar() {
   const t = useTranslations("nav");
   const locale = useLocale();
   const label = (key: string) =>
-    key === "selector" ? selectorDict(locale).navLabel : t(key);
+    key === "selector"
+      ? selectorDict(locale).navLabel
+      : key === "docs"
+      ? docsDict(locale).navLabel
+      : t(key);
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 

@@ -4,6 +4,7 @@ import { locales } from "@/i18n/routing";
 import { getProductSeries } from "@/lib/products";
 import { getIndustryIds } from "@/lib/industries";
 import { getNewsSlugs } from "@/lib/news";
+import { getDocSlugs } from "@/lib/docs";
 
 const SITE_URL = "https://www.gdyfilm.com";
 
@@ -14,6 +15,7 @@ const STATIC_PATHS = [
   "/services",
   "/cases",
   "/selector",
+  "/docs",
   "/quality",
   "/news",
   "/faq",
@@ -62,6 +64,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 新闻详情页
   for (const slug of getNewsSlugs()) {
     push(`/news/${slug}`, 0.5, "monthly");
+  }
+
+  // 技术文档 / 方案 / 案例 / 白皮书详情页（技术权威站核心内容层）
+  for (const slug of getDocSlugs()) {
+    push(`/docs/${slug}`, 0.7, "monthly");
   }
 
   return entries;

@@ -1,5 +1,6 @@
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { pageAlternates } from "@/lib/seo";
+import { seoTitleDescription } from "@/lib/seo-meta";
 import type { Locale } from "@/i18n/routing";
 import Hero from "@/components/Hero";
 import TrustStrip from "@/components/TrustStrip";
@@ -17,9 +18,11 @@ export async function generateMetadata({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
+  const seo = seoTitleDescription("/", locale);
   return {
-    title: t("title"),
-    description: t("description"),
+    title: seo.title || t("title"),
+    description: seo.description || t("description"),
+    keywords: seo.keywords,
     alternates: pageAlternates(locale, ""),
   };
 }

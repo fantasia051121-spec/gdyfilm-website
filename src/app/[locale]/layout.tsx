@@ -14,6 +14,7 @@ import ChatWidget from "@/components/ChatWidget";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
 import JsonLd from "@/components/JsonLd";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
+import { seoTitleDescription } from "@/lib/seo-meta";
 import { getProductSeries } from "@/lib/products";
 import "../globals.css";
 
@@ -28,10 +29,12 @@ export async function generateMetadata({
 }) {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
+  const seo = seoTitleDescription("/", locale);
   return {
     metadataBase: new URL("https://www.gdyfilm.com"),
-    title: t("title"),
-    description: t("description"),
+    title: seo.title || t("title"),
+    description: seo.description || t("description"),
+    keywords: seo.keywords,
     icons: { icon: "/favicon.png" },
   };
 }

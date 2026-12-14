@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useLocale } from "next-intl";
 
 type Tab = "news" | "company" | "content" | "faq" | "products" | "knowledge";
 type Status = { kind: "idle" | "loading" | "ok" | "error"; msg: string; link?: string };
@@ -1202,6 +1203,7 @@ const TABS: { k: Tab; label: string }[] = [
 ];
 
 export default function AdminPage() {
+  const locale = useLocale();
   const [tab, setTab] = useState<Tab>("news");
   const [pw, setPw] = useState("");
 
@@ -1215,6 +1217,12 @@ export default function AdminPage() {
           <p className="mt-1 text-sm text-slate-500">
             无需改代码：公司信息、产品、案例、首页文案、新闻、常见问题均可在此直接更新并发布上线。
           </p>
+          <a
+            href={`/${locale}/admin/seo`}
+            className="mt-3 inline-flex rounded-lg bg-slate-800 px-3 py-1.5 text-xs font-semibold text-white transition hover:bg-slate-700"
+          >
+            SEO / 技术权威站控制台 →
+          </a>
 
           <div className="mt-4">
             <label className="mb-1 block text-sm font-medium text-slate-700">

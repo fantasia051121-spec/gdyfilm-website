@@ -15,6 +15,7 @@ import { asset } from "@/lib/asset";
 import { locales } from "@/i18n/routing";
 import { site } from "@/lib/site";
 import JsonLd from "@/components/JsonLd";
+import { getRouteSeo, getImageAlt } from "@/lib/seo-meta";
 import {
   pageAlternates,
   productJsonLd,
@@ -72,15 +73,18 @@ export async function generateMetadata({
     locale === "zh" && geo
       ? geo.description
       : `${model.code} ${model.name}. ${tagline}${specText ? ` Specs: ${specText}.` : ""}${apps ? ` Applications: ${apps}.` : ""} Free samples from a 20-year ISO 9001 manufacturer.`;
+  const override = getRouteSeo(`/products/${model.code}`, locale);
+  const finalTitle = override.title || title;
+  const finalDescription = override.description || description;
   return {
-    title,
-    description,
-    keywords: locale === "zh" && geo ? geo.keywords : undefined,
+    title: finalTitle,
+    description: finalDescription,
+    keywords: override.keywords || (locale === "zh" && geo ? geo.keywords : undefined),
     alternates: pageAlternates(locale, `/products/${model.code}`),
     openGraph: {
       title,
       description,
-      images: [{ url: model.image, alt: `${model.code} ${model.name}` }],
+      images: [{ url: model.image, alt: getImageAlt(model.image, locale, `${model.code} ${model.name}`) }],
     },
   };
 }
@@ -163,7 +167,7 @@ export default async function ProductDetailPage({
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={asset(model.image)}
-                alt={`${model.code} ${model.name}`}
+                alt={getImageAlt(model.image, locale, `${model.code} ${model.name}`)}
                 className="h-72 w-full object-contain sm:h-96"
               />
             </div>
@@ -175,7 +179,7 @@ export default async function ProductDetailPage({
                 {model.code}
               </span>
               <h1 className="mt-4 text-3xl font-bold leading-tight text-ink sm:text-4xl">
-                {model.name}
+                {getRouteSeo(`/products/${model.code}`, locale).h1 || model.name}
               </h1>
               {model.tagline && (
                 <p className="mt-3 text-base leading-relaxed text-muted sm:text-lg">

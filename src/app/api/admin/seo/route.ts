@@ -1,5 +1,4 @@
 import { NextRequest, NextResponse } from "next/server";
-import yaml from "js-yaml";
 import matter from "gray-matter";
 import { adminOk, adminUnauthorized, gscNotConfigured } from "@/lib/admin-auth";
 import { repoRead, repoList, repoWrite } from "@/lib/admin-repo";
@@ -61,7 +60,11 @@ export async function GET(req: NextRequest) {
 
   try {
     if (action === "status") {
-      const sitemaps = gscConfigured() ? await listSitemaps() : null;
+      let sitemaps: any = null;
+      if (gscConfigured()) {
+        try { sitemaps = await listSitemaps(); }
+        catch (e: any) { sitemaps = { ok: false, status: 0, data: { error: { message: e?.message || String(e) } } }; }
+      }
       return ok({
         site: SITE,
         routes: SEO_ROUTES,
@@ -195,7 +198,10 @@ export async function POST(req: NextRequest) {
       if (!/^[a-z0-9][a-z0-9-]{2,80}$/.test(slug)) return bad("slug 只允许小写字母、数字与连字符，长度 3–81。");
       const allowed = ["guide", "solution", "case", "whitepaper"];
       if (!allowed.includes(doc.type)) return bad("type 必须是 guide / solution / case / whitepaper。");
-      const date = /^\d{4}-\d{2}-\d{2}$/.test(doc.date || "") ? doc.date : new Date().toISOString().slice(0, 10);
+      // 日期必须由编辑显式填写，绝不用服务器时间自动补 —— 避免与用户侧时钟不一致造成「时间提前」争议
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(doc.date || ""))
+        return bad("date 必须显式填写且格式为 YYYY-MM-DD（请使用执行当天日期，不得提前）。");
+      const date = doc.date;
       const title = doc.title || {}, excerpt = doc.excerpt || {}, bodyMap = doc.body || {};
       for (const loc of LOCALES) {
         if (!String(title[loc] || "").trim()) return bad(`缺少 ${loc} 的 title`);
@@ -210,7 +216,8 @@ export async function POST(req: NextRequest) {
         fm.excerpt[loc] = String(excerpt[loc]).trim();
         fm.body[loc] = bodyMap[loc].map((x: any) => String(x).trim()).filter(Boolean);
       }
-      const md = `---\n${yaml.dump(fm, { lineWidth: -1, noRefs: true, sortKeys: false })}---\n`;
+      // frontmatter 用 JSON flow 风格（YAML 1.2 兼容），与种子文档一致，避免 CJS 默认导出问题
+      const md = `---\n${JSON.stringify(fm)}---\n`;
       const r = await repoWrite(`content/docs/${slug}.md`, md, `docs: ${doc.type} ${slug} via admin`);
       if (!r.ok) return bad(r.error || "提交 GitHub 失败", 500);
       return ok({ mode: "github", commitUrl: r.commitUrl, note: "技术文档已提交，Vercel 重建后进入 /{locale}/docs 与 sitemap。" });

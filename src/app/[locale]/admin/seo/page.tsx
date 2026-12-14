@@ -201,7 +201,7 @@ function MetaEditor({ api, pw }: { api: ReturnType<typeof useApi>; pw: string })
 }
 
 /* ---------------- 技术文档 ---------------- */
-const emptyDoc = () => ({ slug: "", date: new Date().toISOString().slice(0, 10), type: "guide", cover: "", title: {}, excerpt: {}, body: {} });
+const emptyDoc = () => ({ slug: "", date: "", type: "guide", cover: "", title: {}, excerpt: {}, body: {} });
 
 function DocsEditor({ api, pw }: { api: ReturnType<typeof useApi>; pw: string }) {
   const [list, setList] = useState<any[]>([]);
@@ -250,7 +250,7 @@ function DocsEditor({ api, pw }: { api: ReturnType<typeof useApi>; pw: string })
           <h3 className="text-sm font-semibold text-slate-700">{doc.slug ? "编辑文档" : "新建文档"}</h3>
           <div className="grid gap-2 sm:grid-cols-2">
             <input className={inputCls} placeholder="slug，如 peel-force-test-conditions" value={doc.slug} onChange={(e) => set("slug", e.target.value)} />
-            <input className={inputCls} placeholder="日期 YYYY-MM-DD" value={doc.date} onChange={(e) => set("date", e.target.value)} />
+            <input className={inputCls} placeholder="日期 YYYY-MM-DD（必填，填执行当天）" value={doc.date} onChange={(e) => set("date", e.target.value)} />
             <select className={inputCls} value={doc.type} onChange={(e) => set("type", e.target.value)}>
               {DOC_TYPES.map((t) => <option key={t.k} value={t.k}>{t.label}</option>)}
             </select>

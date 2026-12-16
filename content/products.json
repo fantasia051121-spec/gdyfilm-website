@@ -16729,6 +16729,4650 @@
           "enabled": true
         }
       ]
+    },
+    {
+      "id": "pp-protective-film",
+      "code": "PP",
+      "order": 8,
+      "name": {
+        "zh": "PP 保护膜系列",
+        "en": "PP Protective Film Series",
+        "vi": "Dòng màng bảo vệ PP",
+        "th": "กลุ่มฟิล์มป้องกัน PP",
+        "id": "Seri Film Pelindung PP",
+        "ms": "Siri Filem Pelindung PP",
+        "ar": "سلسلة أفلام الحماية PP"
+      },
+      "intro": {
+        "zh": "光大远 PP 膜以 BOPP / CPP 为基材，涂以压敏胶粘剂而成，目前生产的产品有 BOPP 保护膜与 CPP 保护膜。具有很好的吸附性和粘结性，可用于 LCD 表面、亚克力板材表面，也适用于各类 IT 电子产品与光电部件、汽车漆面保护。",
+        "en": "GDY PP films use BOPP / CPP base film coated with pressure-sensitive adhesive, currently available as BOPP and CPP protective films. Good adsorption and bonding for LCD surfaces, acrylic panels, IT electronics, optical components and automotive paint protection.",
+        "vi": "Màng PP của GDY dùng nền BOPP / CPP phủ keo nhạy áp lực, hiện có màng bảo vệ BOPP và CPP; bám dính tốt cho bề mặt LCD, tấm acrylic, thiết bị IT, linh kiện quang học và sơn ô tô.",
+        "th": "ฟิล์ม PP ของ GDY ใช้ฟิล์มฐาน BOPP / CPP เคลือบกาวไวต่อแรงกด ปัจจุบันมีฟิล์มป้องกัน BOPP และ CPP ยึดติดดีสำหรับพื้นผิว LCD แผ่นอะคริลิก อุปกรณ์ IT ชิ้นส่วนออปติก และสีรถยนต์",
+        "id": "Film PP GDY berbasis BOPP / CPP berlapis perekat peka tekanan, kini tersedia film pelindung BOPP dan CPP; daya rekat baik untuk permukaan LCD, panel akrilik, perangkat IT, komponen optik dan cat otomotif.",
+        "ms": "Filem PP GDY menggunakan filem asas BOPP / CPP bersalut pelekat peka tekanan, kini ada filem pelindung BOPP dan CPP; lekatan baik untuk permukaan LCD, panel akrilik, peranti IT, komponen optik dan cat automotif.",
+        "ar": "تستخدم أفلام PP من GDY طبقة أساس BOPP / CPP مطلية بلاصق حساس للضغط، وتتوفر حالياً كأفلام حماية BOPP وCPP، مع التصاق جيد لأسطح LCD وألواح الأكريليك والأجهزة الإلكترونية والمكونات البصرية وطلاء السيارات."
+      },
+      "seoIntro": {
+        "zh": "PP 保护膜系列提供 BOPP 保护膜与 CPP 保护膜两个型号，逐型号公开基材、胶水类型、基膜厚度、胶厚、剥离力、宽度与长度等参数；CPP 耐高温软化点约 140℃，适合 IMD / IML 工艺。",
+        "en": "The PP protective film series covers BOPP and CPP films with per-model base film, adhesive, thickness, peel, width and length data. CPP withstands a softening point around 140°C for IMD / IML processes.",
+        "vi": "Dòng màng bảo vệ PP gồm BOPP và CPP, công bố thông số nền, keo, độ dày, lực bóc, chiều rộng và chiều dài theo từng mã; CPP chịu điểm mềm khoảng 140°C cho quy trình IMD / IML.",
+        "th": "กลุ่มฟิล์มป้องกัน PP ประกอบด้วย BOPP และ CPP พร้อมข้อมูลชั้นฐาน กาว ความหนา แรงลอก ความกว้างและความยาวแยกตามรุ่น CPP ทนจุดอ่อนตัวราว 140°C สำหรับกระบวนการ IMD / IML",
+        "id": "Seri film pelindung PP mencakup BOPP dan CPP dengan data lapisan dasar, perekat, ketebalan, daya kupas, lebar dan panjang per model; CPP tahan titik lunak sekitar 140°C untuk proses IMD / IML.",
+        "ms": "Siri filem pelindung PP merangkumi BOPP dan CPP dengan data lapisan asas, pelekat, ketebalan, daya kupas, lebar dan panjang setiap model; CPP tahan takat lembut sekitar 140°C untuk proses IMD / IML.",
+        "ar": "تغطي سلسلة أفلام الحماية PP طرازي BOPP وCPP مع بيانات طبقة الأساس واللاصق والسماكة وقوة التقشير والعرض والطول لكل طراز؛ يتحمل CPP نقطة تليّن حوالي 140°م لعمليات IMD / IML."
+      },
+      "cover": "/images/products/pp-film-series-cover.jpg",
+      "enabled": true,
+      "models": [
+        {
+          "id": "gdy-073-bopp-protective-film",
+          "code": "GDY-073",
+          "enabled": true,
+          "order": 1,
+          "name": {
+            "zh": "BOPP 保护膜",
+            "en": "BOPP Protective Film",
+            "vi": "BOPP Màng bảo vệ",
+            "th": "BOPP ฟิล์มป้องกัน",
+            "id": "BOPP Film Pelindung",
+            "ms": "BOPP Filem Pelindung",
+            "ar": "BOPP فيلم حماية"
+          },
+          "tagline": {
+            "zh": "强度和硬度比 PE 高，贴合性能好，粘着力经时变化小；具有再剥性，剥离后无残胶，透明性好。",
+            "en": "Higher strength and stiffness than PE with stable adhesion over time; removable without residue and good transparency.",
+            "vi": "Bền và cứng hơn PE, bám dính tốt, lực dính ổn định theo thời gian",
+            "th": "แข็งแรงและแข็งกว่า PE ยึดติดดี แรงยึดติดคงที่ตามเวลา",
+            "id": "Lebih kuat dan kaku dari PE, daya rekat stabil seiring waktu",
+            "ms": "Lebih kuat dan kaku berbanding PE, daya lekat stabil mengikut masa",
+            "ar": "أعلى صلابة ومتانة من PE، التصاق جيد وثبات قوة اللصق مع الوقت"
+          },
+          "highlights": {
+            "zh": [
+              "强度与硬度高于 PE，贴合性能好，粘着力经时变化小",
+              "具有再剥性，剥离后无残胶，透明性好"
+            ],
+            "en": [
+              "Higher strength and stiffness than PE, good conformability, stable adhesion over time",
+              "Removable without residue, good transparency"
+            ],
+            "vi": [
+              "Bền và cứng hơn PE, bám dính tốt, lực dính ổn định theo thời gian",
+              "Bóc lại được, không để lại keo, độ trong tốt"
+            ],
+            "th": [
+              "แข็งแรงและแข็งกว่า PE ยึดติดดี แรงยึดติดคงที่ตามเวลา",
+              "ลอกออกได้ไม่มีคราบกาว ใสดี"
+            ],
+            "id": [
+              "Lebih kuat dan kaku dari PE, daya rekat stabil seiring waktu",
+              "Dapat dilepas tanpa sisa, transparansi baik"
+            ],
+            "ms": [
+              "Lebih kuat dan kaku berbanding PE, daya lekat stabil mengikut masa",
+              "Boleh ditanggalkan tanpa sisa, ketelusan baik"
+            ],
+            "ar": [
+              "أعلى صلابة ومتانة من PE، التصاق جيد وثبات قوة اللصق مع الوقت",
+              "قابل للإزالة دون بقايا، شفافية جيدة"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "BOPP / CPP 基材层",
+              "压敏胶层"
+            ],
+            "en": [
+              "BOPP / CPP base film",
+              "Pressure-sensitive adhesive layer"
+            ],
+            "vi": [
+              "Lớp nền BOPP / CPP",
+              "Lớp keo nhạy áp lực"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม BOPP / CPP",
+              "ชั้นกาวไวต่อแรงกด"
+            ],
+            "id": [
+              "Lapisan dasar BOPP / CPP",
+              "Lapisan perekat peka tekanan"
+            ],
+            "ms": [
+              "Lapisan asas filem BOPP / CPP",
+              "Lapisan pelekat peka tekanan"
+            ],
+            "ar": [
+              "طبقة أساس BOPP / CPP",
+              "طبقة لاصق حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "BOPP"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Acrylic"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "40~80",
+              "unit": "μm"
+            },
+            {
+              "id": "release-thickness",
+              "label": {
+                "zh": "离型膜厚度",
+                "en": "Release liner thickness",
+                "vi": "Độ dày màng lót",
+                "th": "ความหนาแผ่นรอง",
+                "id": "Ketebalan lapisan pelepas",
+                "ms": "Ketebalan lapisan pelepas",
+                "ar": "سماكة البطانة"
+              },
+              "value": "—",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "5~10",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "1~200",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "max-width",
+              "label": {
+                "zh": "最大宽度",
+                "en": "Maximum width",
+                "vi": "Chiều rộng tối đa",
+                "th": "ความกว้างสูงสุด",
+                "id": "Lebar maksimum",
+                "ms": "Lebar maksimum",
+                "ar": "أقصى عرض"
+              },
+              "value": "1290",
+              "unit": "mm"
+            },
+            {
+              "id": "standard-width",
+              "label": {
+                "zh": "标准宽度",
+                "en": "Standard width",
+                "vi": "Chiều rộng tiêu chuẩn",
+                "th": "ความกว้างมาตรฐาน",
+                "id": "Lebar standar",
+                "ms": "Lebar piawai",
+                "ar": "العرض القياسي"
+              },
+              "value": "1100",
+              "unit": "mm"
+            },
+            {
+              "id": "standard-length",
+              "label": {
+                "zh": "标准长度",
+                "en": "Standard length",
+                "vi": "Chiều dài tiêu chuẩn",
+                "th": "ความยาวมาตรฐาน",
+                "id": "Panjang standar",
+                "ms": "Panjang piawai",
+                "ar": "الطول القياسي"
+              },
+              "value": "200",
+              "unit": "m"
+            },
+            {
+              "id": "antistatic",
+              "label": {
+                "zh": "抗静电处理",
+                "en": "Anti-static treatment",
+                "vi": "Xử lý chống tĩnh điện",
+                "th": "การเคลือบป้องกันไฟฟ้าสถิต",
+                "id": "Perawatan anti-statis",
+                "ms": "Rawatan anti-statik",
+                "ar": "معالجة مضادة للكهرباء الساكنة"
+              },
+              "value": "—"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Transparent"
+            },
+            {
+              "id": "special",
+              "label": {
+                "zh": "特殊处理",
+                "en": "Special treatment",
+                "vi": "Xử lý đặc biệt",
+                "th": "การเคลือบพิเศษ",
+                "id": "Perlakuan khusus",
+                "ms": "Rawatan khas",
+                "ar": "معالجة خاصة"
+              },
+              "value": "—"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "电子电器外壳表面保护",
+              "电子光学玻璃表面保护",
+              "金属外壳与铝板表面保护"
+            ],
+            "en": [
+              "Electronic and appliance housings",
+              "Electronic and optical glass",
+              "Metal housings and aluminium sheets"
+            ],
+            "vi": [
+              "Vỏ thiết bị điện tử và điện gia dụng",
+              "Kính quang học và điện tử",
+              "Vỏ kim loại và tấm nhôm"
+            ],
+            "th": [
+              "เปลือกเครื่องใช้ไฟฟ้าและอิเล็กทรอนิกส์",
+              "กระจกอิเล็กทรอนิกส์และออปติก",
+              "เปลือกโลหะและแผ่นอลูมิเนียม"
+            ],
+            "id": [
+              "Rumah perangkat elektronik dan peralatan rumah tangga",
+              "Kaca elektronik dan optik",
+              "Rumah logam dan lembaran aluminium"
+            ],
+            "ms": [
+              "Sarung elektronik dan peralatan elektrik",
+              "Kaca elektronik dan optik",
+              "Sarung logam dan kepingan aluminium"
+            ],
+            "ar": [
+              "هياكل الأجهزة الإلكترونية والكهربائية",
+              "الزجاج الإلكتروني والبصري",
+              "الهياكل المعدنية وألواح الألمنيوم"
+            ]
+          },
+          "image": "/images/products/gdy-073-bopp-protective-film.jpg"
+        },
+        {
+          "id": "gdy-074-cpp-protective-film",
+          "code": "GDY-074",
+          "enabled": true,
+          "order": 2,
+          "name": {
+            "zh": "CPP 保护膜",
+            "en": "CPP Protective Film",
+            "vi": "CPP Màng bảo vệ",
+            "th": "CPP ฟิล์มป้องกัน",
+            "id": "CPP Film Pelindung",
+            "ms": "CPP Filem Pelindung",
+            "ar": "CPP فيلم حماية"
+          },
+          "tagline": {
+            "zh": "耐高温性能好，软化点约 140℃；排气性好，挺度与手感佳，防湿防潮并具一定阻氧性与耐油性。",
+            "en": "Heat resistant with a softening point around 140°C, good air release and stiffness, moisture- and oil-resistant with some oxygen barrier.",
+            "vi": "Chịu nhiệt, điểm mềm khoảng 140°C, thoát khí tốt, độ cứng và cảm giác tay tốt",
+            "th": "ทนความร้อน จุดอ่อนตัวราว 140°C ระบายอากาศดี มีความแข็งและสัมผัสที่ดี",
+            "id": "Tahan panas, titik lunak sekitar 140°C, pelepasan udara baik, kaku dan enak digenggam",
+            "ms": "Tahan haba, takat lembut sekitar 140°C, pelepasan udara baik, kekakuan dan sentuhan baik",
+            "ar": "مقاوم للحرارة بنقطة تليّن حوالي 140°م، تصريف هواء جيد وصلابة ملموسة"
+          },
+          "highlights": {
+            "zh": [
+              "耐高温，软化点约 140℃，排气性好，挺度与手感佳",
+              "防湿防潮，具一定阻氧性与耐油性，适合 IMD / IML 工艺"
+            ],
+            "en": [
+              "Heat resistant with a softening point around 140°C, good air release and stiffness",
+              "Moisture- and oil-resistant with some oxygen barrier, suited to IMD / IML processes"
+            ],
+            "vi": [
+              "Chịu nhiệt, điểm mềm khoảng 140°C, thoát khí tốt, độ cứng và cảm giác tay tốt",
+              "Chống ẩm, chống dầu, cản oxy nhất định, phù hợp quy trình IMD / IML"
+            ],
+            "th": [
+              "ทนความร้อน จุดอ่อนตัวราว 140°C ระบายอากาศดี มีความแข็งและสัมผัสที่ดี",
+              "กันชื้น กันน้ำมัน ต้านออกซิเจนได้บางส่วน เหมาะกับกระบวนการ IMD / IML"
+            ],
+            "id": [
+              "Tahan panas, titik lunak sekitar 140°C, pelepasan udara baik, kaku dan enak digenggam",
+              "Tahan lembap dan minyak, penghalang oksigen terbatas, cocok untuk IMD / IML"
+            ],
+            "ms": [
+              "Tahan haba, takat lembut sekitar 140°C, pelepasan udara baik, kekakuan dan sentuhan baik",
+              "Tahan lembap dan minyak, penghalang oksigen terhad, sesuai untuk IMD / IML"
+            ],
+            "ar": [
+              "مقاوم للحرارة بنقطة تليّن حوالي 140°م، تصريف هواء جيد وصلابة ملموسة",
+              "مقاوم للرطوبة والزيوت مع حاجز أكسجين جزئي، مناسب لعمليات IMD / IML"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "BOPP / CPP 基材层",
+              "压敏胶层"
+            ],
+            "en": [
+              "BOPP / CPP base film",
+              "Pressure-sensitive adhesive layer"
+            ],
+            "vi": [
+              "Lớp nền BOPP / CPP",
+              "Lớp keo nhạy áp lực"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม BOPP / CPP",
+              "ชั้นกาวไวต่อแรงกด"
+            ],
+            "id": [
+              "Lapisan dasar BOPP / CPP",
+              "Lapisan perekat peka tekanan"
+            ],
+            "ms": [
+              "Lapisan asas filem BOPP / CPP",
+              "Lapisan pelekat peka tekanan"
+            ],
+            "ar": [
+              "طبقة أساس BOPP / CPP",
+              "طبقة لاصق حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "CPP"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Acrylic / Rubber"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "40~100",
+              "unit": "μm"
+            },
+            {
+              "id": "release-thickness",
+              "label": {
+                "zh": "离型膜厚度",
+                "en": "Release liner thickness",
+                "vi": "Độ dày màng lót",
+                "th": "ความหนาแผ่นรอง",
+                "id": "Ketebalan lapisan pelepas",
+                "ms": "Ketebalan lapisan pelepas",
+                "ar": "سماكة البطانة"
+              },
+              "value": "—",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "2~6",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "5~500",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "max-width",
+              "label": {
+                "zh": "最大宽度",
+                "en": "Maximum width",
+                "vi": "Chiều rộng tối đa",
+                "th": "ความกว้างสูงสุด",
+                "id": "Lebar maksimum",
+                "ms": "Lebar maksimum",
+                "ar": "أقصى عرض"
+              },
+              "value": "1400",
+              "unit": "mm"
+            },
+            {
+              "id": "standard-width",
+              "label": {
+                "zh": "标准宽度",
+                "en": "Standard width",
+                "vi": "Chiều rộng tiêu chuẩn",
+                "th": "ความกว้างมาตรฐาน",
+                "id": "Lebar standar",
+                "ms": "Lebar piawai",
+                "ar": "العرض القياسي"
+              },
+              "value": "1030",
+              "unit": "mm"
+            },
+            {
+              "id": "standard-length",
+              "label": {
+                "zh": "标准长度",
+                "en": "Standard length",
+                "vi": "Chiều dài tiêu chuẩn",
+                "th": "ความยาวมาตรฐาน",
+                "id": "Panjang standar",
+                "ms": "Panjang piawai",
+                "ar": "الطول القياسي"
+              },
+              "value": "300 / 500 / 1000",
+              "unit": "m"
+            },
+            {
+              "id": "antistatic",
+              "label": {
+                "zh": "抗静电处理",
+                "en": "Anti-static treatment",
+                "vi": "Xử lý chống tĩnh điện",
+                "th": "การเคลือบป้องกันไฟฟ้าสถิต",
+                "id": "Perawatan anti-statis",
+                "ms": "Rawatan anti-statik",
+                "ar": "معالجة مضادة للكهرباء الساكنة"
+              },
+              "value": "—"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Transparent / Blue / Yellow / Green"
+            },
+            {
+              "id": "special",
+              "label": {
+                "zh": "特殊处理",
+                "en": "Special treatment",
+                "vi": "Xử lý đặc biệt",
+                "th": "การเคลือบพิเศษ",
+                "id": "Perlakuan khusus",
+                "ms": "Rawatan khas",
+                "ar": "معالجة خاصة"
+              },
+              "value": "—"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "增光片、扩散片、导光板等光学片材",
+              "IMD / IML 电子制造工艺流程",
+              "金属外壳与铝板表面保护"
+            ],
+            "en": [
+              "Brightness enhancement, diffuser and light-guide sheets",
+              "IMD / IML electronic manufacturing processes",
+              "Metal housings and aluminium sheets"
+            ],
+            "vi": [
+              "Tấm tăng sáng, khuếch tán và dẫn sáng",
+              "Quy trình sản xuất điện tử IMD / IML",
+              "Vỏ kim loại và tấm nhôm"
+            ],
+            "th": [
+              "แผ่นเพิ่มความสว่าง กระจายแสง และนำแสง",
+              "กระบวนการผลิตอิเล็กทรอนิกส์ IMD / IML",
+              "เปลือกโลหะและแผ่นอลูมิเนียม"
+            ],
+            "id": [
+              "Lembaran peningkat cahaya, difuser dan pemandu cahaya",
+              "Proses manufaktur elektronik IMD / IML",
+              "Rumah logam dan lembaran aluminium"
+            ],
+            "ms": [
+              "Kepingan peningkat cahaya, peresap dan panduan cahaya",
+              "Proses pembuatan elektronik IMD / IML",
+              "Sarung logam dan kepingan aluminium"
+            ],
+            "ar": [
+              "ألواح تعزيز السطوح والناشرات وأدلة الضوء",
+              "عمليات التصنيع الإلكتروني IMD / IML",
+              "الهياكل المعدنية وألواح الألمنيوم"
+            ]
+          },
+          "image": "/images/products/gdy-074-cpp-protective-film.jpg"
+        }
+      ]
+    },
+    {
+      "id": "masking-paper",
+      "code": "PAPER",
+      "order": 9,
+      "name": {
+        "zh": "保护纸与定位纸系列",
+        "en": "Masking Paper & Positioning Paper Series",
+        "vi": "Dòng giấy bảo vệ và giấy định vị",
+        "th": "กลุ่มกระดาษป้องกันและกระดาษจัดตำแหน่ง",
+        "id": "Seri Kertas Pelindung & Kertas Posisi",
+        "ms": "Siri Kertas Pelindung & Kertas Kedudukan",
+        "ar": "سلسلة ورق الحماية وورق التموضع"
+      },
+      "intro": {
+        "zh": "光大远保护纸包括通用保护纸、出口保护纸、防水保护纸、聚酯保护纸、水敏保护纸以及定位纸。以进口牛皮纸为基材，以天然乳胶和增粘树脂作为压敏胶主要材料，配以特定助剂经涂布、包装等工序而成。",
+        "en": "GDY masking paper covers general-purpose, export, waterproof, polyester, water-activated and positioning papers. Imported kraft paper is coated with natural latex and tackifying resin plus specific additives, then converted and packed.",
+        "vi": "Giấy bảo vệ GDY gồm các loại thông dụng, xuất khẩu, chống thấm, polyester, kích hoạt bằng nước và giấy định vị; nền giấy kraft nhập khẩu phủ latex tự nhiên và nhựa tăng dính cùng phụ gia chuyên biệt.",
+        "th": "กระดาษป้องกัน GDY ประกอบด้วยแบบอเนกประสงค์ ส่งออก กันน้ำ โพลีเอสเตอร์ ใช้น้ำกระตุ้น และกระดาษจัดตำแหน่ง ใช้กระดาษคราฟต์นำเข้าเคลือบลาเท็กซ์ธรรมชาติและเรซินเพิ่มความเหนียว",
+        "id": "Kertas pelindung GDY meliputi jenis umum, ekspor, kedap air, poliester, aktivasi air dan kertas posisi; kertas kraft impor dilapisi lateks alami dan resin penambah lengket.",
+        "ms": "Kertas pelindung GDY merangkumi jenis am, eksport, kalis air, poliester, diaktifkan air dan kertas kedudukan; kertas kraf import disalut lateks semula jadi dan resin penambah lekit.",
+        "ar": "يشمل ورق الحماية من GDY الأنواع العام والتصديري والمقاوم للماء والبوليستر والمُنشّط بالماء وورق التموضع، بأساس ورق كرافت مستورد مطلي باللاتكس الطبيعي وراتنجات زيادة الالتصاق."
+      },
+      "seoIntro": {
+        "zh": "保护纸与定位纸系列覆盖通用、出口、防水、聚酯家具板材与水敏保护纸五个型号，逐型号公开胶水类型、基材、原纸重量、剥离力、宽长范围与颜色，便于按板材与贴标工艺选型。",
+        "en": "The masking paper series covers general-purpose, export, waterproof, polyester furniture board and water-activated papers, with per-model adhesive, base paper, grammage, peel, width/length range and colour data.",
+        "vi": "Dòng giấy bảo vệ gồm thông dụng, xuất khẩu, chống thấm, tấm nội thất polyester và kích hoạt bằng nước, công bố loại keo, giấy nền, định lượng, lực bóc, dải khổ và màu theo từng mã.",
+        "th": "กลุ่มกระดาษป้องกันประกอบด้วยแบบอเนกประสงค์ ส่งออก กันน้ำ แผ่นเฟอร์นิเจอร์โพลีเอสเตอร์ และใช้น้ำกระตุ้น พร้อมข้อมูลกาว กระดาษฐาน น้ำหนัก แรงลอก ช่วงขนาดและสีแยกตามรุ่น",
+        "id": "Seri kertas pelindung mencakup umum, ekspor, kedap air, papan furnitur poliester dan aktivasi air, dengan data perekat, kertas dasar, gramatur, daya kupas, rentang ukuran dan warna per model.",
+        "ms": "Siri kertas pelindung merangkumi am, eksport, kalis air, papan perabot poliester dan diaktifkan air, dengan data pelekat, kertas asas, berat, daya kupas, julat saiz dan warna setiap model.",
+        "ar": "تغطي سلسلة ورق الحماية الأنواع العام والتصديري والمقاوم للماء وألواح الأثاث البوليستر والمُنشّط بالماء، مع بيانات اللاصق والورق الأساس والوزن وقوة التقشير ونطاق الأبعاد واللون لكل طراز."
+      },
+      "cover": "/images/products/masking-paper-series-cover.jpg",
+      "enabled": true,
+      "models": [
+        {
+          "id": "gdy-075-general-masking-paper",
+          "code": "GDY-075",
+          "enabled": true,
+          "order": 3,
+          "name": {
+            "zh": "通用 保护纸",
+            "en": "General-purpose Masking Paper",
+            "vi": "Thông dụng Giấy bảo vệ",
+            "th": "อเนกประสงค์ กระดาษป้องกัน",
+            "id": "Umum Kertas Pelindung",
+            "ms": "Kegunaan am Kertas Pelindung",
+            "ar": "عام ورق حماية"
+          },
+          "tagline": {
+            "zh": "保护纸贴服性能好、不翘边、不脱胶，用于 PMMA、ABS、PVC 光亮板材的表面保护。",
+            "en": "Good conformability with no edge lift or adhesive transfer, for PMMA, ABS and glossy PVC panels.",
+            "vi": "Bám dính tốt, không bong mép, không trôi keo",
+            "th": "ยึดติดดี ไม่ยกขอบ ไม่หลุดกาว",
+            "id": "Daya lekat baik, tidak mengangkat tepi, tidak berpindah perekat",
+            "ms": "Lekatan baik, tidak mengangkat tepi, tidak tanggal pelekat",
+            "ar": "التصاق جيد بلا رفع للحواف ولا انتقال للاصق"
+          },
+          "highlights": {
+            "zh": [
+              "贴服性能好、不翘边、不脱胶"
+            ],
+            "en": [
+              "Good conformability, no edge lift and no adhesive transfer"
+            ],
+            "vi": [
+              "Bám dính tốt, không bong mép, không trôi keo"
+            ],
+            "th": [
+              "ยึดติดดี ไม่ยกขอบ ไม่หลุดกาว"
+            ],
+            "id": [
+              "Daya lekat baik, tidak mengangkat tepi, tidak berpindah perekat"
+            ],
+            "ms": [
+              "Lekatan baik, tidak mengangkat tepi, tidak tanggal pelekat"
+            ],
+            "ar": [
+              "التصاق جيد بلا رفع للحواف ولا انتقال للاصق"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "进口牛皮纸 / 羊皮纸基材",
+              "天然乳胶或水敏胶压敏胶层"
+            ],
+            "en": [
+              "Imported kraft / parchment paper base",
+              "Natural latex or water-activated pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Giấy kraft / giấy da cừu nhập khẩu",
+              "Lớp keo latex tự nhiên hoặc keo kích hoạt bằng nước"
+            ],
+            "th": [
+              "กระดาษคราฟต์ / กระดาษแกะนำเข้า",
+              "ชั้นกาวลาเท็กซ์ธรรมชาติหรือกาวใช้น้ำกระตุ้น"
+            ],
+            "id": [
+              "Kertas kraft / kertas perkamen impor",
+              "Lapisan perekat lateks alami atau aktivasi air"
+            ],
+            "ms": [
+              "Kertas kraf / kertas kulit kambing import",
+              "Lapisan pelekat lateks semula jadi atau diaktifkan air"
+            ],
+            "ar": [
+              "ورق كرافت / رق معالج مستورد",
+              "طبقة لاصق لاتكس طبيعي أو مُنشّط بالماء"
+            ]
+          },
+          "specs": [
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Natural latex"
+            },
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "Imported kraft paper"
+            },
+            {
+              "id": "paper-weight",
+              "label": {
+                "zh": "原纸重量",
+                "en": "Base paper weight",
+                "vi": "Định lượng giấy nền",
+                "th": "น้ำหนักกระดาษฐาน",
+                "id": "Gramatur kertas dasar",
+                "ms": "Berat kertas asas",
+                "ar": "وزن الورق الأساسي"
+              },
+              "value": "40 / 45 / 50",
+              "unit": "g/m²"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "20~80",
+              "unit": "g/cm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "800~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Blue / Red / Green / Black / Purple"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "PMMA、ABS、PVC 光亮板材"
+            ],
+            "en": [
+              "PMMA, ABS and PVC glossy panels"
+            ],
+            "vi": [
+              "Tấm bóng PMMA, ABS, PVC"
+            ],
+            "th": [
+              "แผ่นเงา PMMA, ABS, PVC"
+            ],
+            "id": [
+              "Panel mengkilap PMMA, ABS, PVC"
+            ],
+            "ms": [
+              "Panel berkilat PMMA, ABS, PVC"
+            ],
+            "ar": [
+              "ألواح PMMA وABS وPVC اللامعة"
+            ]
+          },
+          "image": "/images/products/gdy-075-general-masking-paper.jpg"
+        },
+        {
+          "id": "gdy-076-export-masking-paper",
+          "code": "GDY-076",
+          "enabled": true,
+          "order": 4,
+          "name": {
+            "zh": "出口 保护纸",
+            "en": "Export Masking Paper",
+            "vi": "Xuất khẩu Giấy bảo vệ",
+            "th": "ส่งออก กระดาษป้องกัน",
+            "id": "Ekspor Kertas Pelindung",
+            "ms": "Eksport Kertas Pelindung",
+            "ar": "تصدير ورق حماية"
+          },
+          "tagline": {
+            "zh": "贴服性能好、不翘边、不脱胶，耐候性和抗老化性能优异，用于 PMMA、ABS、PVC 光亮板材出口包装保护。",
+            "en": "No edge lift or adhesive transfer with excellent weatherability and ageing resistance, for export protection of PMMA, ABS and glossy PVC panels.",
+            "vi": "Chịu thời tiết và chống lão hóa vượt trội",
+            "th": "ทนสภาพอากาศและต้านการเสื่อมสภาพได้ดีเยี่ยม",
+            "id": "Tahan cuaca dan penuaan sangat baik",
+            "ms": "Tahan cuaca dan penuaan cemerlang",
+            "ar": "مقاومة ممتازة للعوامل الجوية والتقادم"
+          },
+          "highlights": {
+            "zh": [
+              "贴服性能好、不翘边、不脱胶",
+              "耐候性与抗老化性能优异"
+            ],
+            "en": [
+              "Good conformability, no edge lift and no adhesive transfer",
+              "Excellent weatherability and ageing resistance"
+            ],
+            "vi": [
+              "Bám dính tốt, không bong mép, không trôi keo",
+              "Chịu thời tiết và chống lão hóa vượt trội"
+            ],
+            "th": [
+              "ยึดติดดี ไม่ยกขอบ ไม่หลุดกาว",
+              "ทนสภาพอากาศและต้านการเสื่อมสภาพได้ดีเยี่ยม"
+            ],
+            "id": [
+              "Daya lekat baik, tidak mengangkat tepi, tidak berpindah perekat",
+              "Tahan cuaca dan penuaan sangat baik"
+            ],
+            "ms": [
+              "Lekatan baik, tidak mengangkat tepi, tidak tanggal pelekat",
+              "Tahan cuaca dan penuaan cemerlang"
+            ],
+            "ar": [
+              "التصاق جيد بلا رفع للحواف ولا انتقال للاصق",
+              "مقاومة ممتازة للعوامل الجوية والتقادم"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "进口牛皮纸 / 羊皮纸基材",
+              "天然乳胶或水敏胶压敏胶层"
+            ],
+            "en": [
+              "Imported kraft / parchment paper base",
+              "Natural latex or water-activated pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Giấy kraft / giấy da cừu nhập khẩu",
+              "Lớp keo latex tự nhiên hoặc keo kích hoạt bằng nước"
+            ],
+            "th": [
+              "กระดาษคราฟต์ / กระดาษแกะนำเข้า",
+              "ชั้นกาวลาเท็กซ์ธรรมชาติหรือกาวใช้น้ำกระตุ้น"
+            ],
+            "id": [
+              "Kertas kraft / kertas perkamen impor",
+              "Lapisan perekat lateks alami atau aktivasi air"
+            ],
+            "ms": [
+              "Kertas kraf / kertas kulit kambing import",
+              "Lapisan pelekat lateks semula jadi atau diaktifkan air"
+            ],
+            "ar": [
+              "ورق كرافت / رق معالج مستورد",
+              "طبقة لاصق لاتكس طبيعي أو مُنشّط بالماء"
+            ]
+          },
+          "specs": [
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Natural latex"
+            },
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "Imported kraft paper"
+            },
+            {
+              "id": "paper-weight",
+              "label": {
+                "zh": "原纸重量",
+                "en": "Base paper weight",
+                "vi": "Định lượng giấy nền",
+                "th": "น้ำหนักกระดาษฐาน",
+                "id": "Gramatur kertas dasar",
+                "ms": "Berat kertas asas",
+                "ar": "وزن الورق الأساسي"
+              },
+              "value": "40 / 45 / 50",
+              "unit": "g/m²"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "20~80",
+              "unit": "g/cm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "800~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Blue / Red / Green / Black / Purple"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "PMMA、ABS、PVC 光亮板材",
+              "亮光与哑光聚酯家具板材、三聚氰胺家具板材"
+            ],
+            "en": [
+              "PMMA, ABS and PVC glossy panels",
+              "Gloss and matt polyester and melamine furniture boards"
+            ],
+            "vi": [
+              "Tấm bóng PMMA, ABS, PVC",
+              "Tấm nội thất polyester bóng/mờ và melamine"
+            ],
+            "th": [
+              "แผ่นเงา PMMA, ABS, PVC",
+              "แผ่นเฟอร์นิเจอร์โพลีเอสเตอร์เงา/ด้าน และเมลามีน"
+            ],
+            "id": [
+              "Panel mengkilap PMMA, ABS, PVC",
+              "Papan furnitur poliester mengkilap/doff dan melamin"
+            ],
+            "ms": [
+              "Panel berkilat PMMA, ABS, PVC",
+              "Papan perabot poliester berkilat/sapu dan melamin"
+            ],
+            "ar": [
+              "ألواح PMMA وABS وPVC اللامعة",
+              "ألواح أثاث البوليستر اللامعة والمطفأة والميلامين"
+            ]
+          },
+          "image": "/images/products/gdy-076-export-masking-paper.jpg"
+        },
+        {
+          "id": "gdy-077-waterproof-masking-paper",
+          "code": "GDY-077",
+          "enabled": true,
+          "order": 5,
+          "name": {
+            "zh": "防水 保护纸",
+            "en": "Waterproof Masking Paper",
+            "vi": "Chống thấm Giấy bảo vệ",
+            "th": "กันน้ำ กระดาษป้องกัน",
+            "id": "Tahan air Kertas Pelindung",
+            "ms": "Kalis air Kertas Pelindung",
+            "ar": "مقاوم للماء ورق حماية"
+          },
+          "tagline": {
+            "zh": "背面经特殊防水处理，可防潮、防水淋，贴附性能好，适用于光亮与哑光聚酯家具板材、三聚氰胺家具板材。",
+            "en": "Specially waterproofed backing resists moisture and water spray, for gloss and matt polyester and melamine furniture boards.",
+            "vi": "Mặt trái xử lý chống thấm đặc biệt, chống ẩm và nước tạt, bám dính tốt",
+            "th": "ด้านหลังเคลือบกันน้ำแบบพิเศษ กันชื้นและละอองน้ำ ยึดติดดี",
+            "id": "Lapisan belakang kedap air khusus, tahan lembap dan cipratan, daya lekat baik",
+            "ms": "Bahagian belakang kalis air khas, tahan lembap dan percikan, lekatan baik",
+            "ar": "معالجة خاصة مقاومة للماء على الظهر، تتحمل الرطوبة والرش مع التصاق جيد"
+          },
+          "highlights": {
+            "zh": [
+              "背面经特殊防水处理，可防潮、防水淋，贴附性能好"
+            ],
+            "en": [
+              "Specially waterproofed backing resists moisture and water spray with good adhesion"
+            ],
+            "vi": [
+              "Mặt trái xử lý chống thấm đặc biệt, chống ẩm và nước tạt, bám dính tốt"
+            ],
+            "th": [
+              "ด้านหลังเคลือบกันน้ำแบบพิเศษ กันชื้นและละอองน้ำ ยึดติดดี"
+            ],
+            "id": [
+              "Lapisan belakang kedap air khusus, tahan lembap dan cipratan, daya lekat baik"
+            ],
+            "ms": [
+              "Bahagian belakang kalis air khas, tahan lembap dan percikan, lekatan baik"
+            ],
+            "ar": [
+              "معالجة خاصة مقاومة للماء على الظهر، تتحمل الرطوبة والرش مع التصاق جيد"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "进口牛皮纸 / 羊皮纸基材",
+              "天然乳胶或水敏胶压敏胶层"
+            ],
+            "en": [
+              "Imported kraft / parchment paper base",
+              "Natural latex or water-activated pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Giấy kraft / giấy da cừu nhập khẩu",
+              "Lớp keo latex tự nhiên hoặc keo kích hoạt bằng nước"
+            ],
+            "th": [
+              "กระดาษคราฟต์ / กระดาษแกะนำเข้า",
+              "ชั้นกาวลาเท็กซ์ธรรมชาติหรือกาวใช้น้ำกระตุ้น"
+            ],
+            "id": [
+              "Kertas kraft / kertas perkamen impor",
+              "Lapisan perekat lateks alami atau aktivasi air"
+            ],
+            "ms": [
+              "Kertas kraf / kertas kulit kambing import",
+              "Lapisan pelekat lateks semula jadi atau diaktifkan air"
+            ],
+            "ar": [
+              "ورق كرافت / رق معالج مستورد",
+              "طبقة لاصق لاتكس طبيعي أو مُنشّط بالماء"
+            ]
+          },
+          "specs": [
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Natural latex"
+            },
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "Imported kraft paper"
+            },
+            {
+              "id": "paper-weight",
+              "label": {
+                "zh": "原纸重量",
+                "en": "Base paper weight",
+                "vi": "Định lượng giấy nền",
+                "th": "น้ำหนักกระดาษฐาน",
+                "id": "Gramatur kertas dasar",
+                "ms": "Berat kertas asas",
+                "ar": "وزن الورق الأساسي"
+              },
+              "value": "40 / 45 / 50",
+              "unit": "g/m²"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "20~80",
+              "unit": "g/cm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "800~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Blue / Red / Green / Black / Purple"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "PMMA、ABS、PVC 光亮板材",
+              "亮光与哑光聚酯家具板材、三聚氰胺家具板材"
+            ],
+            "en": [
+              "PMMA, ABS and PVC glossy panels",
+              "Gloss and matt polyester and melamine furniture boards"
+            ],
+            "vi": [
+              "Tấm bóng PMMA, ABS, PVC",
+              "Tấm nội thất polyester bóng/mờ và melamine"
+            ],
+            "th": [
+              "แผ่นเงา PMMA, ABS, PVC",
+              "แผ่นเฟอร์นิเจอร์โพลีเอสเตอร์เงา/ด้าน และเมลามีน"
+            ],
+            "id": [
+              "Panel mengkilap PMMA, ABS, PVC",
+              "Papan furnitur poliester mengkilap/doff dan melamin"
+            ],
+            "ms": [
+              "Panel berkilat PMMA, ABS, PVC",
+              "Papan perabot poliester berkilat/sapu dan melamin"
+            ],
+            "ar": [
+              "ألواح PMMA وABS وPVC اللامعة",
+              "ألواح أثاث البوليستر اللامعة والمطفأة والميلامين"
+            ]
+          },
+          "image": "/images/products/gdy-077-waterproof-masking-paper.jpg"
+        },
+        {
+          "id": "gdy-078-polyester-masking-paper",
+          "code": "GDY-078",
+          "enabled": true,
+          "order": 6,
+          "name": {
+            "zh": "聚酯家具板材 保护纸",
+            "en": "Polyester furniture board Masking Paper",
+            "vi": "Tấm nội thất polyester Giấy bảo vệ",
+            "th": "แผ่นเฟอร์นิเจอร์โพลีเอสเตอร์ กระดาษป้องกัน",
+            "id": "Papan furnitur poliester Kertas Pelindung",
+            "ms": "Papan perabot poliester Kertas Pelindung",
+            "ar": "ألواح أثاث بوليستر ورق حماية"
+          },
+          "tagline": {
+            "zh": "粘力较高，贴附性能好，不翘边、不脱胶，抗老化性能优异，用于亮光和哑光聚酯家具板材、三聚氰胺家具板材。",
+            "en": "Higher tack with good adhesion, no edge lift and excellent ageing resistance, for gloss and matt polyester and melamine furniture boards.",
+            "vi": "Lực dính cao, bám tốt, chống lão hóa vượt trội",
+            "th": "แรงยึดติดสูง ติดดี ต้านการเสื่อมสภาพดีเยี่ยม",
+            "id": "Daya rekat tinggi, lekat baik, tahan penuaan sangat baik",
+            "ms": "Daya lekat tinggi, lekatan baik, tahan penuaan cemerlang",
+            "ar": "لصق أولي عالٍ والتصاق جيد ومقاومة ممتازة للتقادم"
+          },
+          "highlights": {
+            "zh": [
+              "粘力较高，贴附性能好，抗老化性能优异",
+              "耐候性与抗老化性能优异"
+            ],
+            "en": [
+              "Higher tack, good adhesion and excellent ageing resistance",
+              "Excellent weatherability and ageing resistance"
+            ],
+            "vi": [
+              "Lực dính cao, bám tốt, chống lão hóa vượt trội",
+              "Chịu thời tiết và chống lão hóa vượt trội"
+            ],
+            "th": [
+              "แรงยึดติดสูง ติดดี ต้านการเสื่อมสภาพดีเยี่ยม",
+              "ทนสภาพอากาศและต้านการเสื่อมสภาพได้ดีเยี่ยม"
+            ],
+            "id": [
+              "Daya rekat tinggi, lekat baik, tahan penuaan sangat baik",
+              "Tahan cuaca dan penuaan sangat baik"
+            ],
+            "ms": [
+              "Daya lekat tinggi, lekatan baik, tahan penuaan cemerlang",
+              "Tahan cuaca dan penuaan cemerlang"
+            ],
+            "ar": [
+              "لصق أولي عالٍ والتصاق جيد ومقاومة ممتازة للتقادم",
+              "مقاومة ممتازة للعوامل الجوية والتقادم"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "进口牛皮纸 / 羊皮纸基材",
+              "天然乳胶或水敏胶压敏胶层"
+            ],
+            "en": [
+              "Imported kraft / parchment paper base",
+              "Natural latex or water-activated pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Giấy kraft / giấy da cừu nhập khẩu",
+              "Lớp keo latex tự nhiên hoặc keo kích hoạt bằng nước"
+            ],
+            "th": [
+              "กระดาษคราฟต์ / กระดาษแกะนำเข้า",
+              "ชั้นกาวลาเท็กซ์ธรรมชาติหรือกาวใช้น้ำกระตุ้น"
+            ],
+            "id": [
+              "Kertas kraft / kertas perkamen impor",
+              "Lapisan perekat lateks alami atau aktivasi air"
+            ],
+            "ms": [
+              "Kertas kraf / kertas kulit kambing import",
+              "Lapisan pelekat lateks semula jadi atau diaktifkan air"
+            ],
+            "ar": [
+              "ورق كرافت / رق معالج مستورد",
+              "طبقة لاصق لاتكس طبيعي أو مُنشّط بالماء"
+            ]
+          },
+          "specs": [
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Natural latex"
+            },
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "Imported kraft paper"
+            },
+            {
+              "id": "paper-weight",
+              "label": {
+                "zh": "原纸重量",
+                "en": "Base paper weight",
+                "vi": "Định lượng giấy nền",
+                "th": "น้ำหนักกระดาษฐาน",
+                "id": "Gramatur kertas dasar",
+                "ms": "Berat kertas asas",
+                "ar": "وزن الورق الأساسي"
+              },
+              "value": "40 / 45 / 50",
+              "unit": "g/m²"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "50~150",
+              "unit": "g/cm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "800~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1000",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Blue / Red / Green / Black / Purple"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "亮光与哑光聚酯家具板材、三聚氰胺家具板材"
+            ],
+            "en": [
+              "Gloss and matt polyester and melamine furniture boards"
+            ],
+            "vi": [
+              "Tấm nội thất polyester bóng/mờ và melamine"
+            ],
+            "th": [
+              "แผ่นเฟอร์นิเจอร์โพลีเอสเตอร์เงา/ด้าน และเมลามีน"
+            ],
+            "id": [
+              "Papan furnitur poliester mengkilap/doff dan melamin"
+            ],
+            "ms": [
+              "Papan perabot poliester berkilat/sapu dan melamin"
+            ],
+            "ar": [
+              "ألواح أثاث البوليستر اللامعة والمطفأة والميلامين"
+            ]
+          },
+          "image": "/images/products/gdy-078-polyester-masking-paper.jpg"
+        },
+        {
+          "id": "gdy-079-water-activated-masking-paper",
+          "code": "GDY-079",
+          "enabled": true,
+          "order": 7,
+          "name": {
+            "zh": "水敏 保护纸",
+            "en": "Water-activated Masking Paper",
+            "vi": "Kích hoạt bằng nước Giấy bảo vệ",
+            "th": "ใช้น้ำกระตุ้น กระดาษป้องกัน",
+            "id": "Aktivasi air Kertas Pelindung",
+            "ms": "Diaktifkan air Kertas Pelindung",
+            "ar": "مُنشّط بالماء ورق حماية"
+          },
+          "tagline": {
+            "zh": "以进口牛皮纸或羊皮纸为基材涂布水敏胶水，干燥状态下无粘性，用水润湿后具压敏性，粘力不随时间延长而增加。",
+            "en": "Kraft or parchment paper coated with a water-activated adhesive: tack-free when dry, pressure-sensitive once wetted, with no tack build-up over time.",
+            "vi": "Khô không dính, có tính nhạy áp lực khi thấm nước, bám sau khi khô tự nhiên, lực dính không tăng theo thời gian",
+            "th": "ไม่เหนียวเมื่อแห้ง ไวต่อแรงกดเมื่อเปียกน้ำ ยึดติดหลังแห้งเอง แรงยึดติดไม่เพิ่มตามเวลา",
+            "id": "Tidak lengket saat kering, peka tekanan setelah dibasahi, melekat setelah kering, daya rekat tidak naik",
+            "ms": "Tidak melekat ketika kering, peka tekanan selepas dibasahkan, melekat selepas kering, daya lekat tidak meningkat",
+            "ar": "غير لاصق جافاً، حساس للضغط بعد الترطيب، يلتصق بعد الجفاف دون زيادة اللصق مع الوقت"
+          },
+          "highlights": {
+            "zh": [
+              "干燥状态无粘性，用水润湿后具压敏性，自然干燥后粘附，粘力不随时间增加"
+            ],
+            "en": [
+              "Tack-free when dry, pressure-sensitive once wetted, bonds after air drying without tack build-up"
+            ],
+            "vi": [
+              "Khô không dính, có tính nhạy áp lực khi thấm nước, bám sau khi khô tự nhiên, lực dính không tăng theo thời gian"
+            ],
+            "th": [
+              "ไม่เหนียวเมื่อแห้ง ไวต่อแรงกดเมื่อเปียกน้ำ ยึดติดหลังแห้งเอง แรงยึดติดไม่เพิ่มตามเวลา"
+            ],
+            "id": [
+              "Tidak lengket saat kering, peka tekanan setelah dibasahi, melekat setelah kering, daya rekat tidak naik"
+            ],
+            "ms": [
+              "Tidak melekat ketika kering, peka tekanan selepas dibasahkan, melekat selepas kering, daya lekat tidak meningkat"
+            ],
+            "ar": [
+              "غير لاصق جافاً، حساس للضغط بعد الترطيب، يلتصق بعد الجفاف دون زيادة اللصق مع الوقت"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "进口牛皮纸 / 羊皮纸基材",
+              "天然乳胶或水敏胶压敏胶层"
+            ],
+            "en": [
+              "Imported kraft / parchment paper base",
+              "Natural latex or water-activated pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Giấy kraft / giấy da cừu nhập khẩu",
+              "Lớp keo latex tự nhiên hoặc keo kích hoạt bằng nước"
+            ],
+            "th": [
+              "กระดาษคราฟต์ / กระดาษแกะนำเข้า",
+              "ชั้นกาวลาเท็กซ์ธรรมชาติหรือกาวใช้น้ำกระตุ้น"
+            ],
+            "id": [
+              "Kertas kraft / kertas perkamen impor",
+              "Lapisan perekat lateks alami atau aktivasi air"
+            ],
+            "ms": [
+              "Kertas kraf / kertas kulit kambing import",
+              "Lapisan pelekat lateks semula jadi atau diaktifkan air"
+            ],
+            "ar": [
+              "ورق كرافت / رق معالج مستورد",
+              "طبقة لاصق لاتكس طبيعي أو مُنشّط بالماء"
+            ]
+          },
+          "specs": [
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Water-activated adhesive"
+            },
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "Imported kraft / parchment paper"
+            },
+            {
+              "id": "paper-weight",
+              "label": {
+                "zh": "原纸重量",
+                "en": "Base paper weight",
+                "vi": "Định lượng giấy nền",
+                "th": "น้ำหนักกระดาษฐาน",
+                "id": "Gramatur kertas dasar",
+                "ms": "Berat kertas asas",
+                "ar": "وزن الورق الأساسي"
+              },
+              "value": "40 / 45 / 50",
+              "unit": "g/m²"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "100~200",
+              "unit": "g/cm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "800~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Blue / Red / Green / Black / Purple"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "贴花与贴标的转移、定位",
+              "PMMA、ABS、PVC 光亮板材"
+            ],
+            "en": [
+              "Transfer and positioning of decals and labels",
+              "PMMA, ABS and PVC glossy panels"
+            ],
+            "vi": [
+              "Chuyển và định vị tem nhãn, hoa văn",
+              "Tấm bóng PMMA, ABS, PVC"
+            ],
+            "th": [
+              "การย้ายและจัดตำแหน่งสติกเกอร์และลวดลาย",
+              "แผ่นเงา PMMA, ABS, PVC"
+            ],
+            "id": [
+              "Transfer dan positioning decal serta label",
+              "Panel mengkilap PMMA, ABS, PVC"
+            ],
+            "ms": [
+              "Pemindahan dan penentuan kedudukan decal serta label",
+              "Panel berkilat PMMA, ABS, PVC"
+            ],
+            "ar": [
+              "نقل وتحديد موضع الملصقات والزخارف",
+              "ألواح PMMA وABS وPVC اللامعة"
+            ]
+          },
+          "image": "/images/products/gdy-079-water-activated-masking-paper.jpg"
+        }
+      ]
+    },
+    {
+      "id": "construction-protective-film",
+      "code": "BUILD",
+      "order": 10,
+      "name": {
+        "zh": "建材保护膜系列",
+        "en": "Construction Protective Film Series",
+        "vi": "Dòng màng bảo vệ vật liệu xây dựng",
+        "th": "กลุ่มฟิล์มป้องกันวัสดุก่อสร้าง",
+        "id": "Seri Film Pelindung Material Bangunan",
+        "ms": "Siri Filem Pelindung Bahan Binaan",
+        "ar": "سلسلة أفلام حماية مواد البناء"
+      },
+      "intro": {
+        "zh": "光大远建材膜以 PE 为基材涂以压敏胶粘剂而成，以特定配方的聚乙烯薄膜为基材、聚丙烯酸酯树脂作为压敏胶主要材料，配以特定助剂经涂布、分切、包装等工序制得。产品覆盖金属板材、塑料板材、型材、汽车与地毯、自粘、伸拉、瓷材、玻璃与橡胶型等九类应用。",
+        "en": "GDY construction films use a specially formulated PE base film and polyacrylate pressure-sensitive adhesive with specific additives, produced by coating, slitting and packing. Nine application grades cover metal and plastic sheets, profiles, automotive and carpet, self-adhesive, stretch, ceramics, glass and rubber-type surfaces.",
+        "vi": "Màng xây dựng GDY dùng nền PE công thức riêng và keo nhạy áp lực polyacrylat cùng phụ gia chuyên biệt, qua công đoạn tráng phủ, cắt cuộn và đóng gói; chín cấp ứng dụng gồm tấm kim loại, tấm nhựa, thanh định hình, ô tô và thảm, tự dính, kéo căng, gốm, kính và hệ cao su.",
+        "th": "ฟิล์มก่อสร้าง GDY ใช้ฟิล์มฐาน PE สูตรเฉพาะและกาวโพลีอะคริเลตพร้อมสารเติมแต่ง ผ่านกระบวนการเคลือบ กรีด และบรรจุ ครอบคลุมเก้ากลุ่มการใช้งานทั้งแผ่นโลหะ แผ่นพลาสติก โปรไฟล์ รถยนต์และพรม กาวในตัว ยืดหด เซรามิก กระจก และระบบยาง",
+        "id": "Film konstruksi GDY memakai film dasar PE formulasi khusus dan perekat peka tekanan poliakrilat, melalui pelapisan, pemotongan dan pengemasan; sembilan kelas aplikasi meliputi lembaran logam, plastik, profil, otomotif & karpet, perekat sendiri, regang, keramik, kaca dan tipe karet.",
+        "ms": "Filem pembinaan GDY menggunakan filem asas PE formulasi khas dan pelekat peka tekanan poliakrilat melalui salutan, belahan dan pembungkusan; sembilan kelas aplikasi meliputi kepingan logam, plastik, profil, automotif & permaidani, pelekat sendiri, regangan, seramik, kaca dan jenis getah.",
+        "ar": "تستخدم أفلام البناء من GDY طبقة أساس PE بتركيبة خاصة ولاصق بولي أكريلات حساس للضغط عبر الطلاء والتقطيع والتعبئة، بتسع درجات تغطي الألواح المعدنية والبلاستيكية والمقاطع والسيارات والسجاد واللاصق الذاتي والتمدد والسيراميك والزجاج والنوع المطاطي."
+      },
+      "seoIntro": {
+        "zh": "建材保护膜系列按被贴表面划分九个型号，逐型号公开基膜厚度、胶厚、剥离力、宽长范围、颜色、纵横向拉伸率、耐温与特殊功能，并标注资料参数口径，便于按冲压、切割、运输与仓储条件选型。",
+        "en": "The construction protective film series offers nine substrate-specific grades with per-model base and adhesive thickness, peel, width/length range, colour, MD/TD elongation, temperature resistance and special functions, all with an explicit catalogue-data basis.",
+        "vi": "Dòng màng xây dựng có chín mã theo bề mặt dán, công bố độ dày nền và keo, lực bóc, dải khổ, màu, độ giãn dài MD/TD, chịu nhiệt và chức năng đặc biệt theo từng mã, kèm cơ sở dữ liệu tài liệu rõ ràng.",
+        "th": "กลุ่มฟิล์มก่อสร้างมีเก้ารุ่นตามพื้นผิว พร้อมความหนาชั้นฐานและกาว แรงลอก ช่วงขนาด สี การยืดตัว MD/TD ความทนร้อน และฟังก์ชันพิเศษแยกตามรุ่น โดยระบุที่มาของตัวเลขจากเอกสาร",
+        "id": "Seri film konstruksi memiliki sembilan model menurut permukaan, dengan ketebalan dasar dan perekat, daya kupas, rentang ukuran, warna, pemanjangan MD/TD, ketahanan suhu dan fungsi khusus per model, disertai dasar data katalog.",
+        "ms": "Siri filem pembinaan mempunyai sembilan model mengikut permukaan, dengan ketebalan asas dan pelekat, daya kupas, julat saiz, warna, pemanjangan MD/TD, ketahanan suhu dan fungsi khas setiap model, berserta asas data katalog.",
+        "ar": "تقدم سلسلة أفلام البناء تسعة طرازات حسب السطح، مع سماكة الأساس واللاصق وقوة التقشير ونطاق الأبعاد واللون والاستطالة الطولية/العرضية ومقاومة الحرارة والوظائف الخاصة لكل طراز، مع بيان أساس بيانات الكتالوج."
+      },
+      "cover": "/images/products/construction-film-series-cover.jpg",
+      "enabled": true,
+      "models": [
+        {
+          "id": "gdy-080-metal-sheet-protective-film",
+          "code": "GDY-080",
+          "enabled": true,
+          "order": 8,
+          "name": {
+            "zh": "金属板材 保护膜",
+            "en": "Metal sheet Protective Film",
+            "vi": "Tấm kim loại Màng bảo vệ",
+            "th": "แผ่นโลหะ ฟิล์มป้องกัน",
+            "id": "Lembaran logam Film Pelindung",
+            "ms": "Kepingan logam Filem Pelindung",
+            "ar": "الألواح المعدنية فيلم حماية"
+          },
+          "tagline": {
+            "zh": "柔软性好、润湿速度快，贴板剥离后强度增加率低；压敏胶稳定，适用于不锈钢、铝合金抛光与磨砂面及彩钢板、彩铝塑板。",
+            "en": "Soft, fast wetting and low peel-build with a stable adhesive, for polished and brushed stainless steel, aluminium and colour-coated panels.",
+            "vi": "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+            "th": "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+            "id": "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+            "ms": "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+            "ar": "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق"
+          },
+          "highlights": {
+            "zh": [
+              "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+              "压敏胶稳定性好，不对被贴表面产生不良影响",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Soft and fast wetting, low peel-build after lamination",
+              "Stable pressure-sensitive adhesive that will not affect the substrate",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+              "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+              "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+              "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+              "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق",
+              "لاصق حساس للضغط مستقر لا يؤثر على السطح",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "LDPE"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Solvent / water-based acrylic"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "30~200",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "2~20",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "300~250",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "500~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Transparent / Blue / Green / Milky White / Black & White"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "300~700",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "200~400",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板",
+              "金属外壳与铝板表面保护"
+            ],
+            "en": [
+              "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels",
+              "Metal housings and aluminium sheets"
+            ],
+            "vi": [
+              "Inox và nhôm bóng/mờ, tôn màu, tấm nhôm composite màu",
+              "Vỏ kim loại và tấm nhôm"
+            ],
+            "th": [
+              "สแตนเลสและอลูมิเนียมขัดเงา/ด้าน แผ่นเหล็กสี และแผ่นอะลูมิเนียมคอมโพสิตสี",
+              "เปลือกโลหะและแผ่นอลูมิเนียม"
+            ],
+            "id": [
+              "Baja tahan karat dan aluminium poles/doff, baja warna, panel komposit aluminium warna",
+              "Rumah logam dan lembaran aluminium"
+            ],
+            "ms": [
+              "Keluli tahan karat dan aluminium gilap/disap, keluli warna, panel komposit aluminium warna",
+              "Sarung logam dan kepingan aluminium"
+            ],
+            "ar": [
+              "الفولاذ المقاوم للصدأ والألمنيوم المصقول والمطفأ، والألواح الفولاذية الملونة والمركّبة",
+              "الهياكل المعدنية وألواح الألمنيوم"
+            ]
+          },
+          "image": "/images/products/gdy-080-metal-sheet-protective-film.jpg"
+        },
+        {
+          "id": "gdy-081-plastic-sheet-protective-film",
+          "code": "GDY-081",
+          "enabled": true,
+          "order": 9,
+          "name": {
+            "zh": "塑料板材 保护膜",
+            "en": "Plastic sheet Protective Film",
+            "vi": "Tấm nhựa Màng bảo vệ",
+            "th": "แผ่นพลาสติก ฟิล์มป้องกัน",
+            "id": "Lembaran plastik Film Pelindung",
+            "ms": "Kepingan plastik Filem Pelindung",
+            "ar": "الألواح البلاستيكية فيلم حماية"
+          },
+          "tagline": {
+            "zh": "贴板后剥离强度增加率低，压敏胶不对被贴表面产生不良影响，主要用于 PVC、PET、PC、PMMA 等塑料板材。",
+            "en": "Low peel-build and a substrate-safe adhesive, mainly for PVC, PET, PC and PMMA plastic sheets.",
+            "vi": "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+            "th": "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+            "id": "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+            "ms": "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+            "ar": "لاصق حساس للضغط مستقر لا يؤثر على السطح"
+          },
+          "highlights": {
+            "zh": [
+              "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+              "压敏胶稳定性好，不对被贴表面产生不良影响",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Soft and fast wetting, low peel-build after lamination",
+              "Stable pressure-sensitive adhesive that will not affect the substrate",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+              "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+              "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+              "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+              "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق",
+              "لاصق حساس للضغط مستقر لا يؤثر على السطح",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "LDPE"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Solvent / water-based acrylic"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "30~200",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "5~20",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "300~250",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "500~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Transparent / Blue / Green / Milky White / Black & White"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "300~700",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "200~400",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "PVC、PET、PC、PMMA 等塑料板材",
+              "PMMA、ABS、PVC 光亮板材"
+            ],
+            "en": [
+              "PVC, PET, PC and PMMA plastic sheets",
+              "PMMA, ABS and PVC glossy panels"
+            ],
+            "vi": [
+              "Tấm nhựa PVC, PET, PC, PMMA",
+              "Tấm bóng PMMA, ABS, PVC"
+            ],
+            "th": [
+              "แผ่นพลาสติก PVC, PET, PC, PMMA",
+              "แผ่นเงา PMMA, ABS, PVC"
+            ],
+            "id": [
+              "Lembaran plastik PVC, PET, PC, PMMA",
+              "Panel mengkilap PMMA, ABS, PVC"
+            ],
+            "ms": [
+              "Kepingan plastik PVC, PET, PC, PMMA",
+              "Panel berkilat PMMA, ABS, PVC"
+            ],
+            "ar": [
+              "ألواح PVC وPET وPC وPMMA البلاستيكية",
+              "ألواح PMMA وABS وPVC اللامعة"
+            ]
+          },
+          "image": "/images/products/gdy-081-plastic-sheet-protective-film.jpg"
+        },
+        {
+          "id": "gdy-082-profile-protective-film",
+          "code": "GDY-082",
+          "enabled": true,
+          "order": 10,
+          "name": {
+            "zh": "型材 保护膜",
+            "en": "Profile Protective Film",
+            "vi": "Thanh định hình Màng bảo vệ",
+            "th": "โปรไฟล์ ฟิล์มป้องกัน",
+            "id": "Profil Film Pelindung",
+            "ms": "Profil Filem Pelindung",
+            "ar": "المقاطع فيلم حماية"
+          },
+          "tagline": {
+            "zh": "柔软性好、润湿速度快，压敏胶稳定性好，主要应用于铝合金型材、塑料型材与塑钢门窗型材的表面保护。",
+            "en": "Soft and fast wetting with a stable adhesive, for aluminium, plastic and PVC window and door profiles.",
+            "vi": "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+            "th": "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+            "id": "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+            "ms": "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+            "ar": "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق"
+          },
+          "highlights": {
+            "zh": [
+              "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+              "压敏胶稳定性好，不对被贴表面产生不良影响",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Soft and fast wetting, low peel-build after lamination",
+              "Stable pressure-sensitive adhesive that will not affect the substrate",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+              "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+              "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+              "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+              "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق",
+              "لاصق حساس للضغط مستقر لا يؤثر على السطح",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "LDPE"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Solvent / water-based acrylic"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "50~200",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "5~30",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "50~250",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "500~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "100~500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Transparent / Blue / Green / Milky White / Black & White"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "300~600",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "200~300",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "铝合金型材、塑料型材与塑钢门窗型材",
+              "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板"
+            ],
+            "en": [
+              "Aluminium, plastic and PVC window and door profiles",
+              "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels"
+            ],
+            "vi": [
+              "Thanh nhôm, thanh nhựa và cửa sổ nhựa gia cố thép",
+              "Inox và nhôm bóng/mờ, tôn màu, tấm nhôm composite màu"
+            ],
+            "th": [
+              "โปรไฟล์อลูมิเนียม พลาสติก และหน้าต่างประตู UPVC",
+              "สแตนเลสและอลูมิเนียมขัดเงา/ด้าน แผ่นเหล็กสี และแผ่นอะลูมิเนียมคอมโพสิตสี"
+            ],
+            "id": [
+              "Profil aluminium, plastik dan jendela-pintu UPVC",
+              "Baja tahan karat dan aluminium poles/doff, baja warna, panel komposit aluminium warna"
+            ],
+            "ms": [
+              "Profil aluminium, plastik dan tingkap-pintu UPVC",
+              "Keluli tahan karat dan aluminium gilap/disap, keluli warna, panel komposit aluminium warna"
+            ],
+            "ar": [
+              "مقاطع الألمنيوم والبلاستيك وأبواب ونوافذ UPVC",
+              "الفولاذ المقاوم للصدأ والألمنيوم المصقول والمطفأ، والألواح الفولاذية الملونة والمركّبة"
+            ]
+          },
+          "image": "/images/products/gdy-082-profile-protective-film.jpg"
+        },
+        {
+          "id": "gdy-083-automotive-carpet-protective-film",
+          "code": "GDY-083",
+          "enabled": true,
+          "order": 11,
+          "name": {
+            "zh": "汽车与地毯 保护膜",
+            "en": "Automotive & carpet Protective Film",
+            "vi": "Ô tô và thảm Màng bảo vệ",
+            "th": "ยานยนต์และพรม ฟิล์มป้องกัน",
+            "id": "Otomotif & karpet Film Pelindung",
+            "ms": "Automotif & permaidani Filem Pelindung",
+            "ar": "السيارات والسجاد فيلم حماية"
+          },
+          "tagline": {
+            "zh": "柔软性好、润湿速度快，贴板剥离后强度增加率低，压敏胶稳定，用于汽车与地毯表面保护。",
+            "en": "Soft, fast wetting, low peel-build with a stable adhesive, for automotive and carpet surface protection.",
+            "vi": "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+            "th": "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+            "id": "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+            "ms": "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+            "ar": "لاصق حساس للضغط مستقر لا يؤثر على السطح"
+          },
+          "highlights": {
+            "zh": [
+              "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+              "压敏胶稳定性好，不对被贴表面产生不良影响",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Soft and fast wetting, low peel-build after lamination",
+              "Stable pressure-sensitive adhesive that will not affect the substrate",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+              "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+              "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+              "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+              "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق",
+              "لاصق حساس للضغط مستقر لا يؤثر على السطح",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "LDPE"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Solvent / water-based acrylic"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "50~200",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "5~30",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "80~400",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "500~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Blue / Red / Green / Black / Purple"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "400~700",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "200~300",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "汽车与地毯表面保护",
+              "金属外壳与铝板表面保护"
+            ],
+            "en": [
+              "Automotive and carpet surface protection",
+              "Metal housings and aluminium sheets"
+            ],
+            "vi": [
+              "Bảo vệ bề mặt ô tô và thảm",
+              "Vỏ kim loại và tấm nhôm"
+            ],
+            "th": [
+              "ป้องกันพื้นผิวรถยนต์และพรม",
+              "เปลือกโลหะและแผ่นอลูมิเนียม"
+            ],
+            "id": [
+              "Perlindungan permukaan otomotif dan karpet",
+              "Rumah logam dan lembaran aluminium"
+            ],
+            "ms": [
+              "Perlindungan permukaan automotif dan permaidani",
+              "Sarung logam dan kepingan aluminium"
+            ],
+            "ar": [
+              "حماية أسطح السيارات والسجاد",
+              "الهياكل المعدنية وألواح الألمنيوم"
+            ]
+          },
+          "image": "/images/products/gdy-083-automotive-carpet-protective-film.jpg"
+        },
+        {
+          "id": "gdy-084-self-adhesive-protective-film",
+          "code": "GDY-084",
+          "enabled": true,
+          "order": 12,
+          "name": {
+            "zh": "自粘 保护膜",
+            "en": "Self-adhesive Protective Film",
+            "vi": "Tự dính Màng bảo vệ",
+            "th": "กาวในตัว ฟิล์มป้องกัน",
+            "id": "Perekat sendiri Film Pelindung",
+            "ms": "Pelekat sendiri Filem Pelindung",
+            "ar": "لاصق ذاتي فيلم حماية"
+          },
+          "tagline": {
+            "zh": "柔软性好、润湿速度快，压敏胶稳定、不影响被贴表面，适用于自粘型建材与板材表面保护。",
+            "en": "Soft, fast wetting and substrate-safe adhesive for self-adhesive protection of building panels.",
+            "vi": "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+            "th": "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+            "id": "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+            "ms": "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+            "ar": "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق"
+          },
+          "highlights": {
+            "zh": [
+              "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+              "压敏胶稳定性好，不对被贴表面产生不良影响",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Soft and fast wetting, low peel-build after lamination",
+              "Stable pressure-sensitive adhesive that will not affect the substrate",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+              "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+              "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+              "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+              "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق",
+              "لاصق حساس للضغط مستقر لا يؤثر على السطح",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "EVA"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "—"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "30~150",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "—",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "1~200",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "500~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~2000",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Blue / Red / Green / Black / Purple"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "200~500",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "150~300",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板",
+              "亮光与哑光聚酯家具板材、三聚氰胺家具板材"
+            ],
+            "en": [
+              "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels",
+              "Gloss and matt polyester and melamine furniture boards"
+            ],
+            "vi": [
+              "Inox và nhôm bóng/mờ, tôn màu, tấm nhôm composite màu",
+              "Tấm nội thất polyester bóng/mờ và melamine"
+            ],
+            "th": [
+              "สแตนเลสและอลูมิเนียมขัดเงา/ด้าน แผ่นเหล็กสี และแผ่นอะลูมิเนียมคอมโพสิตสี",
+              "แผ่นเฟอร์นิเจอร์โพลีเอสเตอร์เงา/ด้าน และเมลามีน"
+            ],
+            "id": [
+              "Baja tahan karat dan aluminium poles/doff, baja warna, panel komposit aluminium warna",
+              "Papan furnitur poliester mengkilap/doff dan melamin"
+            ],
+            "ms": [
+              "Keluli tahan karat dan aluminium gilap/disap, keluli warna, panel komposit aluminium warna",
+              "Papan perabot poliester berkilat/sapu dan melamin"
+            ],
+            "ar": [
+              "الفولاذ المقاوم للصدأ والألمنيوم المصقول والمطفأ، والألواح الفولاذية الملونة والمركّبة",
+              "ألواح أثاث البوليستر اللامعة والمطفأة والميلامين"
+            ]
+          },
+          "image": "/images/products/gdy-084-self-adhesive-protective-film.jpg"
+        },
+        {
+          "id": "gdy-085-stretch-protective-film",
+          "code": "GDY-085",
+          "enabled": true,
+          "order": 13,
+          "name": {
+            "zh": "伸拉 保护膜",
+            "en": "Stretch Protective Film",
+            "vi": "Kéo căng Màng bảo vệ",
+            "th": "ยืดหด ฟิล์มป้องกัน",
+            "id": "Regang Film Pelindung",
+            "ms": "Regangan Filem Pelindung",
+            "ar": "تمدد فيلم حماية"
+          },
+          "tagline": {
+            "zh": "容易粘贴、容易移除，冲压深度 18 cm 内不反弹，冲压后不脱胶，主要用于不锈钢薄板、铝合金薄板冲压过程保护。",
+            "en": "Easy to apply and remove, no spring-back within 18 cm draw depth, for stamping protection of thin stainless steel and aluminium sheets.",
+            "vi": "Dễ dán dễ bóc, không bật lại trong độ sâu dập 18 cm, không trôi keo sau khi dập",
+            "th": "ติดและลอกง่าย ไม่เด้งกลับภายในความลึกปั๊ม 18 ซม. ไม่หลุดกาวหลังปั๊ม",
+            "id": "Mudah ditempel dan dilepas, tidak membalik pada kedalaman stamping 18 cm, tidak lepas perekat",
+            "ms": "Mudah dilekat dan ditanggalkan, tidak melenting pada kedalaman tekan 18 cm, pelekat tidak tanggal",
+            "ar": "سهل اللصق والإزالة، بلا ارتداد حتى عمق كبس 18 سم ولا فقدان للاصق بعد الكبس"
+          },
+          "highlights": {
+            "zh": [
+              "容易粘贴、容易移除，冲压深度 18 cm 内不反弹、冲压后不脱胶",
+              "压敏胶稳定性好，不对被贴表面产生不良影响",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Easy to apply and remove, no spring-back within 18 cm draw depth and no adhesive loss after stamping",
+              "Stable pressure-sensitive adhesive that will not affect the substrate",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Dễ dán dễ bóc, không bật lại trong độ sâu dập 18 cm, không trôi keo sau khi dập",
+              "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "ติดและลอกง่าย ไม่เด้งกลับภายในความลึกปั๊ม 18 ซม. ไม่หลุดกาวหลังปั๊ม",
+              "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Mudah ditempel dan dilepas, tidak membalik pada kedalaman stamping 18 cm, tidak lepas perekat",
+              "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Mudah dilekat dan ditanggalkan, tidak melenting pada kedalaman tekan 18 cm, pelekat tidak tanggal",
+              "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "سهل اللصق والإزالة، بلا ارتداد حتى عمق كبس 18 سم ولا فقدان للاصق بعد الكبس",
+              "لاصق حساس للضغط مستقر لا يؤثر على السطح",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "LDPE"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Solvent / water-based acrylic"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "30~200",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "2~20",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "100~250",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "500~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Blue / Red / Green / Black / Purple"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "600~800",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "250~450",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "不锈钢薄板、铝合金薄板冲压过程保护",
+              "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板"
+            ],
+            "en": [
+              "Stamping protection for stainless steel and aluminium thin sheets",
+              "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels"
+            ],
+            "vi": [
+              "Bảo vệ khi dập tấm mỏng inox và nhôm",
+              "Inox và nhôm bóng/mờ, tôn màu, tấm nhôm composite màu"
+            ],
+            "th": [
+              "ป้องกันการปั๊มแผ่นบางสแตนเลสและอลูมิเนียม",
+              "สแตนเลสและอลูมิเนียมขัดเงา/ด้าน แผ่นเหล็กสี และแผ่นอะลูมิเนียมคอมโพสิตสี"
+            ],
+            "id": [
+              "Perlindungan stamping lembaran tipis baja tahan karat dan aluminium",
+              "Baja tahan karat dan aluminium poles/doff, baja warna, panel komposit aluminium warna"
+            ],
+            "ms": [
+              "Perlindungan tekanan kepingan nipis keluli tahan karat dan aluminium",
+              "Keluli tahan karat dan aluminium gilap/disap, keluli warna, panel komposit aluminium warna"
+            ],
+            "ar": [
+              "حماية ألواح الفولاذ المقاوم للصدأ والألمنيوم الرقيقة أثناء الكبس",
+              "الفولاذ المقاوم للصدأ والألمنيوم المصقول والمطفأ، والألواح الفولاذية الملونة والمركّبة"
+            ]
+          },
+          "image": "/images/products/gdy-085-stretch-protective-film.jpg"
+        },
+        {
+          "id": "gdy-086-ceramics-protective-film",
+          "code": "GDY-086",
+          "enabled": true,
+          "order": 14,
+          "name": {
+            "zh": "瓷材 保护膜",
+            "en": "Ceramics Protective Film",
+            "vi": "Gốm sứ Màng bảo vệ",
+            "th": "เซรามิก ฟิล์มป้องกัน",
+            "id": "Keramik Film Pelindung",
+            "ms": "Seramik Filem Pelindung",
+            "ar": "السيراميك فيلم حماية"
+          },
+          "tagline": {
+            "zh": "润湿速度快、压敏胶稳定，不对被贴表面产生不良影响，主要应用于瓷砖、陶瓷等瓷器产品的表面保护。",
+            "en": "Fast wetting with a stable, substrate-safe adhesive, mainly for ceramic tile and porcelain surfaces.",
+            "vi": "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+            "th": "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+            "id": "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+            "ms": "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+            "ar": "لاصق حساس للضغط مستقر لا يؤثر على السطح"
+          },
+          "highlights": {
+            "zh": [
+              "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+              "压敏胶稳定性好，不对被贴表面产生不良影响",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Soft and fast wetting, low peel-build after lamination",
+              "Stable pressure-sensitive adhesive that will not affect the substrate",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+              "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+              "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+              "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+              "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق",
+              "لاصق حساس للضغط مستقر لا يؤثر على السطح",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "LDPE"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Solvent / water-based acrylic"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "30~200",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "2~20",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "30~180",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "500~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Transparent / Blue / Green / Milky White / Black & White"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "300~600",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "200~300",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "瓷砖与陶瓷产品表面保护",
+              "玻璃与镜子产品保护"
+            ],
+            "en": [
+              "Ceramic tile and porcelain surfaces",
+              "Glass and mirror protection"
+            ],
+            "vi": [
+              "Bề mặt gạch men và sản phẩm gốm sứ",
+              "Bảo vệ kính và gương"
+            ],
+            "th": [
+              "พื้นผิวกระเบื้องและผลิตภัณฑ์เซรามิก",
+              "ป้องกันกระจกและกระจกเงา"
+            ],
+            "id": [
+              "Permukaan ubin keramik dan porselen",
+              "Perlindungan kaca dan cermin"
+            ],
+            "ms": [
+              "Permukaan jubin seramik dan porselin",
+              "Perlindungan kaca dan cermin"
+            ],
+            "ar": [
+              "أسطح البلاط والخزف",
+              "حماية الزجاج والمرايا"
+            ]
+          },
+          "image": "/images/products/gdy-086-ceramics-protective-film.jpg"
+        },
+        {
+          "id": "gdy-087-glass-protective-film",
+          "code": "GDY-087",
+          "enabled": true,
+          "order": 15,
+          "name": {
+            "zh": "玻璃 保护膜",
+            "en": "Glass Protective Film",
+            "vi": "Kính Màng bảo vệ",
+            "th": "กระจก ฟิล์มป้องกัน",
+            "id": "Kaca Film Pelindung",
+            "ms": "Kaca Filem Pelindung",
+            "ar": "الزجاج فيلم حماية"
+          },
+          "tagline": {
+            "zh": "润湿速度快，贴板后剥离强度增加率低，压敏胶稳定，主要用于玻璃、镜子等产品保护。",
+            "en": "Fast wetting, low peel-build and a stable adhesive, for glass and mirror protection.",
+            "vi": "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+            "th": "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+            "id": "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+            "ms": "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+            "ar": "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق"
+          },
+          "highlights": {
+            "zh": [
+              "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+              "压敏胶稳定性好，不对被贴表面产生不良影响",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Soft and fast wetting, low peel-build after lamination",
+              "Stable pressure-sensitive adhesive that will not affect the substrate",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Mềm, thấm ướt bề mặt nhanh, lực bóc tăng thấp sau khi dán",
+              "Keo nhạy áp lực ổn định, không ảnh hưởng bề mặt dán",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "นุ่มและเปียกชื้นพื้นผิวเร็ว แรงลอกเพิ่มขึ้นต่ำหลังปิดแผ่น",
+              "กาวไวต่อแรงกดเสถียร ไม่กระทบพื้นผิวที่ปิด",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Lembut, pembasahan cepat, kenaikan daya kupas rendah setelah pelapisan",
+              "Perekat peka tekanan stabil, tidak memengaruhi permukaan",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Lembut, pembasahan cepat, pertambahan daya kupas rendah selepas pelapisan",
+              "Pelekat peka tekanan stabil, tidak menjejaskan permukaan",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "ليّن وترطيب سريع للسطح، ارتفاع طفيف في قوة التقشير بعد اللصق",
+              "لاصق حساس للضغط مستقر لا يؤثر على السطح",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "LDPE"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Solvent / water-based acrylic"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "30~200",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "5~30",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "60~400",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "500~2100",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~1500",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Transparent / Blue / Green / Milky White / Black & White"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "150~300",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "150~200",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "玻璃与镜子产品保护",
+              "电子光学玻璃表面保护"
+            ],
+            "en": [
+              "Glass and mirror protection",
+              "Electronic and optical glass"
+            ],
+            "vi": [
+              "Bảo vệ kính và gương",
+              "Kính quang học và điện tử"
+            ],
+            "th": [
+              "ป้องกันกระจกและกระจกเงา",
+              "กระจกอิเล็กทรอนิกส์และออปติก"
+            ],
+            "id": [
+              "Perlindungan kaca dan cermin",
+              "Kaca elektronik dan optik"
+            ],
+            "ms": [
+              "Perlindungan kaca dan cermin",
+              "Kaca elektronik dan optik"
+            ],
+            "ar": [
+              "حماية الزجاج والمرايا",
+              "الزجاج الإلكتروني والبصري"
+            ]
+          },
+          "image": "/images/products/gdy-087-glass-protective-film.jpg"
+        },
+        {
+          "id": "gdy-088-rubber-type-pe-protective-film",
+          "code": "GDY-088",
+          "enabled": true,
+          "order": 16,
+          "name": {
+            "zh": "橡胶型 PE 保护膜",
+            "en": "Rubber-type PE Protective Film",
+            "vi": "PE hệ cao su Màng bảo vệ",
+            "th": "PE ระบบยาง ฟิล์มป้องกัน",
+            "id": "PE tipe karet Film Pelindung",
+            "ms": "PE jenis getah Filem Pelindung",
+            "ar": "PE مطاطي فيلم حماية"
+          },
+          "tagline": {
+            "zh": "贴服性极好，适应范围广，易撕易贴，耐候耐酸碱，剥离无残胶，特别适合氟碳表面与深冲压、激光切割后的保护。",
+            "en": "Excellent conformability across many surfaces, weather- and chemical-resistant and residue-free, especially for fluorocarbon surfaces and post-forming protection.",
+            "vi": "Bám dính rất tốt, phù hợp nhiều bề mặt, dễ dán dễ bóc, chịu thời tiết và axit-kiềm, không để lại keo",
+            "th": "ยึดติดได้ดีหลายพื้นผิว ติดและลอกง่าย ทนสภาพอากาศและกรด-ด่าง ไม่มีคราบกาว",
+            "id": "Daya lekat sangat baik untuk banyak permukaan, mudah pasang-lepas, tahan cuaca dan asam-basa, bebas sisa",
+            "ms": "Lekatan cemerlang pada pelbagai permukaan, mudah pasang-tanggalkan, tahan cuaca dan asid-besi, tiada sisa",
+            "ar": "التصاق ممتاز على أسطح متنوعة، سهل اللصق والإزالة، مقاوم للعوامل والأحماض والقلويات بلا بقايا"
+          },
+          "highlights": {
+            "zh": [
+              "贴服性极好，适应范围广，易撕易贴，耐候耐酸碱，剥离无残胶",
+              "可选抗 UV 功能，标注有效期半年"
+            ],
+            "en": [
+              "Excellent conformability across many surfaces, easy to apply and remove, weather- and chemical-resistant, residue-free",
+              "Optional anti-UV function with a stated six-month service period"
+            ],
+            "vi": [
+              "Bám dính rất tốt, phù hợp nhiều bề mặt, dễ dán dễ bóc, chịu thời tiết và axit-kiềm, không để lại keo",
+              "Tùy chọn chống UV, thời hạn ghi nhận sáu tháng"
+            ],
+            "th": [
+              "ยึดติดได้ดีหลายพื้นผิว ติดและลอกง่าย ทนสภาพอากาศและกรด-ด่าง ไม่มีคราบกาว",
+              "มีตัวเลือกต้าน UV อายุการใช้งานที่ระบุหกเดือน"
+            ],
+            "id": [
+              "Daya lekat sangat baik untuk banyak permukaan, mudah pasang-lepas, tahan cuaca dan asam-basa, bebas sisa",
+              "Opsi anti-UV dengan masa pakai tertera enam bulan"
+            ],
+            "ms": [
+              "Lekatan cemerlang pada pelbagai permukaan, mudah pasang-tanggalkan, tahan cuaca dan asid-besi, tiada sisa",
+              "Pilihan anti-UV dengan tempoh dinyatakan enam bulan"
+            ],
+            "ar": [
+              "التصاق ممتاز على أسطح متنوعة، سهل اللصق والإزالة، مقاوم للعوامل والأحماض والقلويات بلا بقايا",
+              "خيار مقاوم للأشعة فوق البنفسجية بمدة معلنة ستة أشهر"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "特定配方 LDPE 基材层",
+              "聚丙烯酸酯 / 橡胶型压敏胶层"
+            ],
+            "en": [
+              "Specially formulated LDPE base film",
+              "Polyacrylate / rubber-type pressure-sensitive adhesive"
+            ],
+            "vi": [
+              "Lớp nền LDPE công thức riêng",
+              "Lớp keo nhạy áp lực polyacrylat / hệ cao su"
+            ],
+            "th": [
+              "ชั้นฐานฟิล์ม LDPE สูตรเฉพาะ",
+              "ชั้นกาวไวต่อแรงกดโพลีอะคริเลต / ระบบยาง"
+            ],
+            "id": [
+              "Lapisan dasar LDPE formulasi khusus",
+              "Lapisan perekat peka tekanan poliakrilat / karet"
+            ],
+            "ms": [
+              "Lapisan asas filem LDPE formulasi khas",
+              "Lapisan pelekat peka tekanan poliakrilat / getah"
+            ],
+            "ar": [
+              "طبقة أساس LDPE بتركيبة خاصة",
+              "طبقة لاصق بولي أكريلات / مطاطي حساس للضغط"
+            ]
+          },
+          "specs": [
+            {
+              "id": "base-film",
+              "label": {
+                "zh": "基材",
+                "en": "Base film",
+                "vi": "Màng nền",
+                "th": "ชั้นฐานฟิล์ม",
+                "id": "Lapisan dasar",
+                "ms": "Lapisan asas filem",
+                "ar": "طبقة الأساس"
+              },
+              "value": "Polyethylene"
+            },
+            {
+              "id": "adhesive",
+              "label": {
+                "zh": "胶水类型",
+                "en": "Adhesive type",
+                "vi": "Loại keo",
+                "th": "ประเภทกาว",
+                "id": "Jenis perekat",
+                "ms": "Jenis pelekat",
+                "ar": "نوع اللاصق"
+              },
+              "value": "Dedicated rubber-type pressure-sensitive adhesive"
+            },
+            {
+              "id": "base-thickness",
+              "label": {
+                "zh": "基膜厚度",
+                "en": "Base film thickness",
+                "vi": "Độ dày màng nền",
+                "th": "ความหนาชั้นฐาน",
+                "id": "Ketebalan lapisan dasar",
+                "ms": "Ketebalan lapisan asas",
+                "ar": "سماكة طبقة الأساس"
+              },
+              "value": "45~150",
+              "unit": "μm"
+            },
+            {
+              "id": "adhesive-thickness",
+              "label": {
+                "zh": "胶厚",
+                "en": "Adhesive thickness",
+                "vi": "Độ dày keo",
+                "th": "ความหนากาว",
+                "id": "Ketebalan perekat",
+                "ms": "Ketebalan pelekat",
+                "ar": "سماكة اللاصق"
+              },
+              "value": "5~350",
+              "unit": "μm"
+            },
+            {
+              "id": "peel",
+              "label": {
+                "zh": "剥离力",
+                "en": "Peel adhesion",
+                "vi": "Lực bóc",
+                "th": "แรงลอก",
+                "id": "Daya kupas",
+                "ms": "Daya kupas",
+                "ar": "قوة التقشير"
+              },
+              "value": "20~800",
+              "unit": "g/25mm"
+            },
+            {
+              "id": "width-range",
+              "label": {
+                "zh": "宽度范围",
+                "en": "Width range",
+                "vi": "Dải chiều rộng",
+                "th": "ช่วงความกว้าง",
+                "id": "Rentang lebar",
+                "ms": "Julat lebar",
+                "ar": "نطاق العرض"
+              },
+              "value": "20~1580",
+              "unit": "mm"
+            },
+            {
+              "id": "length-range",
+              "label": {
+                "zh": "长度范围",
+                "en": "Length range",
+                "vi": "Dải chiều dài",
+                "th": "ช่วงความยาว",
+                "id": "Rentang panjang",
+                "ms": "Julat panjang",
+                "ar": "نطاق الطول"
+              },
+              "value": "500~900",
+              "unit": "m"
+            },
+            {
+              "id": "color",
+              "label": {
+                "zh": "颜色",
+                "en": "Colour",
+                "vi": "Màu sắc",
+                "th": "สี",
+                "id": "Warna",
+                "ms": "Warna",
+                "ar": "اللون"
+              },
+              "value": "Black & White / Milky White / Black / Transparent Blue / Green / Others"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "纵向拉伸率",
+                "en": "Machine-direction elongation",
+                "vi": "Độ giãn dài chiều máy",
+                "th": "การยืดตัวตามแนวเครื่อง",
+                "id": "Pemanjangan arah mesin",
+                "ms": "Pemanjangan arah mesin",
+                "ar": "الاستطالة بالاتجاه الطولي"
+              },
+              "value": "500~900",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "横向拉伸率",
+                "en": "Transverse-direction elongation",
+                "vi": "Độ giãn dài chiều ngang",
+                "th": "การยืดตัวตามแนวขวาง",
+                "id": "Pemanjangan arah melintang",
+                "ms": "Pemanjangan arah melintang",
+                "ar": "الاستطالة بالاتجاه العرضي"
+              },
+              "value": "300~600",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "耐温",
+                "en": "Temperature resistance",
+                "vi": "Chịu nhiệt",
+                "th": "ทนความร้อน",
+                "id": "Ketahanan suhu",
+                "ms": "Ketahanan suhu",
+                "ar": "مقاومة الحرارة"
+              },
+              "value": "60",
+              "unit": "℃"
+            },
+            {
+              "id": "function",
+              "label": {
+                "zh": "特殊功能",
+                "en": "Special function",
+                "vi": "Chức năng đặc biệt",
+                "th": "ฟังก์ชันพิเศษ",
+                "id": "Fungsi khusus",
+                "ms": "Fungsi khas",
+                "ar": "وظيفة خاصة"
+              },
+              "value": "Anti-UV / 6 months"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+              "valueI18n": {
+                "zh": "资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证",
+                "en": "Catalogue figures for reference only; verify against the actual substrate and process conditions",
+                "vi": "Thông số theo tài liệu, chỉ để tham khảo; cần kiểm chứng với bề mặt dán và điều kiện quy trình thực tế",
+                "th": "ตัวเลขจากเอกสารเพื่อใช้อ้างอิงเท่านั้น ควรตรวจสอบกับพื้นผิวและสภาพกระบวนการจริง",
+                "id": "Angka katalog sebagai referensi; verifikasi dengan permukaan dan kondisi proses aktual",
+                "ms": "Angka katalog untuk rujukan sahaja; sahkan dengan permukaan sebenar dan keadaan proses",
+                "ar": "أرقام الكتالوج للاسترشاد فقط؛ يُتحقق منها مقابل السطح الفعلي وظروف العملية"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "氟碳表面、磨砂板、喷涂板、深冲压与激光切割后保护",
+              "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板"
+            ],
+            "en": [
+              "Fluorocarbon, brushed, sprayed surfaces, and protection after deep drawing or laser cutting",
+              "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels"
+            ],
+            "vi": [
+              "Bề mặt fluorocarbon, tấm mờ, tấm phun, bảo vệ sau dập sâu hoặc cắt laser",
+              "Inox và nhôm bóng/mờ, tôn màu, tấm nhôm composite màu"
+            ],
+            "th": [
+              "พื้นผิวฟลูออโรคาร์บอน แผ่นด้าน แผ่นพ่น และป้องกันหลังด่ายลึกหรือตัดเลเซอร์",
+              "สแตนเลสและอลูมิเนียมขัดเงา/ด้าน แผ่นเหล็กสี และแผ่นอะลูมิเนียมคอมโพสิตสี"
+            ],
+            "id": [
+              "Permukaan fluorokarbon, lembaran doff, semprotan, perlindungan setelah drawing dalam atau potong laser",
+              "Baja tahan karat dan aluminium poles/doff, baja warna, panel komposit aluminium warna"
+            ],
+            "ms": [
+              "Permukaan fluorokarbon, kepingan sapu, semburan, perlindungan selepas tekanan dalam atau potongan laser",
+              "Keluli tahan karat dan aluminium gilap/disap, keluli warna, panel komposit aluminium warna"
+            ],
+            "ar": [
+              "أسطح الفلوروكربون والألواح المطفأة والمرشوشة، والحماية بعد السحب العميق أو القطع بالليزر",
+              "الفولاذ المقاوم للصدأ والألمنيوم المصقول والمطفأ، والألواح الفولاذية الملونة والمركّبة"
+            ]
+          },
+          "image": "/images/products/gdy-088-rubber-type-pe-protective-film.jpg"
+        }
+      ]
     }
   ]
 }

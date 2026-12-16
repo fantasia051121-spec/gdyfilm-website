@@ -3698,6 +3698,910 @@
     ]
    },
    "pricing": []
+  },
+  {
+   "id": "gdy-073-bopp-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "BOPP Protective Film (GDY-073)",
+    "zh": "BOPP 保护膜（GDY-073）"
+   },
+   "summary": {
+    "en": "Higher strength and stiffness than PE with stable adhesion over time; removable without residue and good transparency.",
+    "zh": "强度和硬度比 PE 高，贴合性能好，粘着力经时变化小；具有再剥性，剥离后无残胶，透明性好。"
+   },
+   "specs": {
+    "en": [
+     "Higher strength and stiffness than PE, good conformability, stable adhesion over time",
+     "Removable without residue, good transparency",
+     "Base film: BOPP",
+     "Adhesive type: Acrylic",
+     "Base film thickness: 40~80μm",
+     "Release liner thickness: —μm",
+     "Adhesive thickness: 5~10μm",
+     "Peel adhesion: 1~200g/25mm",
+     "Maximum width: 1290mm",
+     "Standard width: 1100mm",
+     "Standard length: 200m",
+     "Anti-static treatment: —",
+     "Colour: Transparent",
+     "Special treatment: —",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "强度与硬度高于 PE，贴合性能好，粘着力经时变化小",
+     "具有再剥性，剥离后无残胶，透明性好",
+     "基材: BOPP",
+     "胶水类型: Acrylic",
+     "基膜厚度: 40~80μm",
+     "离型膜厚度: —μm",
+     "胶厚: 5~10μm",
+     "剥离力: 1~200g/25mm",
+     "最大宽度: 1290mm",
+     "标准宽度: 1100mm",
+     "标准长度: 200m",
+     "抗静电处理: —",
+     "颜色: Transparent",
+     "特殊处理: —",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Electronic and appliance housings",
+     "Electronic and optical glass",
+     "Metal housings and aluminium sheets"
+    ],
+    "zh": [
+     "电子电器外壳表面保护",
+     "电子光学玻璃表面保护",
+     "金属外壳与铝板表面保护"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-074-cpp-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "CPP Protective Film (GDY-074)",
+    "zh": "CPP 保护膜（GDY-074）"
+   },
+   "summary": {
+    "en": "Heat resistant with a softening point around 140°C, good air release and stiffness, moisture- and oil-resistant with some oxygen barrier.",
+    "zh": "耐高温性能好，软化点约 140℃；排气性好，挺度与手感佳，防湿防潮并具一定阻氧性与耐油性。"
+   },
+   "specs": {
+    "en": [
+     "Heat resistant with a softening point around 140°C, good air release and stiffness",
+     "Moisture- and oil-resistant with some oxygen barrier, suited to IMD / IML processes",
+     "Base film: CPP",
+     "Adhesive type: Acrylic / Rubber",
+     "Base film thickness: 40~100μm",
+     "Release liner thickness: —μm",
+     "Adhesive thickness: 2~6μm",
+     "Peel adhesion: 5~500g/25mm",
+     "Maximum width: 1400mm",
+     "Standard width: 1030mm",
+     "Standard length: 300 / 500 / 1000m",
+     "Anti-static treatment: —",
+     "Colour: Transparent / Blue / Yellow / Green",
+     "Special treatment: —",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "耐高温，软化点约 140℃，排气性好，挺度与手感佳",
+     "防湿防潮，具一定阻氧性与耐油性，适合 IMD / IML 工艺",
+     "基材: CPP",
+     "胶水类型: Acrylic / Rubber",
+     "基膜厚度: 40~100μm",
+     "离型膜厚度: —μm",
+     "胶厚: 2~6μm",
+     "剥离力: 5~500g/25mm",
+     "最大宽度: 1400mm",
+     "标准宽度: 1030mm",
+     "标准长度: 300 / 500 / 1000m",
+     "抗静电处理: —",
+     "颜色: Transparent / Blue / Yellow / Green",
+     "特殊处理: —",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Brightness enhancement, diffuser and light-guide sheets",
+     "IMD / IML electronic manufacturing processes",
+     "Metal housings and aluminium sheets"
+    ],
+    "zh": [
+     "增光片、扩散片、导光板等光学片材",
+     "IMD / IML 电子制造工艺流程",
+     "金属外壳与铝板表面保护"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-075-general-masking-paper",
+   "enabled": true,
+   "name": {
+    "en": "General-purpose Masking Paper (GDY-075)",
+    "zh": "通用 保护纸（GDY-075）"
+   },
+   "summary": {
+    "en": "Good conformability with no edge lift or adhesive transfer, for PMMA, ABS and glossy PVC panels.",
+    "zh": "保护纸贴服性能好、不翘边、不脱胶，用于 PMMA、ABS、PVC 光亮板材的表面保护。"
+   },
+   "specs": {
+    "en": [
+     "Good conformability, no edge lift and no adhesive transfer",
+     "Adhesive type: Natural latex",
+     "Base film: Imported kraft paper",
+     "Base paper weight: 40 / 45 / 50g/m²",
+     "Peel adhesion: 20~80g/cm",
+     "Width range: 800~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Blue / Red / Green / Black / Purple",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "贴服性能好、不翘边、不脱胶",
+     "胶水类型: Natural latex",
+     "基材: Imported kraft paper",
+     "原纸重量: 40 / 45 / 50g/m²",
+     "剥离力: 20~80g/cm",
+     "宽度范围: 800~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Blue / Red / Green / Black / Purple",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "PMMA, ABS and PVC glossy panels"
+    ],
+    "zh": [
+     "PMMA、ABS、PVC 光亮板材"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-076-export-masking-paper",
+   "enabled": true,
+   "name": {
+    "en": "Export Masking Paper (GDY-076)",
+    "zh": "出口 保护纸（GDY-076）"
+   },
+   "summary": {
+    "en": "No edge lift or adhesive transfer with excellent weatherability and ageing resistance, for export protection of PMMA, ABS and glossy PVC panels.",
+    "zh": "贴服性能好、不翘边、不脱胶，耐候性和抗老化性能优异，用于 PMMA、ABS、PVC 光亮板材出口包装保护。"
+   },
+   "specs": {
+    "en": [
+     "Good conformability, no edge lift and no adhesive transfer",
+     "Excellent weatherability and ageing resistance",
+     "Adhesive type: Natural latex",
+     "Base film: Imported kraft paper",
+     "Base paper weight: 40 / 45 / 50g/m²",
+     "Peel adhesion: 20~80g/cm",
+     "Width range: 800~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Blue / Red / Green / Black / Purple",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "贴服性能好、不翘边、不脱胶",
+     "耐候性与抗老化性能优异",
+     "胶水类型: Natural latex",
+     "基材: Imported kraft paper",
+     "原纸重量: 40 / 45 / 50g/m²",
+     "剥离力: 20~80g/cm",
+     "宽度范围: 800~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Blue / Red / Green / Black / Purple",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "PMMA, ABS and PVC glossy panels",
+     "Gloss and matt polyester and melamine furniture boards"
+    ],
+    "zh": [
+     "PMMA、ABS、PVC 光亮板材",
+     "亮光与哑光聚酯家具板材、三聚氰胺家具板材"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-077-waterproof-masking-paper",
+   "enabled": true,
+   "name": {
+    "en": "Waterproof Masking Paper (GDY-077)",
+    "zh": "防水 保护纸（GDY-077）"
+   },
+   "summary": {
+    "en": "Specially waterproofed backing resists moisture and water spray, for gloss and matt polyester and melamine furniture boards.",
+    "zh": "背面经特殊防水处理，可防潮、防水淋，贴附性能好，适用于光亮与哑光聚酯家具板材、三聚氰胺家具板材。"
+   },
+   "specs": {
+    "en": [
+     "Specially waterproofed backing resists moisture and water spray with good adhesion",
+     "Adhesive type: Natural latex",
+     "Base film: Imported kraft paper",
+     "Base paper weight: 40 / 45 / 50g/m²",
+     "Peel adhesion: 20~80g/cm",
+     "Width range: 800~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Blue / Red / Green / Black / Purple",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "背面经特殊防水处理，可防潮、防水淋，贴附性能好",
+     "胶水类型: Natural latex",
+     "基材: Imported kraft paper",
+     "原纸重量: 40 / 45 / 50g/m²",
+     "剥离力: 20~80g/cm",
+     "宽度范围: 800~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Blue / Red / Green / Black / Purple",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "PMMA, ABS and PVC glossy panels",
+     "Gloss and matt polyester and melamine furniture boards"
+    ],
+    "zh": [
+     "PMMA、ABS、PVC 光亮板材",
+     "亮光与哑光聚酯家具板材、三聚氰胺家具板材"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-078-polyester-masking-paper",
+   "enabled": true,
+   "name": {
+    "en": "Polyester furniture board Masking Paper (GDY-078)",
+    "zh": "聚酯家具板材 保护纸（GDY-078）"
+   },
+   "summary": {
+    "en": "Higher tack with good adhesion, no edge lift and excellent ageing resistance, for gloss and matt polyester and melamine furniture boards.",
+    "zh": "粘力较高，贴附性能好，不翘边、不脱胶，抗老化性能优异，用于亮光和哑光聚酯家具板材、三聚氰胺家具板材。"
+   },
+   "specs": {
+    "en": [
+     "Higher tack, good adhesion and excellent ageing resistance",
+     "Excellent weatherability and ageing resistance",
+     "Adhesive type: Natural latex",
+     "Base film: Imported kraft paper",
+     "Base paper weight: 40 / 45 / 50g/m²",
+     "Peel adhesion: 50~150g/cm",
+     "Width range: 800~2100mm",
+     "Length range: 500~1000m",
+     "Colour: Blue / Red / Green / Black / Purple",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "粘力较高，贴附性能好，抗老化性能优异",
+     "耐候性与抗老化性能优异",
+     "胶水类型: Natural latex",
+     "基材: Imported kraft paper",
+     "原纸重量: 40 / 45 / 50g/m²",
+     "剥离力: 50~150g/cm",
+     "宽度范围: 800~2100mm",
+     "长度范围: 500~1000m",
+     "颜色: Blue / Red / Green / Black / Purple",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Gloss and matt polyester and melamine furniture boards"
+    ],
+    "zh": [
+     "亮光与哑光聚酯家具板材、三聚氰胺家具板材"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-079-water-activated-masking-paper",
+   "enabled": true,
+   "name": {
+    "en": "Water-activated Masking Paper (GDY-079)",
+    "zh": "水敏 保护纸（GDY-079）"
+   },
+   "summary": {
+    "en": "Kraft or parchment paper coated with a water-activated adhesive: tack-free when dry, pressure-sensitive once wetted, with no tack build-up over time.",
+    "zh": "以进口牛皮纸或羊皮纸为基材涂布水敏胶水，干燥状态下无粘性，用水润湿后具压敏性，粘力不随时间延长而增加。"
+   },
+   "specs": {
+    "en": [
+     "Tack-free when dry, pressure-sensitive once wetted, bonds after air drying without tack build-up",
+     "Adhesive type: Water-activated adhesive",
+     "Base film: Imported kraft / parchment paper",
+     "Base paper weight: 40 / 45 / 50g/m²",
+     "Peel adhesion: 100~200g/cm",
+     "Width range: 800~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Blue / Red / Green / Black / Purple",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "干燥状态无粘性，用水润湿后具压敏性，自然干燥后粘附，粘力不随时间增加",
+     "胶水类型: Water-activated adhesive",
+     "基材: Imported kraft / parchment paper",
+     "原纸重量: 40 / 45 / 50g/m²",
+     "剥离力: 100~200g/cm",
+     "宽度范围: 800~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Blue / Red / Green / Black / Purple",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Transfer and positioning of decals and labels",
+     "PMMA, ABS and PVC glossy panels"
+    ],
+    "zh": [
+     "贴花与贴标的转移、定位",
+     "PMMA、ABS、PVC 光亮板材"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-080-metal-sheet-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Metal sheet Protective Film (GDY-080)",
+    "zh": "金属板材 保护膜（GDY-080）"
+   },
+   "summary": {
+    "en": "Soft, fast wetting and low peel-build with a stable adhesive, for polished and brushed stainless steel, aluminium and colour-coated panels.",
+    "zh": "柔软性好、润湿速度快，贴板剥离后强度增加率低；压敏胶稳定，适用于不锈钢、铝合金抛光与磨砂面及彩钢板、彩铝塑板。"
+   },
+   "specs": {
+    "en": [
+     "Soft and fast wetting, low peel-build after lamination",
+     "Stable pressure-sensitive adhesive that will not affect the substrate",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: LDPE",
+     "Adhesive type: Solvent / water-based acrylic",
+     "Base film thickness: 30~200μm",
+     "Adhesive thickness: 2~20μm",
+     "Peel adhesion: 300~250g/25mm",
+     "Width range: 500~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Transparent / Blue / Green / Milky White / Black & White",
+     "Machine-direction elongation: 300~700%",
+     "Transverse-direction elongation: 200~400%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+     "压敏胶稳定性好，不对被贴表面产生不良影响",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: LDPE",
+     "胶水类型: Solvent / water-based acrylic",
+     "基膜厚度: 30~200μm",
+     "胶厚: 2~20μm",
+     "剥离力: 300~250g/25mm",
+     "宽度范围: 500~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Transparent / Blue / Green / Milky White / Black & White",
+     "纵向拉伸率: 300~700%",
+     "横向拉伸率: 200~400%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels",
+     "Metal housings and aluminium sheets"
+    ],
+    "zh": [
+     "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板",
+     "金属外壳与铝板表面保护"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-081-plastic-sheet-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Plastic sheet Protective Film (GDY-081)",
+    "zh": "塑料板材 保护膜（GDY-081）"
+   },
+   "summary": {
+    "en": "Low peel-build and a substrate-safe adhesive, mainly for PVC, PET, PC and PMMA plastic sheets.",
+    "zh": "贴板后剥离强度增加率低，压敏胶不对被贴表面产生不良影响，主要用于 PVC、PET、PC、PMMA 等塑料板材。"
+   },
+   "specs": {
+    "en": [
+     "Soft and fast wetting, low peel-build after lamination",
+     "Stable pressure-sensitive adhesive that will not affect the substrate",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: LDPE",
+     "Adhesive type: Solvent / water-based acrylic",
+     "Base film thickness: 30~200μm",
+     "Adhesive thickness: 5~20μm",
+     "Peel adhesion: 300~250g/25mm",
+     "Width range: 500~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Transparent / Blue / Green / Milky White / Black & White",
+     "Machine-direction elongation: 300~700%",
+     "Transverse-direction elongation: 200~400%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+     "压敏胶稳定性好，不对被贴表面产生不良影响",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: LDPE",
+     "胶水类型: Solvent / water-based acrylic",
+     "基膜厚度: 30~200μm",
+     "胶厚: 5~20μm",
+     "剥离力: 300~250g/25mm",
+     "宽度范围: 500~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Transparent / Blue / Green / Milky White / Black & White",
+     "纵向拉伸率: 300~700%",
+     "横向拉伸率: 200~400%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "PVC, PET, PC and PMMA plastic sheets",
+     "PMMA, ABS and PVC glossy panels"
+    ],
+    "zh": [
+     "PVC、PET、PC、PMMA 等塑料板材",
+     "PMMA、ABS、PVC 光亮板材"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-082-profile-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Profile Protective Film (GDY-082)",
+    "zh": "型材 保护膜（GDY-082）"
+   },
+   "summary": {
+    "en": "Soft and fast wetting with a stable adhesive, for aluminium, plastic and PVC window and door profiles.",
+    "zh": "柔软性好、润湿速度快，压敏胶稳定性好，主要应用于铝合金型材、塑料型材与塑钢门窗型材的表面保护。"
+   },
+   "specs": {
+    "en": [
+     "Soft and fast wetting, low peel-build after lamination",
+     "Stable pressure-sensitive adhesive that will not affect the substrate",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: LDPE",
+     "Adhesive type: Solvent / water-based acrylic",
+     "Base film thickness: 50~200μm",
+     "Adhesive thickness: 5~30μm",
+     "Peel adhesion: 50~250g/25mm",
+     "Width range: 500~2100mm",
+     "Length range: 100~500m",
+     "Colour: Transparent / Blue / Green / Milky White / Black & White",
+     "Machine-direction elongation: 300~600%",
+     "Transverse-direction elongation: 200~300%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+     "压敏胶稳定性好，不对被贴表面产生不良影响",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: LDPE",
+     "胶水类型: Solvent / water-based acrylic",
+     "基膜厚度: 50~200μm",
+     "胶厚: 5~30μm",
+     "剥离力: 50~250g/25mm",
+     "宽度范围: 500~2100mm",
+     "长度范围: 100~500m",
+     "颜色: Transparent / Blue / Green / Milky White / Black & White",
+     "纵向拉伸率: 300~600%",
+     "横向拉伸率: 200~300%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Aluminium, plastic and PVC window and door profiles",
+     "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels"
+    ],
+    "zh": [
+     "铝合金型材、塑料型材与塑钢门窗型材",
+     "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-083-automotive-carpet-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Automotive & carpet Protective Film (GDY-083)",
+    "zh": "汽车与地毯 保护膜（GDY-083）"
+   },
+   "summary": {
+    "en": "Soft, fast wetting, low peel-build with a stable adhesive, for automotive and carpet surface protection.",
+    "zh": "柔软性好、润湿速度快，贴板剥离后强度增加率低，压敏胶稳定，用于汽车与地毯表面保护。"
+   },
+   "specs": {
+    "en": [
+     "Soft and fast wetting, low peel-build after lamination",
+     "Stable pressure-sensitive adhesive that will not affect the substrate",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: LDPE",
+     "Adhesive type: Solvent / water-based acrylic",
+     "Base film thickness: 50~200μm",
+     "Adhesive thickness: 5~30μm",
+     "Peel adhesion: 80~400g/25mm",
+     "Width range: 500~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Blue / Red / Green / Black / Purple",
+     "Machine-direction elongation: 400~700%",
+     "Transverse-direction elongation: 200~300%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+     "压敏胶稳定性好，不对被贴表面产生不良影响",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: LDPE",
+     "胶水类型: Solvent / water-based acrylic",
+     "基膜厚度: 50~200μm",
+     "胶厚: 5~30μm",
+     "剥离力: 80~400g/25mm",
+     "宽度范围: 500~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Blue / Red / Green / Black / Purple",
+     "纵向拉伸率: 400~700%",
+     "横向拉伸率: 200~300%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Automotive and carpet surface protection",
+     "Metal housings and aluminium sheets"
+    ],
+    "zh": [
+     "汽车与地毯表面保护",
+     "金属外壳与铝板表面保护"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-084-self-adhesive-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Self-adhesive Protective Film (GDY-084)",
+    "zh": "自粘 保护膜（GDY-084）"
+   },
+   "summary": {
+    "en": "Soft, fast wetting and substrate-safe adhesive for self-adhesive protection of building panels.",
+    "zh": "柔软性好、润湿速度快，压敏胶稳定、不影响被贴表面，适用于自粘型建材与板材表面保护。"
+   },
+   "specs": {
+    "en": [
+     "Soft and fast wetting, low peel-build after lamination",
+     "Stable pressure-sensitive adhesive that will not affect the substrate",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: EVA",
+     "Adhesive type: —",
+     "Base film thickness: 30~150μm",
+     "Adhesive thickness: —μm",
+     "Peel adhesion: 1~200g/25mm",
+     "Width range: 500~2100mm",
+     "Length range: 500~2000m",
+     "Colour: Blue / Red / Green / Black / Purple",
+     "Machine-direction elongation: 200~500%",
+     "Transverse-direction elongation: 150~300%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+     "压敏胶稳定性好，不对被贴表面产生不良影响",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: EVA",
+     "胶水类型: —",
+     "基膜厚度: 30~150μm",
+     "胶厚: —μm",
+     "剥离力: 1~200g/25mm",
+     "宽度范围: 500~2100mm",
+     "长度范围: 500~2000m",
+     "颜色: Blue / Red / Green / Black / Purple",
+     "纵向拉伸率: 200~500%",
+     "横向拉伸率: 150~300%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels",
+     "Gloss and matt polyester and melamine furniture boards"
+    ],
+    "zh": [
+     "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板",
+     "亮光与哑光聚酯家具板材、三聚氰胺家具板材"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-085-stretch-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Stretch Protective Film (GDY-085)",
+    "zh": "伸拉 保护膜（GDY-085）"
+   },
+   "summary": {
+    "en": "Easy to apply and remove, no spring-back within 18 cm draw depth, for stamping protection of thin stainless steel and aluminium sheets.",
+    "zh": "容易粘贴、容易移除，冲压深度 18 cm 内不反弹，冲压后不脱胶，主要用于不锈钢薄板、铝合金薄板冲压过程保护。"
+   },
+   "specs": {
+    "en": [
+     "Easy to apply and remove, no spring-back within 18 cm draw depth and no adhesive loss after stamping",
+     "Stable pressure-sensitive adhesive that will not affect the substrate",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: LDPE",
+     "Adhesive type: Solvent / water-based acrylic",
+     "Base film thickness: 30~200μm",
+     "Adhesive thickness: 2~20μm",
+     "Peel adhesion: 100~250g/25mm",
+     "Width range: 500~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Blue / Red / Green / Black / Purple",
+     "Machine-direction elongation: 600~800%",
+     "Transverse-direction elongation: 250~450%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "容易粘贴、容易移除，冲压深度 18 cm 内不反弹、冲压后不脱胶",
+     "压敏胶稳定性好，不对被贴表面产生不良影响",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: LDPE",
+     "胶水类型: Solvent / water-based acrylic",
+     "基膜厚度: 30~200μm",
+     "胶厚: 2~20μm",
+     "剥离力: 100~250g/25mm",
+     "宽度范围: 500~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Blue / Red / Green / Black / Purple",
+     "纵向拉伸率: 600~800%",
+     "横向拉伸率: 250~450%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Stamping protection for stainless steel and aluminium thin sheets",
+     "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels"
+    ],
+    "zh": [
+     "不锈钢薄板、铝合金薄板冲压过程保护",
+     "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-086-ceramics-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Ceramics Protective Film (GDY-086)",
+    "zh": "瓷材 保护膜（GDY-086）"
+   },
+   "summary": {
+    "en": "Fast wetting with a stable, substrate-safe adhesive, mainly for ceramic tile and porcelain surfaces.",
+    "zh": "润湿速度快、压敏胶稳定，不对被贴表面产生不良影响，主要应用于瓷砖、陶瓷等瓷器产品的表面保护。"
+   },
+   "specs": {
+    "en": [
+     "Soft and fast wetting, low peel-build after lamination",
+     "Stable pressure-sensitive adhesive that will not affect the substrate",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: LDPE",
+     "Adhesive type: Solvent / water-based acrylic",
+     "Base film thickness: 30~200μm",
+     "Adhesive thickness: 2~20μm",
+     "Peel adhesion: 30~180g/25mm",
+     "Width range: 500~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Transparent / Blue / Green / Milky White / Black & White",
+     "Machine-direction elongation: 300~600%",
+     "Transverse-direction elongation: 200~300%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+     "压敏胶稳定性好，不对被贴表面产生不良影响",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: LDPE",
+     "胶水类型: Solvent / water-based acrylic",
+     "基膜厚度: 30~200μm",
+     "胶厚: 2~20μm",
+     "剥离力: 30~180g/25mm",
+     "宽度范围: 500~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Transparent / Blue / Green / Milky White / Black & White",
+     "纵向拉伸率: 300~600%",
+     "横向拉伸率: 200~300%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Ceramic tile and porcelain surfaces",
+     "Glass and mirror protection"
+    ],
+    "zh": [
+     "瓷砖与陶瓷产品表面保护",
+     "玻璃与镜子产品保护"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-087-glass-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Glass Protective Film (GDY-087)",
+    "zh": "玻璃 保护膜（GDY-087）"
+   },
+   "summary": {
+    "en": "Fast wetting, low peel-build and a stable adhesive, for glass and mirror protection.",
+    "zh": "润湿速度快，贴板后剥离强度增加率低，压敏胶稳定，主要用于玻璃、镜子等产品保护。"
+   },
+   "specs": {
+    "en": [
+     "Soft and fast wetting, low peel-build after lamination",
+     "Stable pressure-sensitive adhesive that will not affect the substrate",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: LDPE",
+     "Adhesive type: Solvent / water-based acrylic",
+     "Base film thickness: 30~200μm",
+     "Adhesive thickness: 5~30μm",
+     "Peel adhesion: 60~400g/25mm",
+     "Width range: 500~2100mm",
+     "Length range: 500~1500m",
+     "Colour: Transparent / Blue / Green / Milky White / Black & White",
+     "Machine-direction elongation: 150~300%",
+     "Transverse-direction elongation: 150~200%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "柔软性好，对被贴表面润湿快，贴板后剥离强度增加率低",
+     "压敏胶稳定性好，不对被贴表面产生不良影响",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: LDPE",
+     "胶水类型: Solvent / water-based acrylic",
+     "基膜厚度: 30~200μm",
+     "胶厚: 5~30μm",
+     "剥离力: 60~400g/25mm",
+     "宽度范围: 500~2100mm",
+     "长度范围: 500~1500m",
+     "颜色: Transparent / Blue / Green / Milky White / Black & White",
+     "纵向拉伸率: 150~300%",
+     "横向拉伸率: 150~200%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Glass and mirror protection",
+     "Electronic and optical glass"
+    ],
+    "zh": [
+     "玻璃与镜子产品保护",
+     "电子光学玻璃表面保护"
+    ]
+   },
+   "pricing": []
+  },
+  {
+   "id": "gdy-088-rubber-type-pe-protective-film",
+   "enabled": true,
+   "name": {
+    "en": "Rubber-type PE Protective Film (GDY-088)",
+    "zh": "橡胶型 PE 保护膜（GDY-088）"
+   },
+   "summary": {
+    "en": "Excellent conformability across many surfaces, weather- and chemical-resistant and residue-free, especially for fluorocarbon surfaces and post-forming protection.",
+    "zh": "贴服性极好，适应范围广，易撕易贴，耐候耐酸碱，剥离无残胶，特别适合氟碳表面与深冲压、激光切割后的保护。"
+   },
+   "specs": {
+    "en": [
+     "Excellent conformability across many surfaces, easy to apply and remove, weather- and chemical-resistant, residue-free",
+     "Optional anti-UV function with a stated six-month service period",
+     "Base film: Polyethylene",
+     "Adhesive type: Dedicated rubber-type pressure-sensitive adhesive",
+     "Base film thickness: 45~150μm",
+     "Adhesive thickness: 5~350μm",
+     "Peel adhesion: 20~800g/25mm",
+     "Width range: 20~1580mm",
+     "Length range: 500~900m",
+     "Colour: Black & White / Milky White / Black / Transparent Blue / Green / Others",
+     "Machine-direction elongation: 500~900%",
+     "Transverse-direction elongation: 300~600%",
+     "Temperature resistance: 60℃",
+     "Special function: Anti-UV / 6 months",
+     "Data basis: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ],
+    "zh": [
+     "贴服性极好，适应范围广，易撕易贴，耐候耐酸碱，剥离无残胶",
+     "可选抗 UV 功能，标注有效期半年",
+     "基材: Polyethylene",
+     "胶水类型: Dedicated rubber-type pressure-sensitive adhesive",
+     "基膜厚度: 45~150μm",
+     "胶厚: 5~350μm",
+     "剥离力: 20~800g/25mm",
+     "宽度范围: 20~1580mm",
+     "长度范围: 500~900m",
+     "颜色: Black & White / Milky White / Black / Transparent Blue / Green / Others",
+     "纵向拉伸率: 500~900%",
+     "横向拉伸率: 300~600%",
+     "耐温: 60℃",
+     "特殊功能: Anti-UV / 6 months",
+     "数据口径: 资料参数，仅供参考；实际选型需结合被贴表面与工艺条件验证"
+    ]
+   },
+   "applications": {
+    "en": [
+     "Fluorocarbon, brushed, sprayed surfaces, and protection after deep drawing or laser cutting",
+     "Polished and brushed stainless steel and aluminium, colour-coated steel and aluminium composite panels"
+    ],
+    "zh": [
+     "氟碳表面、磨砂板、喷涂板、深冲压与激光切割后保护",
+     "不锈钢与铝合金抛光面、磨砂面，彩钢板与彩铝塑板"
+    ]
+   },
+   "pricing": []
   }
  ],
  "policies": {

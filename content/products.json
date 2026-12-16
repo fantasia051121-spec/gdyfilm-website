@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-09-30",
+  "updatedAt": "2026-12-16",
   "series": [
     {
       "id": "pet-protective-film",
@@ -15383,6 +15383,1350 @@
             ]
           },
           "image": "/images/products/gdy-059.jpg"
+        }
+      ]
+    },
+    {
+      "id": "polyolefin-shrink-film",
+      "code": "SHRINK",
+      "order": 7,
+      "enabled": true,
+      "name": {
+        "zh": "聚烯烃收缩膜系列",
+        "en": "Polyolefin Shrink Film Series",
+        "vi": "Dòng màng co nhiệt Polyolefin",
+        "th": "กลุ่มฟิล์มหดโพลีโอเลฟิน",
+        "id": "Seri Film Susut Poliolefin",
+        "ms": "Siri Filem Susut Poliolefin",
+        "ar": "سلسلة أفلام الانكماش الحراري من البولي أوليفين"
+      },
+      "intro": {
+        "zh": "聚烯烃收缩膜制造车间的单一材质 PEF 与 POF 交联膜产品线，覆盖 MC01–MC05 五个型号；可选对折膜、单片膜、烫边膜、双通膜、信封口、平口袋、挂钩孔袋、弧形袋、切角袋、双通袋等工艺类型，气孔规格 1/2/3/4/6mm，适配自动与半自动包装机械。",
+        "en": "Mono-material PEF and POF cross-linked shrink films from our polyolefin shrink film manufacturing workshop, covering five models MC01–MC05. Available in centre-folded, single-wound, edge-sealed, double-wound and bag formats with 1/2/3/4/6 mm perforation options for automatic and semi-automatic packaging machines.",
+        "vi": "Dòng màng co PEF đơn vật liệu và màng liên kết chéo POF từ xưởng sản xuất màng co polyolefin, gồm năm mã MC01–MC05; có các dạng màng gấp giữa, cuộn đơn, dán mép, cuộn đôi và các loại túi, lỗ thông hơi 1/2/3/4/6mm, phù hợp máy đóng gói tự động và bán tự động.",
+        "th": "กลุ่มฟิล์มหด PEF วัสดุเดี่ยวและฟิล์มเชื่อมขวาง POF จากโรงงานผลิตฟิล์มหดโพลีโอเลฟิน ครอบคลุม 5 รุ่น MC01–MC05 มีทั้งแบบพับกลาง ม้วนเดี่ยว ซีลขอบ ม้วนคู่ และรูปแบบถุง พร้อมรูระบายอากาศ 1/2/3/4/6 มม. สำหรับเครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติ",
+        "id": "Lini film susut PEF bahan tunggal dan film ikatan silang POF dari bengkel manufaktur film susut poliolefin, mencakup lima model MC01–MC05; tersedia bentuk lipat tengah, gulung tunggal, segel tepi, gulung ganda dan aneka kantong, dengan lubang 1/2/3/4/6 mm untuk mesin pengemas otomatis dan semi-otomatis.",
+        "ms": "Rangkaian filem susut PEF bahan tunggal dan filem taut silang POF daripada bengkel pembuatan filem susut poliolefin, meliputi lima model MC01–MC05; tersedia dalam bentuk lipat tengah, gulungan tunggal, kedap tepi, gulungan berganda dan pelbagai beg, dengan lubang 1/2/3/4/6 mm untuk mesin pembungkus automatik dan separa automatik.",
+        "ar": "خط أفلام الانكماش PEF أحادية المادة وأفلام POF المتشابكة من ورشة تصنيع أفلام الانكماش البولي أوليفينية، يغطي خمسة طرازات MC01–MC05؛ بتشكيلات مطوي مركزياً ولفة مفردة ومحكم الحواف ولفة مزدوجة وأكياس متنوعة، مع تثقيب 1/2/3/4/6 مم لآلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية."
+      },
+      "seoIntro": {
+        "zh": "聚烯烃收缩膜系列提供 PEF 单一材质收缩膜、POF 交联膜、低温收缩膜、高性能收缩膜与标准收缩膜五个型号，逐型号公开厚度、拉伸强度、断裂拉伸率、120℃ 收缩率与收缩温度，便于按包装机与产品特性选型。",
+        "en": "The polyolefin shrink film series covers mono-material PEF, POF cross-linked, low-temperature, high-performance and standard shrink films, with per-model thickness, tensile strength, elongation at break, 120°C shrinkage and shrinkage temperature published for machine- and product-specific selection.",
+        "vi": "Dòng màng co polyolefin gồm PEF đơn vật liệu, POF liên kết chéo, màng nhiệt độ thấp, hiệu năng cao và tiêu chuẩn, công bố độ dày, độ bền kéo, độ giãn dài, tỷ lệ co 120°C và nhiệt độ co theo từng mã để dễ chọn theo máy và sản phẩm.",
+        "th": "กลุ่มฟิล์มหดโพลีโอเลฟินประกอบด้วย PEF วัสดุเดี่ยว, POF เชื่อมขวาง, ฟิล์มอุณหภูมิต่ำ, ประสิทธิภาพสูง และมาตรฐาน พร้อมข้อมูลความหนา ความต้านทานแรงดึง การยืดตัว อัตราการหดที่ 120°C และอุณหภูมิหดแยกตามรุ่น เพื่อเลือกให้ตรงกับเครื่องบรรจุและลักษณะสินค้า",
+        "id": "Seri film susut poliolefin mencakup PEF bahan tunggal, POF ikatan silang, film suhu rendah, kinerja tinggi dan standar, dengan ketebalan, kekuatan tarik, pemanjangan putus, penyusutan 120°C dan suhu penyusutan per model untuk pemilihan sesuai mesin dan produk.",
+        "ms": "Siri filem susut poliolefin merangkumi PEF bahan tunggal, POF taut silang, filem suhu rendah, berprestasi tinggi dan standard, dengan ketebalan, kekuatan tegangan, pemanjangan putus, pengecutan 120°C dan suhu pengecutan setiap model untuk pemilihan mengikut mesin dan produk.",
+        "ar": "تغطي سلسلة أفلام الانكماش البولي أوليفينية أفلام PEF أحادية المادة وPOF المتشابكة ومنخفضة الحرارة وعالية الأداء والقياسية، مع نشر السماكة وقوة الشد واستطالة الكسر والانكماش عند 120°م ودرجة حرارة الانكماش لكل طراز لاختيار يناسب الآلة والمنتج."
+      },
+      "cover": "/images/products/shrink-film-workshop.jpg",
+      "models": [
+        {
+          "id": "mc01-pef-shrink-film",
+          "code": "MC01",
+          "order": 1,
+          "image": "/images/products/mc01-pef-shrink-film.jpg",
+          "name": {
+            "zh": "PEF 单一材质收缩膜",
+            "en": "Mono-Material PEF Shrink Film",
+            "vi": "Màng co PEF đơn vật liệu",
+            "th": "ฟิล์มหด PEF วัสดุเดี่ยว",
+            "id": "Film Susut PEF Bahan Tunggal",
+            "ms": "Filem Susut PEF Bahan Tunggal",
+            "ar": "فيلم انكماش PEF أحادي المادة"
+          },
+          "tagline": {
+            "zh": "MC01 PEF 收缩膜满足单一聚乙烯结构标准，已获得可回收再生证书与双易证书，并经德国 TÜV 莱茵认证，适合在自动和半自动式包装机械上使用。",
+            "en": "MC01 PEF shrink film meets the mono-polyethylene structure standard, has obtained the recyclability certificate and the double-easy certificate, and is certified by TÜV Rheinland of Germany. It can be used on automatic and semi-automatic packaging machines.",
+            "vi": "Màng co PEF MC01 đáp ứng tiêu chuẩn cấu trúc polyethylene đơn vật liệu, đã đạt chứng nhận tái chế và chứng nhận Double-Easy, được TÜV Rheinland (Đức) chứng nhận; dùng được trên máy đóng gói tự động và bán tự động.",
+            "th": "ฟิล์มหด PEF MC01 เป็นไปตามมาตรฐานโครงสร้างโพลีเอทิลีนวัสดุเดี่ยว ได้รับใบรับรองการรีไซเคิลและใบรับรอง Double-Easy และผ่านการรับรองจาก TÜV Rheinland เยอรมนี ใช้ได้กับเครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติ",
+            "id": "Film susut PEF MC01 memenuhi standar struktur polietilena bahan tunggal, telah memperoleh sertifikat daur ulang dan sertifikat Double-Easy, serta disertifikasi TÜV Rheinland Jerman; cocok untuk mesin pengemas otomatis dan semi-otomatis.",
+            "ms": "Filem susut PEF MC01 memenuhi piawaian struktur polietilena bahan tunggal, telah memperoleh sijil kitar semula dan sijil Double-Easy, serta disijilkan oleh TÜV Rheinland Jerman; sesuai untuk mesin pembungkus automatik dan separa automatik.",
+            "ar": "يلبي فيلم الانكماش PEF MC01 معيار البنية أحادية البولي إيثيلين، وحصل على شهادة إعادة التدوير وشهادة Double-Easy، وهو معتمد من TÜV Rheinland الألمانية؛ يصلح لآلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية."
+          },
+          "highlights": {
+            "zh": [
+              "单一聚乙烯（PE）结构，满足单一材质可回收设计要求",
+              "具备可回收再生证书、双易认证，经德国 TÜV 莱茵认证",
+              "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整"
+            ],
+            "en": [
+              "Mono-polyethylene structure meeting mono-material recyclability design requirements",
+              "Recyclability certificate, double-easy certificate, certified by TÜV Rheinland of Germany",
+              "Company test data for reference only; adjust to machine temperature and conveyor speed"
+            ],
+            "vi": [
+              "Cấu trúc polyethylene đơn vật liệu, đáp ứng thiết kế tái chế đơn vật liệu",
+              "Chứng nhận tái chế, chứng nhận Double-Easy, được TÜV Rheinland Đức chứng nhận",
+              "Dữ liệu thử nghiệm công ty chỉ để tham khảo; điều chỉnh theo nhiệt độ máy và tốc độ băng tải"
+            ],
+            "th": [
+              "โครงสร้างโพลีเอทิลีนวัสดุเดี่ยว ตรงตามแนวทางออกแบบเพื่อการรีไซเคิล",
+              "ใบรับรองการรีไซเคิล ใบรับรอง Double-Easy และการรับรอง TÜV Rheinland เยอรมนี",
+              "ข้อมูลทดสอบของบริษัทเพื่ออ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องและความเร็วสายพาน"
+            ],
+            "id": [
+              "Struktur polietilena bahan tunggal, memenuhi desain daur ulang bahan tunggal",
+              "Sertifikat daur ulang, sertifikat Double-Easy, disertifikasi TÜV Rheinland Jerman",
+              "Data uji perusahaan sebagai referensi; sesuaikan suhu mesin dan kecepatan konveyor"
+            ],
+            "ms": [
+              "Struktur polietilena bahan tunggal, memenuhi reka bentuk kitar semula satu bahan",
+              "Sijil kitar semula, sijil Double-Easy, disijilkan TÜV Rheinland Jerman",
+              "Data ujian syarikat untuk rujukan; laraskan suhu mesin dan kelajuan penghantar"
+            ],
+            "ar": [
+              "بنية بولي إيثيلين أحادية المادة تلبي متطلبات التصميم القابل لإعادة التدوير",
+              "شهادة إعادة التدوير وشهادة Double-Easy واعتماد TÜV Rheinland الألمانية",
+              "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة الآلة وسرعة الناقل"
+            ]
+          },
+          "structure": {
+            "zh": [
+              "单一材质聚乙烯（PE）结构"
+            ],
+            "en": [
+              "Mono-polyethylene (PE) structure"
+            ],
+            "vi": [
+              "Cấu trúc polyethylene (PE) đơn vật liệu"
+            ],
+            "th": [
+              "โครงสร้างโพลีเอทิลีน (PE) วัสดุเดี่ยว"
+            ],
+            "id": [
+              "Struktur polietilena (PE) bahan tunggal"
+            ],
+            "ms": [
+              "Struktur polietilena (PE) bahan tunggal"
+            ],
+            "ar": [
+              "بنية بولي إيثيلين (PE) أحادية المادة"
+            ]
+          },
+          "specs": [
+            {
+              "id": "thickness",
+              "label": {
+                "zh": "厚度",
+                "en": "Thickness",
+                "vi": "Độ dày",
+                "th": "ความหนา",
+                "id": "Ketebalan",
+                "ms": "Ketebalan",
+                "ar": "السماكة"
+              },
+              "value": "15 / 19 / 25",
+              "unit": "μm"
+            },
+            {
+              "id": "tensile-md",
+              "label": {
+                "zh": "拉伸强度 MD（按厚度列顺序）",
+                "en": "Tensile strength MD (by thickness column)",
+                "vi": "Độ bền kéo MD (theo cột độ dày)",
+                "th": "ความต้านทานแรงดึง MD (ตามคอลัมน์ความหนา)",
+                "id": "Kekuatan tarik MD (per kolom ketebalan)",
+                "ms": "Kekuatan tegangan MD (mengikut lajur ketebalan)",
+                "ar": "قوة الشد MD (حسب عمود السماكة)"
+              },
+              "value": "133 / 128 / 128",
+              "unit": "MPa"
+            },
+            {
+              "id": "tensile-td",
+              "label": {
+                "zh": "拉伸强度 TD（按厚度列顺序）",
+                "en": "Tensile strength TD (by thickness column)",
+                "vi": "Độ bền kéo TD (theo cột độ dày)",
+                "th": "ความต้านทานแรงดึง TD (ตามคอลัมน์ความหนา)",
+                "id": "Kekuatan tarik TD (per kolom ketebalan)",
+                "ms": "Kekuatan tegangan TD (mengikut lajur ketebalan)",
+                "ar": "قوة الشد TD (حسب عمود السماكة)"
+              },
+              "value": "132 / 120 / 122",
+              "unit": "MPa"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "断裂拉伸率 MD（按厚度列顺序）",
+                "en": "Elongation at break MD (by thickness column)",
+                "vi": "Độ giãn dài khi đứt MD (theo cột độ dày)",
+                "th": "การยืดตัวที่ขาด MD (ตามคอลัมน์ความหนา)",
+                "id": "Pemanjangan putus MD (per kolom ketebalan)",
+                "ms": "Pemanjangan putus MD (mengikut lajur ketebalan)",
+                "ar": "استطالة الكسر MD (حسب عمود السماكة)"
+              },
+              "value": "112 / 103 / 107",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "断裂拉伸率 TD（按厚度列顺序）",
+                "en": "Elongation at break TD (by thickness column)",
+                "vi": "Độ giãn dài khi đứt TD (theo cột độ dày)",
+                "th": "การยืดตัวที่ขาด TD (ตามคอลัมน์ความหนา)",
+                "id": "Pemanjangan putus TD (per kolom ketebalan)",
+                "ms": "Pemanjangan putus TD (mengikut lajur ketebalan)",
+                "ar": "استطالة الكسر TD (حسب عمود السماكة)"
+              },
+              "value": "108 / 115 / 110",
+              "unit": "%"
+            },
+            {
+              "id": "shrink-md",
+              "label": {
+                "zh": "120℃ 收缩率 MD（按厚度列顺序）",
+                "en": "Shrinkage at 120°C, MD (by thickness column)",
+                "vi": "Tỷ lệ co ở 120°C, MD (theo cột độ dày)",
+                "th": "อัตราการหดที่ 120°C, MD (ตามคอลัมน์ความหนา)",
+                "id": "Penyusutan 120°C, MD (per kolom ketebalan)",
+                "ms": "Pengecutan 120°C, MD (mengikut lajur ketebalan)",
+                "ar": "الانكماش عند 120°C، MD (حسب عمود السماكة)"
+              },
+              "value": "70 / 67 / 64",
+              "unit": "%"
+            },
+            {
+              "id": "shrink-td",
+              "label": {
+                "zh": "120℃ 收缩率 TD（按厚度列顺序）",
+                "en": "Shrinkage at 120°C, TD (by thickness column)",
+                "vi": "Tỷ lệ co ở 120°C, TD (theo cột độ dày)",
+                "th": "อัตราการหดที่ 120°C, TD (ตามคอลัมน์ความหนา)",
+                "id": "Penyusutan 120°C, TD (per kolom ketebalan)",
+                "ms": "Pengecutan 120°C, TD (mengikut lajur ketebalan)",
+                "ar": "الانكماش عند 120°C، TD (حسب عمود السماكة)"
+              },
+              "value": "70 / 66 / 63",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "收缩温度",
+                "en": "Shrinkage temperature",
+                "vi": "Nhiệt độ co",
+                "th": "อุณหภูมิหด",
+                "id": "Suhu penyusutan",
+                "ms": "Suhu pengecutan",
+                "ar": "درجة حرارة الانكماش"
+              },
+              "value": "135-145",
+              "unit": "℃"
+            },
+            {
+              "id": "process-types",
+              "label": {
+                "zh": "可选工艺类型",
+                "en": "Available process types",
+                "vi": "Dạng chế biến có sẵn",
+                "th": "รูปแบบกระบวนการที่มี",
+                "id": "Jenis proses tersedia",
+                "ms": "Jenis proses tersedia",
+                "ar": "أنواع العمليات المتاحة"
+              },
+              "value": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+              "valueI18n": {
+                "zh": "对折膜 / 单片膜 / 烫边膜 / 双通膜 / 信封口 / 平口袋 / 挂钩孔袋 / 弧形袋 / 切角袋 / 双通袋",
+                "en": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+                "vi": "Màng gấp giữa / Cuộn đơn / Dán mép / Cuộn đôi / Miệng phong bì / Túi co / Túi móc treo / Túi cung / Túi cắt góc / Túi ống",
+                "th": "พับกลาง / ม้วนเดี่ยว / ซีลขอบ / ม้วนคู่ / ซองจดหมาย / ถุงหด / ถุงแขวน / ถุงโค้ง / ถุงตัดมุม / ถุงท่อ",
+                "id": "Lipat tengah / Gulung tunggal / Segel tepi / Gulung ganda / Amplop / Kantong susut / Kantong gantung / Kantong lengkung / Kantong potong sudut / Kantong tabung",
+                "ms": "Lipat tengah / Gulungan tunggal / Kedap tepi / Gulungan berganda / Sampul / Beg susut / Beg gantung / Beg lengkung / Beg potong bucu / Beg tiub",
+                "ar": "مطوي مركزياً / لفة مفردة / محكم الحواف / لفة مزدوجة / ظرف / كيس انكماش / كيس تعليق / كيس مقوس / كيس بزاوية مقطوعة / كيس أنبوبي"
+              }
+            },
+            {
+              "id": "perforation",
+              "label": {
+                "zh": "气孔规格",
+                "en": "Perforation options",
+                "vi": "Quy cách lỗ thông hơi",
+                "th": "ขนาดรูระบายอากาศ",
+                "id": "Spesifikasi lubang",
+                "ms": "Spesifikasi lubang",
+                "ar": "مقاسات التثقيب"
+              },
+              "value": "1 / 2 / 3 / 4 / 6",
+              "unit": "mm"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+              "valueI18n": {
+                "zh": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+                "en": "Company test data for reference only; adjust to packaging machine temperature and conveyor speed",
+                "vi": "Dữ liệu thử nghiệm của công ty, chỉ để tham khảo; cần điều chỉnh theo nhiệt độ máy đóng gói và tốc độ băng tải",
+                "th": "ข้อมูลทดสอบของบริษัทเพื่อใช้อ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องบรรจุและความเร็วสายพาน",
+                "id": "Data uji perusahaan sebagai referensi; sesuaikan dengan suhu mesin pengemas dan kecepatan konveyor",
+                "ms": "Data ujian syarikat untuk rujukan sahaja; laraskan mengikut suhu mesin pembungkus dan kelajuan penghantar",
+                "ar": "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة آلة التعبئة وسرعة الناقل"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "自动与半自动包装机械",
+              "单一材质可回收包装方案",
+              "需要可回收认证的消费包装"
+            ],
+            "en": [
+              "Automatic and semi-automatic packaging machines",
+              "Mono-material recyclable packaging",
+              "Consumer packaging requiring recyclability certification"
+            ],
+            "vi": [
+              "Máy đóng gói tự động và bán tự động",
+              "Bao bì tái chế đơn vật liệu",
+              "Bao bì tiêu dùng cần chứng nhận tái chế"
+            ],
+            "th": [
+              "เครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติ",
+              "บรรจุภัณฑ์รีไซเคิลวัสดุเดี่ยว",
+              "บรรจุภัณฑ์สินค้าอุปโภคที่ต้องการใบรับรองการรีไซเคิล"
+            ],
+            "id": [
+              "Mesin pengemas otomatis dan semi-otomatis",
+              "Kemasan daur ulang bahan tunggal",
+              "Kemasan konsumen yang memerlukan sertifikat daur ulang"
+            ],
+            "ms": [
+              "Mesin pembungkus automatik dan separa automatik",
+              "Pembungkusan kitar semula satu bahan",
+              "Pembungkusan pengguna yang memerlukan pensijilan kitar semula"
+            ],
+            "ar": [
+              "آلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية",
+              "تغليف أحادي المادة قابل لإعادة التدوير",
+              "تغليف استهلاكي يتطلب شهادة إعادة التدوير"
+            ]
+          },
+          "enabled": true
+        },
+        {
+          "id": "mc02-low-temperature-shrink-film",
+          "code": "MC02",
+          "order": 2,
+          "image": "/images/products/mc02-low-temperature-shrink-film.jpg",
+          "name": {
+            "zh": "低温收缩膜",
+            "en": "Low-Temperature Shrink Film",
+            "vi": "Màng co nhiệt độ thấp",
+            "th": "ฟิล์มหดอุณหภูมิต่ำ",
+            "id": "Film Susut Suhu Rendah",
+            "ms": "Filem Susut Suhu Rendah",
+            "ar": "فيلم انكماش منخفض الحرارة"
+          },
+          "tagline": {
+            "zh": "MC02 低温收缩膜具备低温、高透明、强封口、高收缩率等优点，适合的产品囊括预制菜、茶叶、药品、奶制品、巧克力、饮料等，适合在自动和半自动式包装机械上使用。",
+            "en": "MC02 low-temperature shrink film offers low sealing temperature, high transparency, strong sealing and a high shrinkage rate. Suitable products include prepared dishes, tea, medicines, dairy products, chocolate and beverages; it works on most automatic and semi-automatic packaging machines.",
+            "vi": "Màng co nhiệt độ thấp MC02 có ưu điểm nhiệt độ thấp, trong suốt cao,đường hàn chắc và tỷ lệ co cao; phù hợp cho thực phẩm chế biến sẵn, trà, dược phẩm, sữa, sô-cô-la, đồ uống, dùng trên máy đóng gói tự động và bán tự động.",
+            "th": "ฟิล์มหดอุณหภูมิต่ำ MC02 โดดเด่นด้านอุณหภูมิต่ำ ความใสสูง การซีลแน่น และอัตราการหดสูง เหมาะกับอาหารพร้อมปรุง ชา ยา ผลิตภัณฑ์นม ช็อกโกแลต และเครื่องดื่ม ใช้ได้กับเครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติส่วนใหญ่",
+            "id": "Film susut suhu rendah MC02 memiliki keunggulan suhu rendah, transparansi tinggi, segel kuat, dan laju susut tinggi; cocok untuk makanan siap saji, teh, obat, produk susu, cokelat, minuman, pada mesin pengemas otomatis dan semi-otomatis.",
+            "ms": "Filem susut suhu rendah MC02 mempunyai kelebihan suhu rendah, ketelusan tinggi, kedapan kuat dan kadar pengecutan tinggi; sesuai untuk makanan sedia dimasak, teh, ubat, tenusu, coklat, minuman, pada mesin pembungkus automatik dan separa automatik.",
+            "ar": "يتميز فيلم الانكماش منخفض الحرارة MC02 بانخفاض الحرارة والشفافية العالية وقوة اللحام ومعدل الانكماش المرتفع؛ يناسب الوجبات الجاهزة والشاي والأدوية ومنتجات الألبان والشوكولاتة والمشروبات على آلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية."
+          },
+          "highlights": {
+            "zh": [
+              "低温、高透明、强封口、高收缩率",
+              "适用预制菜、茶叶、药品、奶制品、巧克力、饮料等",
+              "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整"
+            ],
+            "en": [
+              "Low temperature, high transparency, strong sealing, high shrinkage rate",
+              "Prepared dishes, tea, medicines, dairy products, chocolate, beverages",
+              "Company test data for reference only; adjust to machine temperature and conveyor speed"
+            ],
+            "vi": [
+              "Nhiệt độ thấp, trong suốt cao,đường hàn chắc, tỷ lệ co cao",
+              "Thực phẩm chế biến sẵn, trà, dược phẩm, sữa, sô-cô-la, đồ uống",
+              "Dữ liệu thử nghiệm công ty chỉ để tham khảo; điều chỉnh theo nhiệt độ máy và tốc độ băng tải"
+            ],
+            "th": [
+              "อุณหภูมิต่ำ ใสสูง ซีลแน่น อัตราการหดสูง",
+              "อาหารพร้อมปรุง ชา ยา ผลิตภัณฑ์นม ช็อกโกแลต เครื่องดื่ม",
+              "ข้อมูลทดสอบของบริษัทเพื่ออ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องและความเร็วสายพาน"
+            ],
+            "id": [
+              "Suhu rendah, transparansi tinggi, segel kuat, laju susut tinggi",
+              "Makanan siap saji, teh, obat, produk susu, cokelat, minuman",
+              "Data uji perusahaan sebagai referensi; sesuaikan suhu mesin dan kecepatan konveyor"
+            ],
+            "ms": [
+              "Suhu rendah, ketelusan tinggi, kedapan kuat, kadar pengecutan tinggi",
+              "Makanan sedia dimasak, teh, ubat, tenusu, coklat, minuman",
+              "Data ujian syarikat untuk rujukan; laraskan suhu mesin dan kelajuan penghantar"
+            ],
+            "ar": [
+              "حرارة منخفضة وشفافية عالية ولحام قوي ومعدل انكماش مرتفع",
+              "الوجبات الجاهزة والشاي والأدوية ومنتجات الألبان والشوكولاتة والمشروبات",
+              "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة الآلة وسرعة الناقل"
+            ]
+          },
+          "specs": [
+            {
+              "id": "thickness",
+              "label": {
+                "zh": "厚度",
+                "en": "Thickness",
+                "vi": "Độ dày",
+                "th": "ความหนา",
+                "id": "Ketebalan",
+                "ms": "Ketebalan",
+                "ar": "السماكة"
+              },
+              "value": "12 / 15 / 19 / 25",
+              "unit": "μm"
+            },
+            {
+              "id": "tensile-md",
+              "label": {
+                "zh": "拉伸强度 MD（按厚度列顺序）",
+                "en": "Tensile strength MD (by thickness column)",
+                "vi": "Độ bền kéo MD (theo cột độ dày)",
+                "th": "ความต้านทานแรงดึง MD (ตามคอลัมน์ความหนา)",
+                "id": "Kekuatan tarik MD (per kolom ketebalan)",
+                "ms": "Kekuatan tegangan MD (mengikut lajur ketebalan)",
+                "ar": "قوة الشد MD (حسب عمود السماكة)"
+              },
+              "value": "135 / 138 / 135 / 123",
+              "unit": "MPa"
+            },
+            {
+              "id": "tensile-td",
+              "label": {
+                "zh": "拉伸强度 TD（按厚度列顺序）",
+                "en": "Tensile strength TD (by thickness column)",
+                "vi": "Độ bền kéo TD (theo cột độ dày)",
+                "th": "ความต้านทานแรงดึง TD (ตามคอลัมน์ความหนา)",
+                "id": "Kekuatan tarik TD (per kolom ketebalan)",
+                "ms": "Kekuatan tegangan TD (mengikut lajur ketebalan)",
+                "ar": "قوة الشد TD (حسب عمود السماكة)"
+              },
+              "value": "127 / 129 / 124 / 120",
+              "unit": "MPa"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "断裂拉伸率 MD（按厚度列顺序）",
+                "en": "Elongation at break MD (by thickness column)",
+                "vi": "Độ giãn dài khi đứt MD (theo cột độ dày)",
+                "th": "การยืดตัวที่ขาด MD (ตามคอลัมน์ความหนา)",
+                "id": "Pemanjangan putus MD (per kolom ketebalan)",
+                "ms": "Pemanjangan putus MD (mengikut lajur ketebalan)",
+                "ar": "استطالة الكسر MD (حسب عمود السماكة)"
+              },
+              "value": "113 / 119 / 127 / 123",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "断裂拉伸率 TD（按厚度列顺序）",
+                "en": "Elongation at break TD (by thickness column)",
+                "vi": "Độ giãn dài khi đứt TD (theo cột độ dày)",
+                "th": "การยืดตัวที่ขาด TD (ตามคอลัมน์ความหนา)",
+                "id": "Pemanjangan putus TD (per kolom ketebalan)",
+                "ms": "Pemanjangan putus TD (mengikut lajur ketebalan)",
+                "ar": "استطالة الكسر TD (حسب عمود السماكة)"
+              },
+              "value": "114 / 121 / 126 / 124",
+              "unit": "%"
+            },
+            {
+              "id": "shrink-md",
+              "label": {
+                "zh": "120℃ 收缩率 MD（按厚度列顺序）",
+                "en": "Shrinkage at 120°C, MD (by thickness column)",
+                "vi": "Tỷ lệ co ở 120°C, MD (theo cột độ dày)",
+                "th": "อัตราการหดที่ 120°C, MD (ตามคอลัมน์ความหนา)",
+                "id": "Penyusutan 120°C, MD (per kolom ketebalan)",
+                "ms": "Pengecutan 120°C, MD (mengikut lajur ketebalan)",
+                "ar": "الانكماش عند 120°C، MD (حسب عمود السماكة)"
+              },
+              "value": "73 / 74 / 72 / 70",
+              "unit": "%"
+            },
+            {
+              "id": "shrink-td",
+              "label": {
+                "zh": "120℃ 收缩率 TD（按厚度列顺序）",
+                "en": "Shrinkage at 120°C, TD (by thickness column)",
+                "vi": "Tỷ lệ co ở 120°C, TD (theo cột độ dày)",
+                "th": "อัตราการหดที่ 120°C, TD (ตามคอลัมน์ความหนา)",
+                "id": "Penyusutan 120°C, TD (per kolom ketebalan)",
+                "ms": "Pengecutan 120°C, TD (mengikut lajur ketebalan)",
+                "ar": "الانكماش عند 120°C، TD (حسب عمود السماكة)"
+              },
+              "value": "73 / 73 / 72 / 70",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "收缩温度",
+                "en": "Shrinkage temperature",
+                "vi": "Nhiệt độ co",
+                "th": "อุณหภูมิหด",
+                "id": "Suhu penyusutan",
+                "ms": "Suhu pengecutan",
+                "ar": "درجة حرارة الانكماش"
+              },
+              "value": "135-145",
+              "unit": "℃"
+            },
+            {
+              "id": "process-types",
+              "label": {
+                "zh": "可选工艺类型",
+                "en": "Available process types",
+                "vi": "Dạng chế biến có sẵn",
+                "th": "รูปแบบกระบวนการที่มี",
+                "id": "Jenis proses tersedia",
+                "ms": "Jenis proses tersedia",
+                "ar": "أنواع العمليات المتاحة"
+              },
+              "value": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+              "valueI18n": {
+                "zh": "对折膜 / 单片膜 / 烫边膜 / 双通膜 / 信封口 / 平口袋 / 挂钩孔袋 / 弧形袋 / 切角袋 / 双通袋",
+                "en": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+                "vi": "Màng gấp giữa / Cuộn đơn / Dán mép / Cuộn đôi / Miệng phong bì / Túi co / Túi móc treo / Túi cung / Túi cắt góc / Túi ống",
+                "th": "พับกลาง / ม้วนเดี่ยว / ซีลขอบ / ม้วนคู่ / ซองจดหมาย / ถุงหด / ถุงแขวน / ถุงโค้ง / ถุงตัดมุม / ถุงท่อ",
+                "id": "Lipat tengah / Gulung tunggal / Segel tepi / Gulung ganda / Amplop / Kantong susut / Kantong gantung / Kantong lengkung / Kantong potong sudut / Kantong tabung",
+                "ms": "Lipat tengah / Gulungan tunggal / Kedap tepi / Gulungan berganda / Sampul / Beg susut / Beg gantung / Beg lengkung / Beg potong bucu / Beg tiub",
+                "ar": "مطوي مركزياً / لفة مفردة / محكم الحواف / لفة مزدوجة / ظرف / كيس انكماش / كيس تعليق / كيس مقوس / كيس بزاوية مقطوعة / كيس أنبوبي"
+              }
+            },
+            {
+              "id": "perforation",
+              "label": {
+                "zh": "气孔规格",
+                "en": "Perforation options",
+                "vi": "Quy cách lỗ thông hơi",
+                "th": "ขนาดรูระบายอากาศ",
+                "id": "Spesifikasi lubang",
+                "ms": "Spesifikasi lubang",
+                "ar": "مقاسات التثقيب"
+              },
+              "value": "1 / 2 / 3 / 4 / 6",
+              "unit": "mm"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+              "valueI18n": {
+                "zh": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+                "en": "Company test data for reference only; adjust to packaging machine temperature and conveyor speed",
+                "vi": "Dữ liệu thử nghiệm của công ty, chỉ để tham khảo; cần điều chỉnh theo nhiệt độ máy đóng gói và tốc độ băng tải",
+                "th": "ข้อมูลทดสอบของบริษัทเพื่อใช้อ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องบรรจุและความเร็วสายพาน",
+                "id": "Data uji perusahaan sebagai referensi; sesuaikan dengan suhu mesin pengemas dan kecepatan konveyor",
+                "ms": "Data ujian syarikat untuk rujukan sahaja; laraskan mengikut suhu mesin pembungkus dan kelajuan penghantar",
+                "ar": "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة آلة التعبئة وسرعة الناقل"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "预制菜、茶叶与药品包装",
+              "奶制品、巧克力与饮料包装",
+              "自动与半自动包装机械"
+            ],
+            "en": [
+              "Prepared dishes, tea and pharmaceutical packaging",
+              "Dairy, chocolate and beverage packaging",
+              "Automatic and semi-automatic packaging machines"
+            ],
+            "vi": [
+              "Bao bì thực phẩm chế biến sẵn, trà và dược phẩm",
+              "Bao bì sữa, sô-cô-la và đồ uống",
+              "Máy đóng gói tự động và bán tự động"
+            ],
+            "th": [
+              "บรรจุภัณฑ์อาหารพร้อมปรุง ชา และยา",
+              "บรรจุภัณฑ์ผลิตภัณฑ์นม ช็อกโกแลต และเครื่องดื่ม",
+              "เครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติ"
+            ],
+            "id": [
+              "Kemasan makanan siap saji, teh, dan obat",
+              "Kemasan susu, cokelat, dan minuman",
+              "Mesin pengemas otomatis dan semi-otomatis"
+            ],
+            "ms": [
+              "Pembungkusan makanan sedia dimasak, teh dan ubat",
+              "Pembungkusan tenusu, coklat dan minuman",
+              "Mesin pembungkus automatik dan separa automatik"
+            ],
+            "ar": [
+              "تغليف الوجبات الجاهزة والشاي والأدوية",
+              "تغليف منتجات الألبان والشوكولاتة والمشروبات",
+              "آلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية"
+            ]
+          },
+          "enabled": true
+        },
+        {
+          "id": "mc03-pof-crosslinked-shrink-film",
+          "code": "MC03",
+          "order": 3,
+          "image": "/images/products/mc03-pof-crosslinked-shrink-film.jpg",
+          "name": {
+            "zh": "POF 交联膜",
+            "en": "POF Cross-Linked Shrink Film",
+            "vi": "Màng liên kết chéo POF",
+            "th": "ฟิล์มเชื่อมขวาง POF",
+            "id": "Film Ikatan Silang POF",
+            "ms": "Filem Taut Silang POF",
+            "ar": "فيلم POF المتشابك"
+          },
+          "tagline": {
+            "zh": "MC03 POF 交联膜分常规交联与低温交联两类：常规交联膜抗撕裂性良好、封口持久且强度高、收缩率优异，收缩温度 145-150℃；低温交联膜具备低温、高收缩率、强封口特点，广泛用于各类热敏产品外包装，收缩温度 135-140℃。",
+            "en": "MC03 POF cross-linked shrink film comes in standard and low-temperature grades. The standard grade offers excellent tear resistance, long-lasting high-strength sealing and superior shrinkage at 145-150°C. The low-temperature grade combines low temperature, a high shrinkage rate and strong sealing for the outer packaging of heat-sensitive products at 135-140°C.",
+            "vi": "Màng POF liên kết chéo MC03 có hai loại: loại thường chống xé tốt,đường hàn bền chắc và tỷ lệ co vượt trội ở 145-150°C; loại nhiệt độ thấp có nhiệt độ thấp, tỷ lệ co cao,đường hàn chắc, dùng rộng rãi cho bao bì ngoài sản phẩm nhạy nhiệt ở 135-140°C.",
+            "th": "ฟิล์มเชื่อมขวาง POF MC03 มีสองเกรด: เกรดทั่วไปต้านฉีกขาดได้ดี ซีลทนทานและอัตราการหดยอดเยี่ยมที่ 145-150°C; เกรดอุณหภูมิต่ำมีจุดเด่นด้านอุณหภูมิต่ำ อัตราการหดสูง และซีลแน่น สำหรับบรรจุภัณฑ์ชั้นนอกของผลิตภัณฑ์ไวต่อความร้อนที่ 135-140°C",
+            "id": "Film ikatan silang POF MC03 tersedia dalam dua kelas: standar dengan ketahanan sobek, segel kuat dan penyusutan unggul pada 145-150°C; serta suhu rendah dengan laju susut tinggi dan segel kuat untuk kemasan luar produk sensitif panas pada 135-140°C.",
+            "ms": "Filem taut silang POF MC03 ada dua gred: biasa dengan rintangan koyakan, kedapan tahan lama dan pengecutan unggul pada 145-150°C; serta suhu rendah dengan kadar pengecutan tinggi dan kedapan kuat untuk pembungkusan luar produk sensitif haba pada 135-140°C.",
+            "ar": "يتوفر فيلم POF المتشابك MC03 بدرجتين: القياسية بمقاومة تمزق ولحام قوي وانكماش ممتاز عند 145-150°م، ومنخفضة الحرارة بمعدل انكماش مرتفع ولحام قوي لتغليف المنتجات الحساسة للحرارة عند 135-140°م."
+          },
+          "highlights": {
+            "zh": [
+              "常规交联款抗撕裂、封口强度高；低温交联款适用热敏产品外包装",
+              "厚度 10–35μm 共七档，适合大部分自动及半自动包装机械",
+              "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整"
+            ],
+            "en": [
+              "Standard grade: tear resistance and high-strength sealing; low-temperature grade for heat-sensitive outer packaging",
+              "Seven thickness grades from 10 to 35 μm, suitable for most automatic and semi-automatic machines",
+              "Company test data for reference only; adjust to machine temperature and conveyor speed"
+            ],
+            "vi": [
+              "Loại thường chống xé,đường hàn chắc; loại nhiệt độ thấp cho bao bì sản phẩm nhạy nhiệt",
+              "Bảy mức độ dày 10–35μm, phù hợp hầu hết máy đóng gói tự động và bán tự động",
+              "Dữ liệu thử nghiệm công ty chỉ để tham khảo; điều chỉnh theo nhiệt độ máy và tốc độ băng tải"
+            ],
+            "th": [
+              "เกรดทั่วไปต้านฉีกขาดและซีลแน่น เกรดอุณหภูมิต่ำสำหรับผลิตภัณฑ์ไวความร้อน",
+              "ความหนา 7 ระดับ 10–35μm เหมาะกับเครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติส่วนใหญ่",
+              "ข้อมูลทดสอบของบริษัทเพื่ออ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องและความเร็วสายพาน"
+            ],
+            "id": [
+              "Kelas standar tahan sobek dan segel kuat; kelas suhu rendah untuk produk sensitif panas",
+              "Tujuh tingkat ketebalan 10–35μm, cocok untuk sebagian besar mesin otomatis dan semi-otomatis",
+              "Data uji perusahaan sebagai referensi; sesuaikan suhu mesin dan kecepatan konveyor"
+            ],
+            "ms": [
+              "Gred biasa tahan koyakan dan kedapan kuat; gred suhu rendah untuk produk sensitif haba",
+              "Tujuh tahap ketebalan 10–35μm, sesuai untuk kebanyakan mesin automatik dan separa automatik",
+              "Data ujian syarikat untuk rujukan; laraskan suhu mesin dan kelajuan penghantar"
+            ],
+            "ar": [
+              "الدرجة القياسية مقاومة للتمزق بلحام قوي؛ درجة الحرارة المنخفضة للمنتجات الحساسة للحرارة",
+              "سبع درجات سماكة من 10 إلى 35 ميكرومتر تناسب معظم الآلات الأوتوماتيكية وشبه الأوتوماتيكية",
+              "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة الآلة وسرعة الناقل"
+            ]
+          },
+          "specs": [
+            {
+              "id": "thickness",
+              "label": {
+                "zh": "厚度",
+                "en": "Thickness",
+                "vi": "Độ dày",
+                "th": "ความหนา",
+                "id": "Ketebalan",
+                "ms": "Ketebalan",
+                "ar": "السماكة"
+              },
+              "value": "10 / 12 / 15 / 19 / 25 / 30 / 35",
+              "unit": "μm"
+            },
+            {
+              "id": "temp-standard",
+              "label": {
+                "zh": "常规交联膜收缩温度",
+                "en": "Standard cross-linked shrinkage temperature",
+                "vi": "Nhiệt độ co màng liên kết chéo thường",
+                "th": "อุณหภูมิหดฟิล์มเชื่อมขวางทั่วไป",
+                "id": "Suhu penyusutan film ikatan silang standar",
+                "ms": "Suhu pengecutan filem taut silang biasa",
+                "ar": "درجة حرارة انكماش الفيلم المتشابك القياسي"
+              },
+              "value": "145-150",
+              "unit": "℃"
+            },
+            {
+              "id": "temp-low",
+              "label": {
+                "zh": "低温交联膜收缩温度",
+                "en": "Low-temperature cross-linked shrinkage temperature",
+                "vi": "Nhiệt độ co màng liên kết chéo nhiệt độ thấp",
+                "th": "อุณหภูมิหดฟิล์มเชื่อมขวางอุณหภูมิต่ำ",
+                "id": "Suhu penyusutan film ikatan silang suhu rendah",
+                "ms": "Suhu pengecutan filem taut silang suhu rendah",
+                "ar": "درجة حرارة انكماش الفيلم المتشابك منخفض الحرارة"
+              },
+              "value": "135-140",
+              "unit": "℃"
+            },
+            {
+              "id": "process-types",
+              "label": {
+                "zh": "可选工艺类型",
+                "en": "Available process types",
+                "vi": "Dạng chế biến có sẵn",
+                "th": "รูปแบบกระบวนการที่มี",
+                "id": "Jenis proses tersedia",
+                "ms": "Jenis proses tersedia",
+                "ar": "أنواع العمليات المتاحة"
+              },
+              "value": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+              "valueI18n": {
+                "zh": "对折膜 / 单片膜 / 烫边膜 / 双通膜 / 信封口 / 平口袋 / 挂钩孔袋 / 弧形袋 / 切角袋 / 双通袋",
+                "en": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+                "vi": "Màng gấp giữa / Cuộn đơn / Dán mép / Cuộn đôi / Miệng phong bì / Túi co / Túi móc treo / Túi cung / Túi cắt góc / Túi ống",
+                "th": "พับกลาง / ม้วนเดี่ยว / ซีลขอบ / ม้วนคู่ / ซองจดหมาย / ถุงหด / ถุงแขวน / ถุงโค้ง / ถุงตัดมุม / ถุงท่อ",
+                "id": "Lipat tengah / Gulung tunggal / Segel tepi / Gulung ganda / Amplop / Kantong susut / Kantong gantung / Kantong lengkung / Kantong potong sudut / Kantong tabung",
+                "ms": "Lipat tengah / Gulungan tunggal / Kedap tepi / Gulungan berganda / Sampul / Beg susut / Beg gantung / Beg lengkung / Beg potong bucu / Beg tiub",
+                "ar": "مطوي مركزياً / لفة مفردة / محكم الحواف / لفة مزدوجة / ظرف / كيس انكماش / كيس تعليق / كيس مقوس / كيس بزاوية مقطوعة / كيس أنبوبي"
+              }
+            },
+            {
+              "id": "perforation",
+              "label": {
+                "zh": "气孔规格",
+                "en": "Perforation options",
+                "vi": "Quy cách lỗ thông hơi",
+                "th": "ขนาดรูระบายอากาศ",
+                "id": "Spesifikasi lubang",
+                "ms": "Spesifikasi lubang",
+                "ar": "مقاسات التثقيب"
+              },
+              "value": "1 / 2 / 3 / 4 / 6",
+              "unit": "mm"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+              "valueI18n": {
+                "zh": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+                "en": "Company test data for reference only; adjust to packaging machine temperature and conveyor speed",
+                "vi": "Dữ liệu thử nghiệm của công ty, chỉ để tham khảo; cần điều chỉnh theo nhiệt độ máy đóng gói và tốc độ băng tải",
+                "th": "ข้อมูลทดสอบของบริษัทเพื่อใช้อ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องบรรจุและความเร็วสายพาน",
+                "id": "Data uji perusahaan sebagai referensi; sesuaikan dengan suhu mesin pengemas dan kecepatan konveyor",
+                "ms": "Data ujian syarikat untuk rujukan sahaja; laraskan mengikut suhu mesin pembungkus dan kelajuan penghantar",
+                "ar": "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة آلة التعبئة وسرعة الناقل"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "热敏产品外包装",
+              "常规交联膜用于高速包装线",
+              "自动及半自动包装机械"
+            ],
+            "en": [
+              "Outer packaging of heat-sensitive products",
+              "Standard cross-linked grade for high-speed packaging lines",
+              "Automatic and semi-automatic packaging machines"
+            ],
+            "vi": [
+              "Bao bì ngoài sản phẩm nhạy nhiệt",
+              "Màng liên kết chéo thường cho dây chuyền tốc độ cao",
+              "Máy đóng gói tự động và bán tự động"
+            ],
+            "th": [
+              "บรรจุภัณฑ์ชั้นนอกผลิตภัณฑ์ไวความร้อน",
+              "เกรดเชื่อมขวางทั่วไปสำหรับสายบรรจุความเร็วสูง",
+              "เครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติ"
+            ],
+            "id": [
+              "Kemasan luar produk sensitif panas",
+              "Kelas ikatan silang standar untuk lini pengemasan kecepatan tinggi",
+              "Mesin pengemas otomatis dan semi-otomatis"
+            ],
+            "ms": [
+              "Pembungkusan luar produk sensitif haba",
+              "Gred taut silang biasa untuk talian pembungkusan berkelajuan tinggi",
+              "Mesin pembungkus automatik dan separa automatik"
+            ],
+            "ar": [
+              "التغليف الخارجي للمنتجات الحساسة للحرارة",
+              "الدرجة المتشابكة القياسية لخطوط التعبئة عالية السرعة",
+              "آلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية"
+            ]
+          },
+          "enabled": true
+        },
+        {
+          "id": "mc04-high-performance-shrink-film",
+          "code": "MC04",
+          "order": 4,
+          "image": "/images/products/mc04-high-performance-shrink-film.jpg",
+          "name": {
+            "zh": "高性能收缩膜",
+            "en": "High-Performance Shrink Film",
+            "vi": "Màng co hiệu năng cao",
+            "th": "ฟิล์มหดประสิทธิภาพสูง",
+            "id": "Film Susut Kinerja Tinggi",
+            "ms": "Filem Susut Berprestasi Tinggi",
+            "ar": "فيلم انكماش عالي الأداء"
+          },
+          "tagline": {
+            "zh": "MC04 高性能收缩膜是一种强韧且透明的双向拉伸收缩膜，在包装过程中具有稳定、均衡等特点，适合大部分自动和半自动式包装机械使用，有效保护产品。",
+            "en": "MC04 is a strong, transparent biaxially stretched shrink film that stays stable and balanced throughout the packaging process. Suitable for most automatic and semi-automatic packaging machines, it protects products effectively.",
+            "vi": "Màng co hiệu năng cao MC04 là màng co kéo hai chiều bền chắc và trong suốt, ổn định và cân bằng trong quá trình đóng gói, phù hợp hầu hết máy đóng gói tự động và bán tự động, bảo vệ sản phẩm hiệu quả.",
+            "th": "MC04 เป็นฟิล์มหดแบบยืดสองแกนที่แข็งแรงและใส มีความเสถียรและสมดุลระหว่างการบรรจุ เหมาะกับเครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติส่วนใหญ่ และช่วยปกป้องสินค้าได้อย่างมีประสิทธิภาพ",
+            "id": "MC04 adalah film susut regang dua arah yang kuat dan transparan, stabil dan seimbang selama proses pengemasan; cocok untuk sebagian besar mesin otomatis dan semi-otomatis serta melindungi produk secara efektif.",
+            "ms": "MC04 ialah filem susut regangan dwipaksi yang kukuh dan lutsinar, stabil dan seimbang sepanjang proses pembungkusan; sesuai untuk kebanyakan mesin automatik dan separa automatik serta melindungi produk dengan berkesan.",
+            "ar": "MC04 فيلم انكماش مطول ثنائي المحور قوي وشفاف، مستقر ومتوازن أثناء التعبئة، يناسب معظم آلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية ويحمي المنتجات بفعالية."
+          },
+          "highlights": {
+            "zh": [
+              "强韧透明的双向拉伸收缩膜，包装过程稳定均衡",
+              "适用多种包装，柔韧透明美观",
+              "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整"
+            ],
+            "en": [
+              "Strong, transparent biaxially stretched film, stable and balanced during packaging",
+              "Versatile packaging use, flexible, clear and attractive finish",
+              "Company test data for reference only; adjust to machine temperature and conveyor speed"
+            ],
+            "vi": [
+              "Màng co kéo hai chiều bền chắc trong suốt, ổn định và cân bằng khi đóng gói",
+              "Dùng cho nhiều dạng bao bì, dẻo, trong và đẹp",
+              "Dữ liệu thử nghiệm công ty chỉ để tham khảo; điều chỉnh theo nhiệt độ máy và tốc độ băng tải"
+            ],
+            "th": [
+              "ฟิล์มยืดสองแกนแข็งแรงใส เสถียรและสมดุลขณะบรรจุ",
+              "ใช้ได้กับบรรจุภัณฑ์หลากหลาย ยืดหยุ่น ใส สวยงาม",
+              "ข้อมูลทดสอบของบริษัทเพื่ออ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องและความเร็วสายพาน"
+            ],
+            "id": [
+              "Film regang dua arah kuat dan transparan, stabil serta seimbang saat pengemasan",
+              "Beragam jenis kemasan, lentur, jernih dan menarik",
+              "Data uji perusahaan sebagai referensi; sesuaikan suhu mesin dan kecepatan konveyor"
+            ],
+            "ms": [
+              "Filem regangan dwipaksi kukuh dan lutsinar, stabil serta seimbang semasa pembungkusan",
+              "Pelbagai kegunaan pembungkusan, lentur, jernih dan cantik",
+              "Data ujian syarikat untuk rujukan; laraskan suhu mesin dan kelajuan penghantar"
+            ],
+            "ar": [
+              "فيلم مطول ثنائي المحور قوي وشفاف، مستقر ومتوازن أثناء التعبئة",
+              "استخدامات تغليف متنوعة، مرن وشفاف وجذاب",
+              "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة الآلة وسرعة الناقل"
+            ]
+          },
+          "specs": [
+            {
+              "id": "thickness",
+              "label": {
+                "zh": "厚度",
+                "en": "Thickness",
+                "vi": "Độ dày",
+                "th": "ความหนา",
+                "id": "Ketebalan",
+                "ms": "Ketebalan",
+                "ar": "السماكة"
+              },
+              "value": "12 / 15 / 19 / 23 / 25 / 30 / 35 / 40",
+              "unit": "μm"
+            },
+            {
+              "id": "tensile-md",
+              "label": {
+                "zh": "拉伸强度 MD（按厚度列顺序）",
+                "en": "Tensile strength MD (by thickness column)",
+                "vi": "Độ bền kéo MD (theo cột độ dày)",
+                "th": "ความต้านทานแรงดึง MD (ตามคอลัมน์ความหนา)",
+                "id": "Kekuatan tarik MD (per kolom ketebalan)",
+                "ms": "Kekuatan tegangan MD (mengikut lajur ketebalan)",
+                "ar": "قوة الشد MD (حسب عمود السماكة)"
+              },
+              "value": "122 / 128 / 129 / 121 / 124 / 121 / 120 / 124",
+              "unit": "MPa"
+            },
+            {
+              "id": "tensile-td",
+              "label": {
+                "zh": "拉伸强度 TD（按厚度列顺序）",
+                "en": "Tensile strength TD (by thickness column)",
+                "vi": "Độ bền kéo TD (theo cột độ dày)",
+                "th": "ความต้านทานแรงดึง TD (ตามคอลัมน์ความหนา)",
+                "id": "Kekuatan tarik TD (per kolom ketebalan)",
+                "ms": "Kekuatan tegangan TD (mengikut lajur ketebalan)",
+                "ar": "قوة الشد TD (حسب عمود السماكة)"
+              },
+              "value": "113 / 122 / 118 / 113 / 115 / 108 / 113 / 117",
+              "unit": "MPa"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "断裂拉伸率 MD（按厚度列顺序）",
+                "en": "Elongation at break MD (by thickness column)",
+                "vi": "Độ giãn dài khi đứt MD (theo cột độ dày)",
+                "th": "การยืดตัวที่ขาด MD (ตามคอลัมน์ความหนา)",
+                "id": "Pemanjangan putus MD (per kolom ketebalan)",
+                "ms": "Pemanjangan putus MD (mengikut lajur ketebalan)",
+                "ar": "استطالة الكسر MD (حسب عمود السماكة)"
+              },
+              "value": "93 / 97 / 95 / 98 / 94 / 92 / 96 / 95",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "断裂拉伸率 TD（按厚度列顺序）",
+                "en": "Elongation at break TD (by thickness column)",
+                "vi": "Độ giãn dài khi đứt TD (theo cột độ dày)",
+                "th": "การยืดตัวที่ขาด TD (ตามคอลัมน์ความหนา)",
+                "id": "Pemanjangan putus TD (per kolom ketebalan)",
+                "ms": "Pemanjangan putus TD (mengikut lajur ketebalan)",
+                "ar": "استطالة الكسر TD (حسب عمود السماكة)"
+              },
+              "value": "108 / 113 / 104 / 101 / 105 / 100 / 96 / 96",
+              "unit": "%"
+            },
+            {
+              "id": "shrink-md",
+              "label": {
+                "zh": "120℃ 收缩率 MD（按厚度列顺序）",
+                "en": "Shrinkage at 120°C, MD (by thickness column)",
+                "vi": "Tỷ lệ co ở 120°C, MD (theo cột độ dày)",
+                "th": "อัตราการหดที่ 120°C, MD (ตามคอลัมน์ความหนา)",
+                "id": "Penyusutan 120°C, MD (per kolom ketebalan)",
+                "ms": "Pengecutan 120°C, MD (mengikut lajur ketebalan)",
+                "ar": "الانكماش عند 120°C، MD (حسب عمود السماكة)"
+              },
+              "value": "61 / 60 / 59 / 59 / 58 / 58 / 57 / 56",
+              "unit": "%"
+            },
+            {
+              "id": "shrink-td",
+              "label": {
+                "zh": "120℃ 收缩率 TD（按厚度列顺序）",
+                "en": "Shrinkage at 120°C, TD (by thickness column)",
+                "vi": "Tỷ lệ co ở 120°C, TD (theo cột độ dày)",
+                "th": "อัตราการหดที่ 120°C, TD (ตามคอลัมน์ความหนา)",
+                "id": "Penyusutan 120°C, TD (per kolom ketebalan)",
+                "ms": "Pengecutan 120°C, TD (mengikut lajur ketebalan)",
+                "ar": "الانكماش عند 120°C، TD (حسب عمود السماكة)"
+              },
+              "value": "62 / 63 / 61 / 58 / 58 / 57 / 56 / 55",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "收缩温度",
+                "en": "Shrinkage temperature",
+                "vi": "Nhiệt độ co",
+                "th": "อุณหภูมิหด",
+                "id": "Suhu penyusutan",
+                "ms": "Suhu pengecutan",
+                "ar": "درجة حرارة الانكماش"
+              },
+              "value": "145-160",
+              "unit": "℃"
+            },
+            {
+              "id": "process-types",
+              "label": {
+                "zh": "可选工艺类型",
+                "en": "Available process types",
+                "vi": "Dạng chế biến có sẵn",
+                "th": "รูปแบบกระบวนการที่มี",
+                "id": "Jenis proses tersedia",
+                "ms": "Jenis proses tersedia",
+                "ar": "أنواع العمليات المتاحة"
+              },
+              "value": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+              "valueI18n": {
+                "zh": "对折膜 / 单片膜 / 烫边膜 / 双通膜 / 信封口 / 平口袋 / 挂钩孔袋 / 弧形袋 / 切角袋 / 双通袋",
+                "en": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+                "vi": "Màng gấp giữa / Cuộn đơn / Dán mép / Cuộn đôi / Miệng phong bì / Túi co / Túi móc treo / Túi cung / Túi cắt góc / Túi ống",
+                "th": "พับกลาง / ม้วนเดี่ยว / ซีลขอบ / ม้วนคู่ / ซองจดหมาย / ถุงหด / ถุงแขวน / ถุงโค้ง / ถุงตัดมุม / ถุงท่อ",
+                "id": "Lipat tengah / Gulung tunggal / Segel tepi / Gulung ganda / Amplop / Kantong susut / Kantong gantung / Kantong lengkung / Kantong potong sudut / Kantong tabung",
+                "ms": "Lipat tengah / Gulungan tunggal / Kedap tepi / Gulungan berganda / Sampul / Beg susut / Beg gantung / Beg lengkung / Beg potong bucu / Beg tiub",
+                "ar": "مطوي مركزياً / لفة مفردة / محكم الحواف / لفة مزدوجة / ظرف / كيس انكماش / كيس تعليق / كيس مقوس / كيس بزاوية مقطوعة / كيس أنبوبي"
+              }
+            },
+            {
+              "id": "perforation",
+              "label": {
+                "zh": "气孔规格",
+                "en": "Perforation options",
+                "vi": "Quy cách lỗ thông hơi",
+                "th": "ขนาดรูระบายอากาศ",
+                "id": "Spesifikasi lubang",
+                "ms": "Spesifikasi lubang",
+                "ar": "مقاسات التثقيب"
+              },
+              "value": "1 / 2 / 3 / 4 / 6",
+              "unit": "mm"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+              "valueI18n": {
+                "zh": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+                "en": "Company test data for reference only; adjust to packaging machine temperature and conveyor speed",
+                "vi": "Dữ liệu thử nghiệm của công ty, chỉ để tham khảo; cần điều chỉnh theo nhiệt độ máy đóng gói và tốc độ băng tải",
+                "th": "ข้อมูลทดสอบของบริษัทเพื่อใช้อ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องบรรจุและความเร็วสายพาน",
+                "id": "Data uji perusahaan sebagai referensi; sesuaikan dengan suhu mesin pengemas dan kecepatan konveyor",
+                "ms": "Data ujian syarikat untuk rujukan sahaja; laraskan mengikut suhu mesin pembungkus dan kelajuan penghantar",
+                "ar": "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة آلة التعبئة وسرعة الناقل"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "多种产品外包装",
+              "自动与半自动包装机械",
+              "需高透明展示的收缩包装"
+            ],
+            "en": [
+              "Outer packaging for a wide range of products",
+              "Automatic and semi-automatic packaging machines",
+              "Shrink packaging requiring high-clarity presentation"
+            ],
+            "vi": [
+              "Bao bì ngoài cho nhiều loại sản phẩm",
+              "Máy đóng gói tự động và bán tự động",
+              "Bao bì co cần độ trong suốt cao để trưng bày"
+            ],
+            "th": [
+              "บรรจุภัณฑ์ชั้นนอกสำหรับสินค้าหลากหลาย",
+              "เครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติ",
+              "บรรจุภัณฑ์หดที่ต้องการความใสเพื่อการจัดแสดง"
+            ],
+            "id": [
+              "Kemasan luar untuk beragam produk",
+              "Mesin pengemas otomatis dan semi-otomatis",
+              "Kemasan susut yang memerlukan tampilan sangat jernih"
+            ],
+            "ms": [
+              "Pembungkusan luar untuk pelbagai produk",
+              "Mesin pembungkus automatik dan separa automatik",
+              "Pembungkusan susut yang memerlukan paparan sangat jernih"
+            ],
+            "ar": [
+              "التغليف الخارجي لمجموعة واسعة من المنتجات",
+              "آلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية",
+              "تغليف انكماشي يتطلب عرضاً عالي الشفافية"
+            ]
+          },
+          "enabled": true
+        },
+        {
+          "id": "mc05-standard-shrink-film",
+          "code": "MC05",
+          "order": 5,
+          "image": "/images/products/mc05-standard-shrink-film.jpg",
+          "name": {
+            "zh": "标准收缩膜",
+            "en": "Standard Shrink Film",
+            "vi": "Màng co tiêu chuẩn",
+            "th": "ฟิล์มหดมาตรฐาน",
+            "id": "Film Susut Standar",
+            "ms": "Filem Susut Standard",
+            "ar": "فيلم انكماش قياسي"
+          },
+          "tagline": {
+            "zh": "MC05 标准收缩膜是一种经济型收缩膜，应用于常规产品包装；与 MC04 生产工艺接近，具有强韧和热封强度好等特点，适合大部分自动式、半自动式包装机械使用。",
+            "en": "MC05 is an economical shrink film for general product packaging. Its production process is close to MC04, with toughness and good heat-seal strength, suitable for most automatic and semi-automatic packaging machines.",
+            "vi": "Màng co tiêu chuẩn MC05 là màng co kinh tế cho bao bì sản phẩm thông thường; quy trình sản xuất gần với MC04, bền chắc và độ bềnđường hàn nhiệt tốt, phù hợp hầu hết máy đóng gói tự động và bán tự động.",
+            "th": "MC05 เป็นฟิล์มหดแบบประหยัดสำหรับบรรจุภัณฑ์สินค้าทั่วไป กระบวนการผลิตใกล้เคียง MC04 มีความเหนียวแน่นและแรงซีลความร้อนดี เหมาะกับเครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติส่วนใหญ่",
+            "id": "MC05 adalah film susut ekonomis untuk kemasan produk umum; proses produksinya mirip MC04, kuat dengan kekuatan segel panas yang baik, cocok untuk sebagian besar mesin pengemas otomatis dan semi-otomatis.",
+            "ms": "MC05 ialah filem susut ekonomi untuk pembungkusan produk am; proses pengeluarannya hampir sama dengan MC04, kukuh dengan kekuatan kedapan haba yang baik, sesuai untuk kebanyakan mesin pembungkus automatik dan separa automatik.",
+            "ar": "MC05 فيلم انكماش اقتصادي لتغليف المنتجات العامة، وعملية إنتاجه قريبة من MC04، يتميز بالمتانة وقوة اللحام الحراري، ويناسب معظم آلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية."
+          },
+          "highlights": {
+            "zh": [
+              "经济型收缩膜，与 MC04 工艺接近，强韧且热封强度好",
+              "物美价廉耐用，适用常规市场",
+              "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整"
+            ],
+            "en": [
+              "Economical grade close to MC04 in process, tough with good heat-seal strength",
+              "Cost-effective and durable for general markets",
+              "Company test data for reference only; adjust to machine temperature and conveyor speed"
+            ],
+            "vi": [
+              "Màng co kinh tế, quy trình gần MC04, bền chắc vàđường hàn nhiệt tốt",
+              "Giá tốt, bền, phù hợp thị trường phổ thông",
+              "Dữ liệu thử nghiệm công ty chỉ để tham khảo; điều chỉnh theo nhiệt độ máy và tốc độ băng tải"
+            ],
+            "th": [
+              "เกรดประหยัด กระบวนการใกล้ MC04 แข็งแรงและซีลความร้อนดี",
+              "คุ้มค่า ทนทาน สำหรับตลาดทั่วไป",
+              "ข้อมูลทดสอบของบริษัทเพื่ออ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องและความเร็วสายพาน"
+            ],
+            "id": [
+              "Kelas ekonomis, proses mirip MC04, kuat dengan segel panas baik",
+              "Hemat dan awet untuk pasar umum",
+              "Data uji perusahaan sebagai referensi; sesuaikan suhu mesin dan kecepatan konveyor"
+            ],
+            "ms": [
+              "Gred ekonomi, proses hampir sama MC04, kukuh dengan kedapan haba baik",
+              "Jimat dan tahan lama untuk pasaran am",
+              "Data ujian syarikat untuk rujukan; laraskan suhu mesin dan kelajuan penghantar"
+            ],
+            "ar": [
+              "درجة اقتصادية بعملية قريبة من MC04، متينة بقوة لحام حراري جيدة",
+              "فعّالة من حيث التكلفة ومتينة للأسواق العامة",
+              "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة الآلة وسرعة الناقل"
+            ]
+          },
+          "specs": [
+            {
+              "id": "thickness",
+              "label": {
+                "zh": "厚度",
+                "en": "Thickness",
+                "vi": "Độ dày",
+                "th": "ความหนา",
+                "id": "Ketebalan",
+                "ms": "Ketebalan",
+                "ar": "السماكة"
+              },
+              "value": "15 / 19 / 23 / 25 / 30",
+              "unit": "μm"
+            },
+            {
+              "id": "tensile-md",
+              "label": {
+                "zh": "拉伸强度 MD（按厚度列顺序）",
+                "en": "Tensile strength MD (by thickness column)",
+                "vi": "Độ bền kéo MD (theo cột độ dày)",
+                "th": "ความต้านทานแรงดึง MD (ตามคอลัมน์ความหนา)",
+                "id": "Kekuatan tarik MD (per kolom ketebalan)",
+                "ms": "Kekuatan tegangan MD (mengikut lajur ketebalan)",
+                "ar": "قوة الشد MD (حسب عمود السماكة)"
+              },
+              "value": "125 / 128 / 120 / 116 / 132",
+              "unit": "MPa"
+            },
+            {
+              "id": "tensile-td",
+              "label": {
+                "zh": "拉伸强度 TD（按厚度列顺序）",
+                "en": "Tensile strength TD (by thickness column)",
+                "vi": "Độ bền kéo TD (theo cột độ dày)",
+                "th": "ความต้านทานแรงดึง TD (ตามคอลัมน์ความหนา)",
+                "id": "Kekuatan tarik TD (per kolom ketebalan)",
+                "ms": "Kekuatan tegangan TD (mengikut lajur ketebalan)",
+                "ar": "قوة الشد TD (حسب عمود السماكة)"
+              },
+              "value": "116 / 114 / 110 / 98 / 100",
+              "unit": "MPa"
+            },
+            {
+              "id": "elong-md",
+              "label": {
+                "zh": "断裂拉伸率 MD（按厚度列顺序）",
+                "en": "Elongation at break MD (by thickness column)",
+                "vi": "Độ giãn dài khi đứt MD (theo cột độ dày)",
+                "th": "การยืดตัวที่ขาด MD (ตามคอลัมน์ความหนา)",
+                "id": "Pemanjangan putus MD (per kolom ketebalan)",
+                "ms": "Pemanjangan putus MD (mengikut lajur ketebalan)",
+                "ar": "استطالة الكسر MD (حسب عمود السماكة)"
+              },
+              "value": "97 / 100 / 98 / 97 / 95",
+              "unit": "%"
+            },
+            {
+              "id": "elong-td",
+              "label": {
+                "zh": "断裂拉伸率 TD（按厚度列顺序）",
+                "en": "Elongation at break TD (by thickness column)",
+                "vi": "Độ giãn dài khi đứt TD (theo cột độ dày)",
+                "th": "การยืดตัวที่ขาด TD (ตามคอลัมน์ความหนา)",
+                "id": "Pemanjangan putus TD (per kolom ketebalan)",
+                "ms": "Pemanjangan putus TD (mengikut lajur ketebalan)",
+                "ar": "استطالة الكسر TD (حسب عمود السماكة)"
+              },
+              "value": "113 / 104 / 106 / 105 / 100",
+              "unit": "%"
+            },
+            {
+              "id": "shrink-md",
+              "label": {
+                "zh": "120℃ 收缩率 MD（按厚度列顺序）",
+                "en": "Shrinkage at 120°C, MD (by thickness column)",
+                "vi": "Tỷ lệ co ở 120°C, MD (theo cột độ dày)",
+                "th": "อัตราการหดที่ 120°C, MD (ตามคอลัมน์ความหนา)",
+                "id": "Penyusutan 120°C, MD (per kolom ketebalan)",
+                "ms": "Pengecutan 120°C, MD (mengikut lajur ketebalan)",
+                "ar": "الانكماش عند 120°C، MD (حسب عمود السماكة)"
+              },
+              "value": "60 / 60 / 59 / 57 / 58",
+              "unit": "%"
+            },
+            {
+              "id": "shrink-td",
+              "label": {
+                "zh": "120℃ 收缩率 TD（按厚度列顺序）",
+                "en": "Shrinkage at 120°C, TD (by thickness column)",
+                "vi": "Tỷ lệ co ở 120°C, TD (theo cột độ dày)",
+                "th": "อัตราการหดที่ 120°C, TD (ตามคอลัมน์ความหนา)",
+                "id": "Penyusutan 120°C, TD (per kolom ketebalan)",
+                "ms": "Pengecutan 120°C, TD (mengikut lajur ketebalan)",
+                "ar": "الانكماش عند 120°C، TD (حسب عمود السماكة)"
+              },
+              "value": "63 / 61 / 58 / 56 / 56",
+              "unit": "%"
+            },
+            {
+              "id": "temp",
+              "label": {
+                "zh": "收缩温度",
+                "en": "Shrinkage temperature",
+                "vi": "Nhiệt độ co",
+                "th": "อุณหภูมิหด",
+                "id": "Suhu penyusutan",
+                "ms": "Suhu pengecutan",
+                "ar": "درجة حرارة الانكماش"
+              },
+              "value": "145-160",
+              "unit": "℃"
+            },
+            {
+              "id": "process-types",
+              "label": {
+                "zh": "可选工艺类型",
+                "en": "Available process types",
+                "vi": "Dạng chế biến có sẵn",
+                "th": "รูปแบบกระบวนการที่มี",
+                "id": "Jenis proses tersedia",
+                "ms": "Jenis proses tersedia",
+                "ar": "أنواع العمليات المتاحة"
+              },
+              "value": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+              "valueI18n": {
+                "zh": "对折膜 / 单片膜 / 烫边膜 / 双通膜 / 信封口 / 平口袋 / 挂钩孔袋 / 弧形袋 / 切角袋 / 双通袋",
+                "en": "Center folded / Single wound / Edge-sealed / Double wound / Envelope / Shrink bag / Hanger bag / Arc bag / Corner bag / Tube bag",
+                "vi": "Màng gấp giữa / Cuộn đơn / Dán mép / Cuộn đôi / Miệng phong bì / Túi co / Túi móc treo / Túi cung / Túi cắt góc / Túi ống",
+                "th": "พับกลาง / ม้วนเดี่ยว / ซีลขอบ / ม้วนคู่ / ซองจดหมาย / ถุงหด / ถุงแขวน / ถุงโค้ง / ถุงตัดมุม / ถุงท่อ",
+                "id": "Lipat tengah / Gulung tunggal / Segel tepi / Gulung ganda / Amplop / Kantong susut / Kantong gantung / Kantong lengkung / Kantong potong sudut / Kantong tabung",
+                "ms": "Lipat tengah / Gulungan tunggal / Kedap tepi / Gulungan berganda / Sampul / Beg susut / Beg gantung / Beg lengkung / Beg potong bucu / Beg tiub",
+                "ar": "مطوي مركزياً / لفة مفردة / محكم الحواف / لفة مزدوجة / ظرف / كيس انكماش / كيس تعليق / كيس مقوس / كيس بزاوية مقطوعة / كيس أنبوبي"
+              }
+            },
+            {
+              "id": "perforation",
+              "label": {
+                "zh": "气孔规格",
+                "en": "Perforation options",
+                "vi": "Quy cách lỗ thông hơi",
+                "th": "ขนาดรูระบายอากาศ",
+                "id": "Spesifikasi lubang",
+                "ms": "Spesifikasi lubang",
+                "ar": "مقاسات التثقيب"
+              },
+              "value": "1 / 2 / 3 / 4 / 6",
+              "unit": "mm"
+            },
+            {
+              "id": "data-note",
+              "label": {
+                "zh": "数据口径",
+                "en": "Data basis",
+                "vi": "Cơ sở dữ liệu",
+                "th": "ที่มาของข้อมูล",
+                "id": "Dasar data",
+                "ms": "Asas data",
+                "ar": "أساس البيانات"
+              },
+              "value": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+              "valueI18n": {
+                "zh": "公司测试数据，仅供参考；需以不同包装机器温度与传送速度调整",
+                "en": "Company test data for reference only; adjust to packaging machine temperature and conveyor speed",
+                "vi": "Dữ liệu thử nghiệm của công ty, chỉ để tham khảo; cần điều chỉnh theo nhiệt độ máy đóng gói và tốc độ băng tải",
+                "th": "ข้อมูลทดสอบของบริษัทเพื่อใช้อ้างอิงเท่านั้น ปรับตามอุณหภูมิเครื่องบรรจุและความเร็วสายพาน",
+                "id": "Data uji perusahaan sebagai referensi; sesuaikan dengan suhu mesin pengemas dan kecepatan konveyor",
+                "ms": "Data ujian syarikat untuk rujukan sahaja; laraskan mengikut suhu mesin pembungkus dan kelajuan penghantar",
+                "ar": "بيانات اختبار الشركة للاسترشاد فقط؛ تُعدّل حسب حرارة آلة التعبئة وسرعة الناقل"
+              }
+            }
+          ],
+          "applications": {
+            "zh": [
+              "常规产品包装",
+              "自动与半自动包装机械",
+              "经济型收缩包装方案"
+            ],
+            "en": [
+              "General product packaging",
+              "Automatic and semi-automatic packaging machines",
+              "Cost-effective shrink packaging"
+            ],
+            "vi": [
+              "Bao bì sản phẩm thông thường",
+              "Máy đóng gói tự động và bán tự động",
+              "Giải pháp bao bì co tiết kiệm"
+            ],
+            "th": [
+              "บรรจุภัณฑ์สินค้าทั่วไป",
+              "เครื่องบรรจุอัตโนมัติและกึ่งอัตโนมัติ",
+              "โซลูชันบรรจุภัณฑ์หดแบบประหยัด"
+            ],
+            "id": [
+              "Kemasan produk umum",
+              "Mesin pengemas otomatis dan semi-otomatis",
+              "Solusi kemasan susut hemat biaya"
+            ],
+            "ms": [
+              "Pembungkusan produk am",
+              "Mesin pembungkus automatik dan separa automatik",
+              "Penyelesaian pembungkusan susut menjimatkan"
+            ],
+            "ar": [
+              "تغليف المنتجات العامة",
+              "آلات التعبئة الأوتوماتيكية وشبه الأوتوماتيكية",
+              "حلول تغليف انكماشي اقتصادية"
+            ]
+          },
+          "enabled": true
         }
       ]
     }

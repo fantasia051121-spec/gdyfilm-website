@@ -21,9 +21,15 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      # 这两个不是敏感信息，直接固定；唯一需要你配置的是 Secret GA4_SERVICE_ACCOUNT_JSON
+      # 这两个不是敏感信息，直接固定
       GA4_PROPERTY_ID: "555905344"
       GSC_SITE_URL: "https://www.gdyfilm.com/"
+      # 推荐通道：用户 OAuth 授权，绕开 GA4 / GSC 网页端「加不进服务账号」的已知问题
+      # 三个 Secret 都存在时优先走这条；不存在则自动回落到下面的服务账号通道
+      GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+      GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.GOOGLE_OAUTH_CLIENT_ID }}
+      GOOGLE_OAUTH_CLIENT_SECRET: ${{ secrets.GOOGLE_OAUTH_CLIENT_SECRET }}
+      # 原有通道（向下兼容）
       GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
     steps:
       - name: 检出仓库

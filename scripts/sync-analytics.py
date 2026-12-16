@@ -1,0 +1,193 @@
+"""在 GitHub Actions 上把 GA4 / GSC 数据同步成工作台可读的快照。
+
+为什么需要它：工作台运行的沙箱到 Google API 的 TCP 443 不通，但 GitHub
+Actions 的机器可以出网。于是让 Actions 每天取一次数，写成
+data/analytics/latest.json 提交到本仓库；工作台通过已有的 GitHub 后台
+通道读取该文件，等于「自动从后台抓取」，不需要手工导入、上传表格或换服务器。
+
+凭据只来自 Actions Secret（GA4_SERVICE_ACCOUNT_JSON），不写进仓库、
+不打印到日志、不回传前端。Secret 未配置时安静跳过，不制造失败通知。
+
+用法（由 workflow 调用）：
+    python3 scripts/sync-analytics.py
+"""
+import datetime
+import json
+import os
+import sys
+import time
+import urllib.parse
+
+import jwt
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "data", "analytics", "latest.json")
+TOKEN_URL = "https://oauth2.googleapis.com/token"
+GA4_URL = "https://analyticsdata.googleapis.com/v1beta/properties/{}:runReport"
+GSC_URL = "https://www.googleapis.com/webmasters/v3/sites/{}/searchAnalytics/query"
+GSC_SITEMAPS = "https://www.googleapis.com/webmasters/v3/sites/{}/sitemaps"
+TIMEOUT = 20
+
+
+def log(msg):
+    print("[analytics-sync] " + msg, flush=True)
+
+
+def fail(msg):
+    log("失败：" + msg)
+    sys.exit(1)
+
+
+def service_account():
+    raw = os.environ.get("GA4_SERVICE_ACCOUNT_JSON", "").strip()
+    if not raw:
+        log("未配置 Secret GA4_SERVICE_ACCOUNT_JSON，跳过本次同步（不产生失败通知）。")
+        sys.exit(0)
+    try:
+        d = json.loads(raw)
+    except ValueError:
+        fail("Secret 不是合法 JSON，请粘贴服务账号密钥文件的完整内容")
+    for k in ("client_email", "private_key", "token_uri"):
+        if not d.get(k):
+            fail("Secret 缺少字段 " + k)
+    return d
+
+
+def access_token(cred, scope):
+    now = int(time.time())
+    claims = {"iss": cred["client_email"], "scope": scope,
+              "aud": TOKEN_URL, "iat": now, "exp": now + 3600}
+    assertion = jwt.encode(claims, cred["private_key"], algorithm="RS256")
+    r = requests.post(TOKEN_URL, data={
+        "grant_type": "urn:ietf:params:oauth:grant-type:jwt-bearer",
+        "assertion": assertion,
+    }, timeout=TIMEOUT)
+    if r.status_code != 200:
+        fail("换取 access_token 失败 HTTP %s：%s（检查密钥是否有效、系统时间是否准确）"
+             % (r.status_code, r.text[:220]))
+    return r.json()["access_token"]
+
+
+def ga4_report(token, prop, metrics, dimensions, order_by=None, limit=50):
+    body = {"dateRanges": [{"startDate": "28daysAgo", "endDate": "today"}],
+            "metrics": [{"name": m} for m in metrics],
+            "dimensions": [{"name": d} for d in dimensions], "limit": str(limit)}
+    if order_by:
+        body["orderBys"] = [{"metric": {"metricName": order_by}, "desc": True}]
+    r = requests.post(GA4_URL.format(prop), json=body, timeout=TIMEOUT,
+                      headers={"Authorization": "Bearer " + token})
+    if r.status_code != 200:
+        fail("GA4 runReport 失败 HTTP %s：%s（检查服务账号邮箱是否已加入 GA4 查看者、"
+             "Analytics Data API 是否已启用）" % (r.status_code, r.text[:220]))
+    return r.json().get("rows", [])
+
+
+def gsc_report(token, site, dimensions, limit=50):
+    # GSC 有 2-3 天延迟，查到「今天」必然为空；与工作台口径一致：最近 28 天、截止 3 天前
+    end = datetime.date.today() - datetime.timedelta(days=3)
+    start = end - datetime.timedelta(days=27)
+    r = requests.post(GSC_URL.format(urllib.parse.quote(site, safe="")),
+                      json={"startDate": start.isoformat(), "endDate": end.isoformat(),
+                            "dimensions": dimensions, "rowLimit": limit},
+                      timeout=TIMEOUT, headers={"Authorization": "Bearer " + token})
+    if r.status_code != 200:
+        fail("GSC searchAnalytics 失败 HTTP %s：%s（检查服务账号邮箱是否已加入 GSC 完整权限）"
+             % (r.status_code, r.text[:220]))
+    return r.json().get("rows", []), start.isoformat(), end.isoformat()
+
+
+def gsc_sitemaps(token, site):
+    r = requests.get(GSC_SITEMAPS.format(urllib.parse.quote(site, safe="")),
+                     timeout=TIMEOUT, headers={"Authorization": "Bearer " + token})
+    if r.status_code != 200:
+        return []
+    return r.json().get("sitemap", [])
+
+
+def build():
+    cred = service_account()
+    prop = os.environ.get("GA4_PROPERTY_ID", "").strip()
+    site = os.environ.get("GSC_SITE_URL", "https://www.gdyfilm.com/").strip()
+    if not prop.isdigit():
+        fail("GA4_PROPERTY_ID 未配置或不是纯数字媒体资源 ID")
+    log("服务账号：%s" % cred["client_email"])
+    log("GA4 媒体资源 %s · GSC 站点 %s" % (prop, site))
+
+    ga4_token = access_token(cred, "https://www.googleapis.com/auth/analytics.readonly")
+    gsc_token = access_token(cred, "https://www.googleapis.com/auth/webmasters.readonly")
+
+    # 1) 流量趋势（timeseries，结构与工作台 live.fetch_ga4_traffic 一致）
+    labels, series = [], {"sessions": [], "users": [], "views": [], "leads": []}
+    for r in ga4_report(ga4_token, prop,
+                        ["sessions", "totalUsers", "screenPageViews", "keyEvents"], ["date"], limit=40):
+        raw = r["dimensionValues"][0]["value"]
+        labels.append("%s-%s-%s" % (raw[:4], raw[4:6], raw[6:8]))
+        vals = [float(v["value"]) for v in r["metricValues"]]
+        for k, v in zip(["sessions", "users", "views", "leads"], vals):
+            series[k].append(v)
+    ga4_traffic = {"ok": True, "kind": "timeseries", "labels": labels,
+                   "series": [{"name": k, "data": v} for k, v in series.items()]}
+
+    # 2) 访客国家
+    rows = ga4_report(ga4_token, prop, ["sessions"], ["country"], order_by="sessions", limit=15)
+    ga4_geo = {"ok": True, "kind": "rank",
+               "rows": [{"name": r["dimensionValues"][0]["value"],
+                         "value": float(r["metricValues"][0]["value"])} for r in rows]}
+
+    # 3) 样品/选型事件漏斗
+    rows = ga4_report(ga4_token, prop, ["eventCount"], ["eventName"], order_by="eventCount", limit=20)
+    wanted = ("selector_complete", "selector_sample_click", "generate_lead", "page_view")
+    ga4_events = {"ok": True, "kind": "funnel",
+                  "rows": [{"name": r["dimensionValues"][0]["value"],
+                            "value": float(r["metricValues"][0]["value"])} for r in rows
+                           if r["dimensionValues"][0]["value"] in wanted]}
+
+    def rank_rows(items):
+        return [{"name": r["keys"][0], "clicks": r.get("clicks", 0),
+                 "impressions": r.get("impressions", 0),
+                 "ctr": round(r.get("ctr", 0) * 100, 2),
+                 "position": round(r.get("position", 0), 1)} for r in items]
+
+    # 4) 搜索词 / 落地页
+    qrows, start, end = gsc_report(gsc_token, site, ["query"])
+    prows, _, _ = gsc_report(gsc_token, site, ["page"])
+    gsc_queries = {"ok": True, "kind": "rank", "rows": rank_rows(qrows)}
+    gsc_pages = {"ok": True, "kind": "rank", "rows": rank_rows(prows)}
+
+    # 5) 收录与站点地图（GSC 不提供索引原因明细，只列已提交站点地图及其状态）
+    sitemaps = gsc_sitemaps(gsc_token, site)
+    idx = [{"name": "已提交站点地图", "value": len(sitemaps)}]
+    for s in sitemaps[:10]:
+        idx.append({"name": (s.get("path") or "sitemap").split("/")[-1],
+                    "value": s.get("contents", [{}])[0].get("submitted", 0) if s.get("contents") else 0})
+    gsc_index = {"ok": True, "kind": "index", "rows": idx}
+
+    payload = {
+        "generated_at": datetime.datetime.now(datetime.timezone.utc)
+                        .astimezone(datetime.timezone(datetime.timedelta(hours=8)))
+                        .strftime("%Y-%m-%d %H:%M:%S"),
+        "window": {"gsc_start": start, "gsc_end": end, "ga4": "28daysAgo~today"},
+        "sources": {
+            "ga4_traffic": ga4_traffic, "ga4_geo": ga4_geo, "samples": ga4_events,
+            "gsc_queries": gsc_queries, "gsc_pages": gsc_pages, "gsc_index": gsc_index,
+        },
+    }
+    counts = {k: (len(v.get("labels", [])) if v["kind"] == "timeseries" else len(v.get("rows", [])))
+              for k, v in payload["sources"].items()}
+    log("取数完成：" + json.dumps(counts, ensure_ascii=False))
+    return payload
+
+
+def main():
+    payload = build()
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
+    log("已写入 " + os.path.relpath(OUT, ROOT))
+    # 提交由 workflow 的 git 步骤完成；此处只负责产出文件
+    log("文件大小 %d 字节" % os.path.getsize(OUT))
+
+
+if __name__ == "__main__":
+    main()

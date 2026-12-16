@@ -16770,10 +16770,10 @@
           "enabled": true,
           "order": 1,
           "name": {
-            "zh": "BOPP 保护膜",
+            "zh": "BOPP保护膜",
             "en": "BOPP Protective Film",
             "vi": "BOPP Màng bảo vệ",
-            "th": "BOPP ฟิล์มป้องกัน",
+            "th": "BOPPฟิล์มป้องกัน",
             "id": "BOPP Film Pelindung",
             "ms": "BOPP Filem Pelindung",
             "ar": "BOPP فيلم حماية"
@@ -17079,10 +17079,10 @@
           "enabled": true,
           "order": 2,
           "name": {
-            "zh": "CPP 保护膜",
+            "zh": "CPP保护膜",
             "en": "CPP Protective Film",
             "vi": "CPP Màng bảo vệ",
-            "th": "CPP ฟิล์มป้องกัน",
+            "th": "CPPฟิล์มป้องกัน",
             "id": "CPP Film Pelindung",
             "ms": "CPP Filem Pelindung",
             "ar": "CPP فيلم حماية"
@@ -17424,10 +17424,10 @@
           "enabled": true,
           "order": 3,
           "name": {
-            "zh": "通用 保护纸",
-            "en": "General-purpose Masking Paper",
+            "zh": "通用保护纸",
+            "en": "General-Purpose Masking Paper",
             "vi": "Thông dụng Giấy bảo vệ",
-            "th": "อเนกประสงค์ กระดาษป้องกัน",
+            "th": "อเนกประสงค์กระดาษป้องกัน",
             "id": "Umum Kertas Pelindung",
             "ms": "Kegunaan am Kertas Pelindung",
             "ar": "عام ورق حماية"
@@ -17644,10 +17644,10 @@
           "enabled": true,
           "order": 4,
           "name": {
-            "zh": "出口 保护纸",
+            "zh": "出口保护纸",
             "en": "Export Masking Paper",
             "vi": "Xuất khẩu Giấy bảo vệ",
-            "th": "ส่งออก กระดาษป้องกัน",
+            "th": "ส่งออกกระดาษป้องกัน",
             "id": "Ekspor Kertas Pelindung",
             "ms": "Eksport Kertas Pelindung",
             "ar": "تصدير ورق حماية"
@@ -17878,10 +17878,10 @@
           "enabled": true,
           "order": 5,
           "name": {
-            "zh": "防水 保护纸",
+            "zh": "防水保护纸",
             "en": "Waterproof Masking Paper",
             "vi": "Chống thấm Giấy bảo vệ",
-            "th": "กันน้ำ กระดาษป้องกัน",
+            "th": "กันน้ำกระดาษป้องกัน",
             "id": "Tahan air Kertas Pelindung",
             "ms": "Kalis air Kertas Pelindung",
             "ar": "مقاوم للماء ورق حماية"
@@ -18105,10 +18105,10 @@
           "enabled": true,
           "order": 6,
           "name": {
-            "zh": "聚酯家具板材 保护纸",
-            "en": "Polyester furniture board Masking Paper",
+            "zh": "聚酯家具板材保护纸",
+            "en": "Polyester Furniture Board Masking Paper",
             "vi": "Tấm nội thất polyester Giấy bảo vệ",
-            "th": "แผ่นเฟอร์นิเจอร์โพลีเอสเตอร์ กระดาษป้องกัน",
+            "th": "แผ่นเฟอร์นิเจอร์โพลีเอสเตอร์กระดาษป้องกัน",
             "id": "Papan furnitur poliester Kertas Pelindung",
             "ms": "Papan perabot poliester Kertas Pelindung",
             "ar": "ألواح أثاث بوليستر ورق حماية"
@@ -18332,10 +18332,10 @@
           "enabled": true,
           "order": 7,
           "name": {
-            "zh": "水敏 保护纸",
-            "en": "Water-activated Masking Paper",
+            "zh": "水敏保护纸",
+            "en": "Water-Activated Masking Paper",
             "vi": "Kích hoạt bằng nước Giấy bảo vệ",
-            "th": "ใช้น้ำกระตุ้น กระดาษป้องกัน",
+            "th": "ใช้น้ำกระตุ้นกระดาษป้องกัน",
             "id": "Aktivasi air Kertas Pelindung",
             "ms": "Diaktifkan air Kertas Pelindung",
             "ar": "مُنشّط بالماء ورق حماية"
@@ -18595,10 +18595,10 @@
           "enabled": true,
           "order": 8,
           "name": {
-            "zh": "金属板材 保护膜",
-            "en": "Metal sheet Protective Film",
+            "zh": "金属板材保护膜",
+            "en": "Metal Sheet Protective Film",
             "vi": "Tấm kim loại Màng bảo vệ",
-            "th": "แผ่นโลหะ ฟิล์มป้องกัน",
+            "th": "แผ่นโลหะฟิล์มป้องกัน",
             "id": "Lembaran logam Film Pelindung",
             "ms": "Kepingan logam Filem Pelindung",
             "ar": "الألواح المعدنية فيلم حماية"
@@ -18905,10 +18905,10 @@
           "enabled": true,
           "order": 9,
           "name": {
-            "zh": "塑料板材 保护膜",
-            "en": "Plastic sheet Protective Film",
+            "zh": "塑料板材保护膜",
+            "en": "Plastic Sheet Protective Film",
             "vi": "Tấm nhựa Màng bảo vệ",
-            "th": "แผ่นพลาสติก ฟิล์มป้องกัน",
+            "th": "แผ่นพลาสติกฟิล์มป้องกัน",
             "id": "Lembaran plastik Film Pelindung",
             "ms": "Kepingan plastik Filem Pelindung",
             "ar": "الألواح البلاستيكية فيلم حماية"
@@ -19215,10 +19215,10 @@
           "enabled": true,
           "order": 10,
           "name": {
-            "zh": "型材 保护膜",
+            "zh": "型材保护膜",
             "en": "Profile Protective Film",
             "vi": "Thanh định hình Màng bảo vệ",
-            "th": "โปรไฟล์ ฟิล์มป้องกัน",
+            "th": "โปรไฟล์ฟิล์มป้องกัน",
             "id": "Profil Film Pelindung",
             "ms": "Profil Filem Pelindung",
             "ar": "المقاطع فيلم حماية"
@@ -19525,10 +19525,10 @@
           "enabled": true,
           "order": 11,
           "name": {
-            "zh": "汽车与地毯 保护膜",
-            "en": "Automotive & carpet Protective Film",
+            "zh": "汽车与地毯保护膜",
+            "en": "Automotive & Carpet Protective Film",
             "vi": "Ô tô và thảm Màng bảo vệ",
-            "th": "ยานยนต์และพรม ฟิล์มป้องกัน",
+            "th": "ยานยนต์และพรมฟิล์มป้องกัน",
             "id": "Otomotif & karpet Film Pelindung",
             "ms": "Automotif & permaidani Filem Pelindung",
             "ar": "السيارات والسجاد فيلم حماية"
@@ -19835,10 +19835,10 @@
           "enabled": true,
           "order": 12,
           "name": {
-            "zh": "自粘 保护膜",
-            "en": "Self-adhesive Protective Film",
+            "zh": "自粘保护膜",
+            "en": "Self-Adhesive Protective Film",
             "vi": "Tự dính Màng bảo vệ",
-            "th": "กาวในตัว ฟิล์มป้องกัน",
+            "th": "กาวในตัวฟิล์มป้องกัน",
             "id": "Perekat sendiri Film Pelindung",
             "ms": "Pelekat sendiri Filem Pelindung",
             "ar": "لاصق ذاتي فيلم حماية"
@@ -20145,10 +20145,10 @@
           "enabled": true,
           "order": 13,
           "name": {
-            "zh": "伸拉 保护膜",
+            "zh": "伸拉保护膜",
             "en": "Stretch Protective Film",
             "vi": "Kéo căng Màng bảo vệ",
-            "th": "ยืดหด ฟิล์มป้องกัน",
+            "th": "ยืดหดฟิล์มป้องกัน",
             "id": "Regang Film Pelindung",
             "ms": "Regangan Filem Pelindung",
             "ar": "تمدد فيلم حماية"
@@ -20455,10 +20455,10 @@
           "enabled": true,
           "order": 14,
           "name": {
-            "zh": "瓷材 保护膜",
+            "zh": "瓷材保护膜",
             "en": "Ceramics Protective Film",
             "vi": "Gốm sứ Màng bảo vệ",
-            "th": "เซรามิก ฟิล์มป้องกัน",
+            "th": "เซรามิกฟิล์มป้องกัน",
             "id": "Keramik Film Pelindung",
             "ms": "Seramik Filem Pelindung",
             "ar": "السيراميك فيلم حماية"
@@ -20765,10 +20765,10 @@
           "enabled": true,
           "order": 15,
           "name": {
-            "zh": "玻璃 保护膜",
+            "zh": "玻璃保护膜",
             "en": "Glass Protective Film",
             "vi": "Kính Màng bảo vệ",
-            "th": "กระจก ฟิล์มป้องกัน",
+            "th": "กระจกฟิล์มป้องกัน",
             "id": "Kaca Film Pelindung",
             "ms": "Kaca Filem Pelindung",
             "ar": "الزجاج فيلم حماية"
@@ -21075,10 +21075,10 @@
           "enabled": true,
           "order": 16,
           "name": {
-            "zh": "橡胶型 PE 保护膜",
+            "zh": "橡胶型 PE保护膜",
             "en": "Rubber-type PE Protective Film",
             "vi": "PE hệ cao su Màng bảo vệ",
-            "th": "PE ระบบยาง ฟิล์มป้องกัน",
+            "th": "PE ระบบยางฟิล์มป้องกัน",
             "id": "PE tipe karet Film Pelindung",
             "ms": "PE jenis getah Filem Pelindung",
             "ar": "PE مطاطي فيلم حماية"

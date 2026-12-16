@@ -3704,7 +3704,7 @@
    "enabled": true,
    "name": {
     "en": "BOPP Protective Film (GDY-073)",
-    "zh": "BOPP 保护膜（GDY-073）"
+    "zh": "BOPP保护膜（GDY-073）"
    },
    "summary": {
     "en": "Higher strength and stiffness than PE with stable adhesion over time; removable without residue and good transparency.",
@@ -3765,7 +3765,7 @@
    "enabled": true,
    "name": {
     "en": "CPP Protective Film (GDY-074)",
-    "zh": "CPP 保护膜（GDY-074）"
+    "zh": "CPP保护膜（GDY-074）"
    },
    "summary": {
     "en": "Heat resistant with a softening point around 140°C, good air release and stiffness, moisture- and oil-resistant with some oxygen barrier.",
@@ -3825,8 +3825,8 @@
    "id": "gdy-075-general-masking-paper",
    "enabled": true,
    "name": {
-    "en": "General-purpose Masking Paper (GDY-075)",
-    "zh": "通用 保护纸（GDY-075）"
+    "en": "General-Purpose Masking Paper (GDY-075)",
+    "zh": "通用保护纸（GDY-075）"
    },
    "summary": {
     "en": "Good conformability with no edge lift or adhesive transfer, for PMMA, ABS and glossy PVC panels.",
@@ -3871,7 +3871,7 @@
    "enabled": true,
    "name": {
     "en": "Export Masking Paper (GDY-076)",
-    "zh": "出口 保护纸（GDY-076）"
+    "zh": "出口保护纸（GDY-076）"
    },
    "summary": {
     "en": "No edge lift or adhesive transfer with excellent weatherability and ageing resistance, for export protection of PMMA, ABS and glossy PVC panels.",
@@ -3920,7 +3920,7 @@
    "enabled": true,
    "name": {
     "en": "Waterproof Masking Paper (GDY-077)",
-    "zh": "防水 保护纸（GDY-077）"
+    "zh": "防水保护纸（GDY-077）"
    },
    "summary": {
     "en": "Specially waterproofed backing resists moisture and water spray, for gloss and matt polyester and melamine furniture boards.",
@@ -3966,8 +3966,8 @@
    "id": "gdy-078-polyester-masking-paper",
    "enabled": true,
    "name": {
-    "en": "Polyester furniture board Masking Paper (GDY-078)",
-    "zh": "聚酯家具板材 保护纸（GDY-078）"
+    "en": "Polyester Furniture Board Masking Paper (GDY-078)",
+    "zh": "聚酯家具板材保护纸（GDY-078）"
    },
    "summary": {
     "en": "Higher tack with good adhesion, no edge lift and excellent ageing resistance, for gloss and matt polyester and melamine furniture boards.",
@@ -4013,8 +4013,8 @@
    "id": "gdy-079-water-activated-masking-paper",
    "enabled": true,
    "name": {
-    "en": "Water-activated Masking Paper (GDY-079)",
-    "zh": "水敏 保护纸（GDY-079）"
+    "en": "Water-Activated Masking Paper (GDY-079)",
+    "zh": "水敏保护纸（GDY-079）"
    },
    "summary": {
     "en": "Kraft or parchment paper coated with a water-activated adhesive: tack-free when dry, pressure-sensitive once wetted, with no tack build-up over time.",
@@ -4060,8 +4060,8 @@
    "id": "gdy-080-metal-sheet-protective-film",
    "enabled": true,
    "name": {
-    "en": "Metal sheet Protective Film (GDY-080)",
-    "zh": "金属板材 保护膜（GDY-080）"
+    "en": "Metal Sheet Protective Film (GDY-080)",
+    "zh": "金属板材保护膜（GDY-080）"
    },
    "summary": {
     "en": "Soft, fast wetting and low peel-build with a stable adhesive, for polished and brushed stainless steel, aluminium and colour-coated panels.",
@@ -4121,8 +4121,8 @@
    "id": "gdy-081-plastic-sheet-protective-film",
    "enabled": true,
    "name": {
-    "en": "Plastic sheet Protective Film (GDY-081)",
-    "zh": "塑料板材 保护膜（GDY-081）"
+    "en": "Plastic Sheet Protective Film (GDY-081)",
+    "zh": "塑料板材保护膜（GDY-081）"
    },
    "summary": {
     "en": "Low peel-build and a substrate-safe adhesive, mainly for PVC, PET, PC and PMMA plastic sheets.",
@@ -4183,7 +4183,7 @@
    "enabled": true,
    "name": {
     "en": "Profile Protective Film (GDY-082)",
-    "zh": "型材 保护膜（GDY-082）"
+    "zh": "型材保护膜（GDY-082）"
    },
    "summary": {
     "en": "Soft and fast wetting with a stable adhesive, for aluminium, plastic and PVC window and door profiles.",
@@ -4243,8 +4243,8 @@
    "id": "gdy-083-automotive-carpet-protective-film",
    "enabled": true,
    "name": {
-    "en": "Automotive & carpet Protective Film (GDY-083)",
-    "zh": "汽车与地毯 保护膜（GDY-083）"
+    "en": "Automotive & Carpet Protective Film (GDY-083)",
+    "zh": "汽车与地毯保护膜（GDY-083）"
    },
    "summary": {
     "en": "Soft, fast wetting, low peel-build with a stable adhesive, for automotive and carpet surface protection.",
@@ -4304,8 +4304,8 @@
    "id": "gdy-084-self-adhesive-protective-film",
    "enabled": true,
    "name": {
-    "en": "Self-adhesive Protective Film (GDY-084)",
-    "zh": "自粘 保护膜（GDY-084）"
+    "en": "Self-Adhesive Protective Film (GDY-084)",
+    "zh": "自粘保护膜（GDY-084）"
    },
    "summary": {
     "en": "Soft, fast wetting and substrate-safe adhesive for self-adhesive protection of building panels.",
@@ -4366,7 +4366,7 @@
    "enabled": true,
    "name": {
     "en": "Stretch Protective Film (GDY-085)",
-    "zh": "伸拉 保护膜（GDY-085）"
+    "zh": "伸拉保护膜（GDY-085）"
    },
    "summary": {
     "en": "Easy to apply and remove, no spring-back within 18 cm draw depth, for stamping protection of thin stainless steel and aluminium sheets.",
@@ -4427,7 +4427,7 @@
    "enabled": true,
    "name": {
     "en": "Ceramics Protective Film (GDY-086)",
-    "zh": "瓷材 保护膜（GDY-086）"
+    "zh": "瓷材保护膜（GDY-086）"
    },
    "summary": {
     "en": "Fast wetting with a stable, substrate-safe adhesive, mainly for ceramic tile and porcelain surfaces.",
@@ -4488,7 +4488,7 @@
    "enabled": true,
    "name": {
     "en": "Glass Protective Film (GDY-087)",
-    "zh": "玻璃 保护膜（GDY-087）"
+    "zh": "玻璃保护膜（GDY-087）"
    },
    "summary": {
     "en": "Fast wetting, low peel-build and a stable adhesive, for glass and mirror protection.",
@@ -4549,7 +4549,7 @@
    "enabled": true,
    "name": {
     "en": "Rubber-type PE Protective Film (GDY-088)",
-    "zh": "橡胶型 PE 保护膜（GDY-088）"
+    "zh": "橡胶型 PE保护膜（GDY-088）"
    },
    "summary": {
     "en": "Excellent conformability across many surfaces, weather- and chemical-resistant and residue-free, especially for fluorocarbon surfaces and post-forming protection.",

@@ -73,6 +73,42 @@ def access_token(cred, scope):
     return r.json()["access_token"]
 
 
+def oauth_access_token():
+    """可选通道：用用户自己的 OAuth refresh token 换 access token。
+
+    GA4 与 GSC 网页端目前都拒绝把服务账号邮箱加进用户列表（Google 侧已知问题），
+    但用「用户本人」授权拿到的 token 天然具备这两个产品的数据读取权限，
+    无需任何加用户操作。凭据仍只来自 Actions Secret，不打印、不写进仓库。
+    """
+    refresh = os.environ.get("GOOGLE_REFRESH_TOKEN", "").strip()
+    cid = os.environ.get("GOOGLE_OAUTH_CLIENT_ID", "").strip()
+    secret = os.environ.get("GOOGLE_OAUTH_CLIENT_SECRET", "").strip()
+    if not cid or not secret:
+        fail("已配置 GOOGLE_REFRESH_TOKEN，但缺少 GOOGLE_OAUTH_CLIENT_ID / "
+             "GOOGLE_OAUTH_CLIENT_SECRET（OAuth Playground 齿轮面板里可复制这两个值）")
+    r = requests.post(TOKEN_URL, data={
+        "grant_type": "refresh_token", "refresh_token": refresh,
+        "client_id": cid, "client_secret": secret,
+    }, timeout=TIMEOUT)
+    if r.status_code != 200:
+        fail("刷新 OAuth 令牌失败 HTTP %s：%s（检查 client id/secret 是否与 Playground 一致、"
+             "refresh token 是否已失效；失效时重新走一次 Playground 授权）"
+             % (r.status_code, r.text[:220]))
+    return r.json()["access_token"]
+
+
+def token_pair():
+    """优先用用户 OAuth 凭据；没配则回落到原服务账号通道，完全向下兼容。"""
+    if os.environ.get("GOOGLE_REFRESH_TOKEN", "").strip():
+        tok = oauth_access_token()
+        log("认证方式：用户 OAuth 授权（无需把服务账号加进 GA4 / GSC 用户列表）")
+        return tok, tok
+    cred = service_account()
+    log("服务账号：%s" % cred["client_email"])
+    return (access_token(cred, "https://www.googleapis.com/auth/analytics.readonly"),
+            access_token(cred, "https://www.googleapis.com/auth/webmasters.readonly"))
+
+
 def ga4_report(token, prop, metrics, dimensions, order_by=None, limit=50):
     body = {"dateRanges": [{"startDate": "28daysAgo", "endDate": "today"}],
             "metrics": [{"name": m} for m in metrics],
@@ -82,8 +118,8 @@ def ga4_report(token, prop, metrics, dimensions, order_by=None, limit=50):
     r = requests.post(GA4_URL.format(prop), json=body, timeout=TIMEOUT,
                       headers={"Authorization": "Bearer " + token})
     if r.status_code != 200:
-        raise SyncError("GA4 runReport 失败 HTTP %s：%s（检查服务账号邮箱是否已加入 GA4 查看者、"
-                        "Analytics Data API 是否已启用）" % (r.status_code, r.text[:220]))
+        raise SyncError("GA4 runReport 失败 HTTP %s：%s（OAuth 模式检查授权账号是否有该媒体资源读取权限；"
+                        "服务账号模式检查是否已加入 GA4 查看者）" % (r.status_code, r.text[:220]))
     return r.json().get("rows", [])
 
 
@@ -96,8 +132,8 @@ def gsc_report(token, site, dimensions, limit=50):
                             "dimensions": dimensions, "rowLimit": limit},
                       timeout=TIMEOUT, headers={"Authorization": "Bearer " + token})
     if r.status_code != 200:
-        raise SyncError("GSC searchAnalytics 失败 HTTP %s：%s（检查服务账号邮箱是否已加入 GSC 完整权限）"
-                        % (r.status_code, r.text[:220]))
+        raise SyncError("GSC searchAnalytics 失败 HTTP %s：%s（OAuth 模式检查授权账号是否为该站点用户；"
+                        "服务账号模式检查是否已加入 GSC 完整权限）" % (r.status_code, r.text[:220]))
     return r.json().get("rows", []), start.isoformat(), end.isoformat()
 
 
@@ -110,16 +146,13 @@ def gsc_sitemaps(token, site):
 
 
 def build():
-    cred = service_account()
     prop = os.environ.get("GA4_PROPERTY_ID", "").strip()
     site = os.environ.get("GSC_SITE_URL", "https://www.gdyfilm.com/").strip()
     if not prop.isdigit():
         fail("GA4_PROPERTY_ID 未配置或不是纯数字媒体资源 ID")
-    log("服务账号：%s" % cred["client_email"])
     log("GA4 媒体资源 %s · GSC 站点 %s" % (prop, site))
 
-    ga4_token = access_token(cred, "https://www.googleapis.com/auth/analytics.readonly")
-    gsc_token = access_token(cred, "https://www.googleapis.com/auth/webmasters.readonly")
+    ga4_token, gsc_token = token_pair()
 
     # 按组容错：GA4 与 GSC 的权限是两处独立授权，一处 403 不应让另一组数据也拿不到。
     # 失败原因写进 errors，工作台如实显示；绝不拿示例数据补齐缺的那一组。

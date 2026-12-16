@@ -1,9 +1,13 @@
 name: 同步 GA4 / GSC 数据到工作台
 
+# 为什么这么做：工作台所在沙箱到 Google API 的 TCP 443 不通，而 Actions 的机器可以出网。
+# 这里每天取一次数，写成 data/analytics/latest.json 提交到仓库；
+# 工作台通过已有的 GitHub 后台通道读取该文件，无需手工导入或另买服务器。
+
 on:
-  workflow_dispatch:
+  workflow_dispatch:        # 可在 Actions 页手动点「Run workflow」立即同步
   schedule:
-    - cron: '20 0 * * *'    # 每天 UTC 00:20（北京时间 08:20）
+    - cron: '20 0 * * *'    # 每天 UTC 00:20（北京时间 08:20）自动同步一次
 
 permissions:
   contents: write
@@ -17,20 +21,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
+      # 这两个不是敏感信息，直接固定；唯一需要你配置的是 Secret GA4_SERVICE_ACCOUNT_JSON
       GA4_PROPERTY_ID: "555905344"
       GSC_SITE_URL: "https://www.gdyfilm.com/"
       GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
     steps:
       - name: 检出仓库
         uses: actions/checkout@v4
+
       - name: 准备 Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
       - name: 安装依赖
         run: pip install -q pyjwt cryptography requests
+
       - name: 拉取 GA4 / GSC 数据
         run: python3 scripts/sync-analytics.py
+
       - name: 提交快照（仅在有变化时）
         run: |
           git config user.name  "gdy-analytics-bot"

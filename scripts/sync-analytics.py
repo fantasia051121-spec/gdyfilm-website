@@ -39,6 +39,10 @@ def fail(msg):
     sys.exit(1)
 
 
+class SyncError(Exception):
+    """单组取数失败：不影响另一组，原因会写进快照 errors，如实呈现给工作台。"""
+
+
 def service_account():
     raw = os.environ.get("GA4_SERVICE_ACCOUNT_JSON", "").strip()
     if not raw:
@@ -78,8 +82,8 @@ def ga4_report(token, prop, metrics, dimensions, order_by=None, limit=50):
     r = requests.post(GA4_URL.format(prop), json=body, timeout=TIMEOUT,
                       headers={"Authorization": "Bearer " + token})
     if r.status_code != 200:
-        fail("GA4 runReport 失败 HTTP %s：%s（检查服务账号邮箱是否已加入 GA4 查看者、"
-             "Analytics Data API 是否已启用）" % (r.status_code, r.text[:220]))
+        raise SyncError("GA4 runReport 失败 HTTP %s：%s（检查服务账号邮箱是否已加入 GA4 查看者、"
+                        "Analytics Data API 是否已启用）" % (r.status_code, r.text[:220]))
     return r.json().get("rows", [])
 
 
@@ -92,8 +96,8 @@ def gsc_report(token, site, dimensions, limit=50):
                             "dimensions": dimensions, "rowLimit": limit},
                       timeout=TIMEOUT, headers={"Authorization": "Bearer " + token})
     if r.status_code != 200:
-        fail("GSC searchAnalytics 失败 HTTP %s：%s（检查服务账号邮箱是否已加入 GSC 完整权限）"
-             % (r.status_code, r.text[:220]))
+        raise SyncError("GSC searchAnalytics 失败 HTTP %s：%s（检查服务账号邮箱是否已加入 GSC 完整权限）"
+                        % (r.status_code, r.text[:220]))
     return r.json().get("rows", []), start.isoformat(), end.isoformat()
 
 
@@ -117,31 +121,39 @@ def build():
     ga4_token = access_token(cred, "https://www.googleapis.com/auth/analytics.readonly")
     gsc_token = access_token(cred, "https://www.googleapis.com/auth/webmasters.readonly")
 
-    # 1) 流量趋势（timeseries，结构与工作台 live.fetch_ga4_traffic 一致）
-    labels, series = [], {"sessions": [], "users": [], "views": [], "leads": []}
-    for r in ga4_report(ga4_token, prop,
-                        ["sessions", "totalUsers", "screenPageViews", "keyEvents"], ["date"], limit=40):
-        raw = r["dimensionValues"][0]["value"]
-        labels.append("%s-%s-%s" % (raw[:4], raw[4:6], raw[6:8]))
-        vals = [float(v["value"]) for v in r["metricValues"]]
-        for k, v in zip(["sessions", "users", "views", "leads"], vals):
-            series[k].append(v)
-    ga4_traffic = {"ok": True, "kind": "timeseries", "labels": labels,
-                   "series": [{"name": k, "data": v} for k, v in series.items()]}
+    # 按组容错：GA4 与 GSC 的权限是两处独立授权，一处 403 不应让另一组数据也拿不到。
+    # 失败原因写进 errors，工作台如实显示；绝不拿示例数据补齐缺的那一组。
+    sources, errors, window = {}, {}, {"ga4": "28daysAgo~today"}
 
-    # 2) 访客国家
-    rows = ga4_report(ga4_token, prop, ["sessions"], ["country"], order_by="sessions", limit=15)
-    ga4_geo = {"ok": True, "kind": "rank",
-               "rows": [{"name": r["dimensionValues"][0]["value"],
-                         "value": float(r["metricValues"][0]["value"])} for r in rows]}
+    try:
+        # 1) 流量趋势（timeseries，结构与工作台 live.fetch_ga4_traffic 一致）
+        labels, series = [], {"sessions": [], "users": [], "views": [], "leads": []}
+        for r in ga4_report(ga4_token, prop,
+                            ["sessions", "totalUsers", "screenPageViews", "keyEvents"], ["date"], limit=40):
+            raw = r["dimensionValues"][0]["value"]
+            labels.append("%s-%s-%s" % (raw[:4], raw[4:6], raw[6:8]))
+            vals = [float(v["value"]) for v in r["metricValues"]]
+            for k, v in zip(["sessions", "users", "views", "leads"], vals):
+                series[k].append(v)
+        sources["ga4_traffic"] = {"ok": True, "kind": "timeseries", "labels": labels,
+                                 "series": [{"name": k, "data": v} for k, v in series.items()]}
 
-    # 3) 样品/选型事件漏斗
-    rows = ga4_report(ga4_token, prop, ["eventCount"], ["eventName"], order_by="eventCount", limit=20)
-    wanted = ("selector_complete", "selector_sample_click", "generate_lead", "page_view")
-    ga4_events = {"ok": True, "kind": "funnel",
-                  "rows": [{"name": r["dimensionValues"][0]["value"],
-                            "value": float(r["metricValues"][0]["value"])} for r in rows
-                           if r["dimensionValues"][0]["value"] in wanted]}
+        # 2) 访客国家
+        rows = ga4_report(ga4_token, prop, ["sessions"], ["country"], order_by="sessions", limit=15)
+        sources["ga4_geo"] = {"ok": True, "kind": "rank",
+                              "rows": [{"name": r["dimensionValues"][0]["value"],
+                                        "value": float(r["metricValues"][0]["value"])} for r in rows]}
+
+        # 3) 样品/选型事件漏斗
+        rows = ga4_report(ga4_token, prop, ["eventCount"], ["eventName"], order_by="eventCount", limit=20)
+        wanted = ("selector_complete", "selector_sample_click", "generate_lead", "page_view")
+        sources["samples"] = {"ok": True, "kind": "funnel",
+                              "rows": [{"name": r["dimensionValues"][0]["value"],
+                                        "value": float(r["metricValues"][0]["value"])} for r in rows
+                                       if r["dimensionValues"][0]["value"] in wanted]}
+    except SyncError as exc:
+        errors["ga4"] = str(exc)
+        log("GA4 组失败（3 个源本次无快照）：" + str(exc)[:220])
 
     def rank_rows(items):
         return [{"name": r["keys"][0], "clicks": r.get("clicks", 0),
@@ -149,33 +161,44 @@ def build():
                  "ctr": round(r.get("ctr", 0) * 100, 2),
                  "position": round(r.get("position", 0), 1)} for r in items]
 
-    # 4) 搜索词 / 落地页
-    qrows, start, end = gsc_report(gsc_token, site, ["query"])
-    prows, _, _ = gsc_report(gsc_token, site, ["page"])
-    gsc_queries = {"ok": True, "kind": "rank", "rows": rank_rows(qrows)}
-    gsc_pages = {"ok": True, "kind": "rank", "rows": rank_rows(prows)}
+    try:
+        # 4) 搜索词 / 落地页
+        qrows, start, end = gsc_report(gsc_token, site, ["query"])
+        prows, _, _ = gsc_report(gsc_token, site, ["page"])
+        sources["gsc_queries"] = {"ok": True, "kind": "rank", "rows": rank_rows(qrows)}
+        sources["gsc_pages"] = {"ok": True, "kind": "rank", "rows": rank_rows(prows)}
+        window["gsc_start"], window["gsc_end"] = start, end
 
-    # 5) 收录与站点地图（GSC 不提供索引原因明细，只列已提交站点地图及其状态）
-    sitemaps = gsc_sitemaps(gsc_token, site)
-    idx = [{"name": "已提交站点地图", "value": len(sitemaps)}]
-    for s in sitemaps[:10]:
-        idx.append({"name": (s.get("path") or "sitemap").split("/")[-1],
-                    "value": s.get("contents", [{}])[0].get("submitted", 0) if s.get("contents") else 0})
-    gsc_index = {"ok": True, "kind": "index", "rows": idx}
+        # 5) 收录与站点地图（GSC 不提供索引原因明细，只列已提交站点地图及其状态）
+        sitemaps = gsc_sitemaps(gsc_token, site)
+        idx = [{"name": "已提交站点地图", "value": len(sitemaps)}]
+        for s in sitemaps[:10]:
+            idx.append({"name": (s.get("path") or "sitemap").split("/")[-1],
+                        "value": s.get("contents", [{}])[0].get("submitted", 0) if s.get("contents") else 0})
+        sources["gsc_index"] = {"ok": True, "kind": "index", "rows": idx}
+    except SyncError as exc:
+        errors["gsc"] = str(exc)
+        log("GSC 组失败（3 个源本次无快照）：" + str(exc)[:220])
+
+    # 两组都失败时不写空快照，避免把「同步成功」的假象传给工作台
+    if not sources:
+        fail("GA4 与 GSC 均未取到数据：" + "；".join("%s: %s" % (k, v[:160]) for k, v in errors.items()))
 
     payload = {
         "generated_at": datetime.datetime.now(datetime.timezone.utc)
                         .astimezone(datetime.timezone(datetime.timedelta(hours=8)))
                         .strftime("%Y-%m-%d %H:%M:%S"),
-        "window": {"gsc_start": start, "gsc_end": end, "ga4": "28daysAgo~today"},
-        "sources": {
-            "ga4_traffic": ga4_traffic, "ga4_geo": ga4_geo, "samples": ga4_events,
-            "gsc_queries": gsc_queries, "gsc_pages": gsc_pages, "gsc_index": gsc_index,
-        },
+        "window": window,
+        "sources": sources,
+        "partial": bool(errors),
+        "errors": errors,
     }
     counts = {k: (len(v.get("labels", [])) if v["kind"] == "timeseries" else len(v.get("rows", [])))
-              for k, v in payload["sources"].items()}
+              for k, v in sources.items()}
     log("取数完成：" + json.dumps(counts, ensure_ascii=False))
+    if errors:
+        log("部分失败（已如实记录，不补齐假数据）：" + json.dumps(
+            {k: v[:200] for k, v in errors.items()}, ensure_ascii=False))
     return payload
 
 

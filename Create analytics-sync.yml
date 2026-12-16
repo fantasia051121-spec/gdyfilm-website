@@ -1,0 +1,44 @@
+name: 同步 GA4 / GSC 数据到工作台
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 0 * * *'    # 每天 UTC 00:20（北京时间 08:20）
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analytics-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GA4_PROPERTY_ID: "555905344"
+      GSC_SITE_URL: "https://www.gdyfilm.com/"
+      GA4_SERVICE_ACCOUNT_JSON: ${{ secrets.GA4_SERVICE_ACCOUNT_JSON }}
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: 安装依赖
+        run: pip install -q pyjwt cryptography requests
+      - name: 拉取 GA4 / GSC 数据
+        run: python3 scripts/sync-analytics.py
+      - name: 提交快照（仅在有变化时）
+        run: |
+          git config user.name  "gdy-analytics-bot"
+          git config user.email "gdy-analytics-bot@users.noreply.github.com"
+          git add data/analytics/latest.json
+          if git diff --cached --quiet; then
+            echo "快照无变化或 Secret 未配置，跳过提交"
+          else
+            git commit -m "chore: sync GA4/GSC analytics snapshot [skip ci]"
+            git push
+          fi

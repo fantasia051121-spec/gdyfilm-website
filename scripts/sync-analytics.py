@@ -117,16 +117,22 @@ def oauth_identity(token):
     except Exception as exc:  # noqa: BLE001
         log("OAuth 身份探测跳过：%s" % str(exc)[:100])
     try:
-        r = requests.get("https://analyticsadmin.googleapis.com/v1beta/accounts",
+        # accountSummaries.list 接受 analytics.readonly scope，能列出该账号可见的全部
+        # GA4 属性 ID；用它判断 GA4_PROPERTY_ID 是否配错、权限是否真的加到了这个账号。
+        r = requests.get("https://analyticsadmin.googleapis.com/v1beta/accountSummaries",
+                         params={"pageSize": 50},
                          headers={"Authorization": "Bearer " + token}, timeout=TIMEOUT)
         if r.status_code == 200:
-            names = ["%s(%s)" % (a.get("displayName", "?"), a.get("name", "?").split("/")[-1])
-                     for a in r.json().get("accounts", [])][:8]
-            log("该账号可见的 GA4 账号：%s" % ("、".join(names) if names else "空列表"))
+            props = []
+            for a in r.json().get("accountSummaries", []):
+                for p in a.get("propertySummaries", []):
+                    props.append("%s(%s)" % (p.get("displayName", "?"),
+                                             p.get("property", "").split("/")[-1]))
+            log("该账号可见的 GA4 属性：%s" % ("、".join(props[:20]) if props else "空列表（该账号没有可见属性）"))
         else:
-            log("GA4 Admin 账号列表：HTTP %s（%s）" % (r.status_code, r.text[:100]))
+            log("GA4 属性清单：HTTP %s（%s）" % (r.status_code, r.text[:120]))
     except Exception as exc:  # noqa: BLE001
-        log("GA4 Admin 探测跳过：%s" % str(exc)[:100])
+        log("GA4 属性清单探测跳过：%s" % str(exc)[:100])
 
 
 def token_pair():

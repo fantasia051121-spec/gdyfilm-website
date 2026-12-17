@@ -1,11 +1,254 @@
 {
-  "generated_at": "2026-12-17 16:16:53",
+  "generated_at": "2026-12-17 16:27:37",
   "window": {
     "ga4": "28daysAgo~today",
     "gsc_start": "2026-11-17",
     "gsc_end": "2026-12-14"
   },
   "sources": {
+    "ga4_traffic": {
+      "ok": true,
+      "kind": "timeseries",
+      "labels": [
+        "2026-12-15",
+        "2026-12-14",
+        "2026-12-16",
+        "2026-12-11",
+        "2026-12-05",
+        "2026-12-13",
+        "2026-11-30",
+        "2026-12-12",
+        "2026-12-17",
+        "2026-12-08",
+        "2026-12-10",
+        "2026-11-27",
+        "2026-12-07",
+        "2026-11-24",
+        "2026-11-20",
+        "2026-11-29",
+        "2026-12-03",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-28",
+        "2026-12-04",
+        "2026-12-09",
+        "2026-11-19"
+      ],
+      "series": [
+        {
+          "name": "sessions",
+          "data": [
+            41.0,
+            37.0,
+            31.0,
+            18.0,
+            17.0,
+            16.0,
+            15.0,
+            15.0,
+            15.0,
+            14.0,
+            14.0,
+            12.0,
+            12.0,
+            10.0,
+            8.0,
+            7.0,
+            6.0,
+            5.0,
+            5.0,
+            4.0,
+            4.0,
+            3.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0
+          ]
+        },
+        {
+          "name": "users",
+          "data": [
+            41.0,
+            37.0,
+            31.0,
+            18.0,
+            17.0,
+            16.0,
+            11.0,
+            15.0,
+            15.0,
+            14.0,
+            14.0,
+            12.0,
+            12.0,
+            10.0,
+            8.0,
+            7.0,
+            6.0,
+            5.0,
+            5.0,
+            4.0,
+            4.0,
+            3.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0
+          ]
+        },
+        {
+          "name": "views",
+          "data": [
+            42.0,
+            36.0,
+            33.0,
+            18.0,
+            17.0,
+            15.0,
+            20.0,
+            15.0,
+            17.0,
+            14.0,
+            17.0,
+            13.0,
+            12.0,
+            11.0,
+            8.0,
+            7.0,
+            7.0,
+            5.0,
+            5.0,
+            4.0,
+            4.0,
+            3.0,
+            2.0,
+            2.0,
+            2.0,
+            2.0,
+            1.0
+          ]
+        },
+        {
+          "name": "leads",
+          "data": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "ga4_geo": {
+      "ok": true,
+      "kind": "rank",
+      "rows": [
+        {
+          "name": "Singapore",
+          "value": 77.0
+        },
+        {
+          "name": "China",
+          "value": 52.0
+        },
+        {
+          "name": "United States",
+          "value": 26.0
+        },
+        {
+          "name": "Japan",
+          "value": 19.0
+        },
+        {
+          "name": "United Kingdom",
+          "value": 18.0
+        },
+        {
+          "name": "Netherlands",
+          "value": 15.0
+        },
+        {
+          "name": "Indonesia",
+          "value": 12.0
+        },
+        {
+          "name": "Germany",
+          "value": 10.0
+        },
+        {
+          "name": "Hong Kong",
+          "value": 9.0
+        },
+        {
+          "name": "Brazil",
+          "value": 8.0
+        },
+        {
+          "name": "India",
+          "value": 8.0
+        },
+        {
+          "name": "Colombia",
+          "value": 7.0
+        },
+        {
+          "name": "Ireland",
+          "value": 6.0
+        },
+        {
+          "name": "United Arab Emirates",
+          "value": 6.0
+        },
+        {
+          "name": "Nigeria",
+          "value": 5.0
+        }
+      ]
+    },
+    "samples": {
+      "ok": true,
+      "kind": "funnel",
+      "rows": [
+        {
+          "name": "page_view",
+          "value": 332.0
+        },
+        {
+          "name": "generate_lead",
+          "value": 4.0
+        }
+      ]
+    },
     "gsc_queries": {
       "ok": true,
       "kind": "rank",
@@ -733,8 +976,6 @@
       ]
     }
   },
-  "partial": true,
-  "errors": {
-    "ga4": "GA4 runReport 失败 HTTP 403：{\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permissions for this property. To learn more about Property ID, see https://developers.google.com/analytics/devguides/reporting/data/v1/proper（OAuth 模式检查授权账号是否有该媒体资源读取权限；服务账号模式检查是否已加入 GA4 查看者）"
-  }
+  "partial": false,
+  "errors": {}
 }

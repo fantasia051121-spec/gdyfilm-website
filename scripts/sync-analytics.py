@@ -97,11 +97,44 @@ def oauth_access_token():
     return r.json()["access_token"]
 
 
+def oauth_identity(token):
+    """诊断用：确认 refresh token 实际代表哪个 Google 账号、能看见哪些 GA4 账号。
+
+    GA4 报 403 时，「授权账号」和「在 GA4 后台加权限的账号」经常不是同一个；
+    这里把身份查出来（邮箱脱敏），避免靠猜。任何探测失败都只记录、不影响取数。
+    """
+    try:
+        r = requests.get("https://oauth2.googleapis.com/tokeninfo",
+                         params={"access_token": token}, timeout=TIMEOUT)
+        if r.status_code != 200:
+            log("OAuth 身份探测：tokeninfo HTTP %s（不影响取数）" % r.status_code)
+        else:
+            d = r.json()
+            email = d.get("email", "")
+            masked = ((email[:3] + "***@" + email.split("@")[-1]) if "@" in email
+                      else (email[:3] + "***" if email else "响应未含 email"))
+            log("OAuth 身份：%s · scope=%s" % (masked, str(d.get("scope", ""))[:140]))
+    except Exception as exc:  # noqa: BLE001
+        log("OAuth 身份探测跳过：%s" % str(exc)[:100])
+    try:
+        r = requests.get("https://analyticsadmin.googleapis.com/v1beta/accounts",
+                         headers={"Authorization": "Bearer " + token}, timeout=TIMEOUT)
+        if r.status_code == 200:
+            names = ["%s(%s)" % (a.get("displayName", "?"), a.get("name", "?").split("/")[-1])
+                     for a in r.json().get("accounts", [])][:8]
+            log("该账号可见的 GA4 账号：%s" % ("、".join(names) if names else "空列表"))
+        else:
+            log("GA4 Admin 账号列表：HTTP %s（%s）" % (r.status_code, r.text[:100]))
+    except Exception as exc:  # noqa: BLE001
+        log("GA4 Admin 探测跳过：%s" % str(exc)[:100])
+
+
 def token_pair():
     """优先用用户 OAuth 凭据；没配则回落到原服务账号通道，完全向下兼容。"""
     if os.environ.get("GOOGLE_REFRESH_TOKEN", "").strip():
         tok = oauth_access_token()
         log("认证方式：用户 OAuth 授权（无需把服务账号加进 GA4 / GSC 用户列表）")
+        oauth_identity(tok)
         return tok, tok
     cred = service_account()
     log("服务账号：%s" % cred["client_email"])

@@ -12,6 +12,7 @@ export default async function Footer() {
     { key: "services", href: "/services" },
     { key: "cases", href: "/cases" },
     { key: "news", href: "/news" },
+    { key: "lab", href: "/lab" },
     { key: "faq", href: "/faq" },
     { key: "about", href: "/about" },
     { key: "contact", href: "/contact" },

@@ -28,6 +28,11 @@ const STATIC_PATHS = [
   "/free-sample",
   "/guides/compare-pet-vs-pe",
   "/guides/glossary",
+  "/lab",
+  "/lab/methods",
+  "/lab/data",
+  "/lab/selection",
+  "/lab/conditions",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

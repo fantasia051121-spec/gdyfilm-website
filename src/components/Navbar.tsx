@@ -21,6 +21,7 @@ const items = [
   { key: "topics", href: "/topics" },
   { key: "regions", href: "/regions" },
   { key: "quality", href: "/quality" },
+  { key: "lab", href: "/lab" },
   { key: "news", href: "/news" },
   { key: "faq", href: "/faq" },
   { key: "contact", href: "/contact" },
@@ -68,7 +69,7 @@ export default function Navbar() {
           </span>
         </Link>
 
-        <div className="hidden items-center gap-7 md:flex">
+        <div className="hidden items-center gap-4 md:flex">
           {items.map((it) => (
             <Link
               key={it.key}

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22 14:51:49",
+  "generated_at": "2026-12-23 14:16:22",
   "window": {
     "ga4": "28daysAgo~today",
-    "gsc_start": "2026-11-22",
-    "gsc_end": "2026-12-19"
+    "gsc_start": "2026-11-23",
+    "gsc_end": "2026-12-20"
   },
   "sources": {
     "ga4_traffic": {
@@ -11,6 +11,7 @@
       "kind": "timeseries",
       "labels": [
         "2026-12-22",
+        "2026-12-23",
         "2026-12-15",
         "2026-12-21",
         "2026-12-14",
@@ -27,7 +28,6 @@
         "2026-11-27",
         "2026-12-07",
         "2026-12-19",
-        "2026-11-24",
         "2026-11-29",
         "2026-12-03",
         "2026-12-20",
@@ -43,7 +43,8 @@
         {
           "name": "sessions",
           "data": [
-            48.0,
+            158.0,
+            68.0,
             41.0,
             40.0,
             37.0,
@@ -60,7 +61,6 @@
             12.0,
             12.0,
             12.0,
-            10.0,
             7.0,
             6.0,
             6.0,
@@ -76,7 +76,8 @@
         {
           "name": "users",
           "data": [
-            48.0,
+            158.0,
+            68.0,
             41.0,
             39.0,
             37.0,
@@ -93,7 +94,6 @@
             12.0,
             12.0,
             11.0,
-            10.0,
             7.0,
             6.0,
             4.0,
@@ -109,7 +109,8 @@
         {
           "name": "views",
           "data": [
-            48.0,
+            177.0,
+            68.0,
             42.0,
             42.0,
             36.0,
@@ -126,7 +127,6 @@
             13.0,
             12.0,
             10.0,
-            11.0,
             7.0,
             7.0,
             5.0,
@@ -180,15 +180,15 @@
       "rows": [
         {
           "name": "China",
-          "value": 133.0
+          "value": 282.0
         },
         {
           "name": "Singapore",
-          "value": 82.0
+          "value": 76.0
         },
         {
           "name": "United States",
-          "value": 35.0
+          "value": 40.0
         },
         {
           "name": "Japan",
@@ -196,22 +196,30 @@
         },
         {
           "name": "United Kingdom",
-          "value": 18.0
+          "value": 22.0
         },
         {
           "name": "Netherlands",
-          "value": 16.0
+          "value": 21.0
+        },
+        {
+          "name": "Indonesia",
+          "value": 15.0
         },
         {
           "name": "Brazil",
           "value": 14.0
         },
         {
-          "name": "Indonesia",
-          "value": 14.0
+          "name": "Germany",
+          "value": 11.0
         },
         {
           "name": "Hong Kong",
+          "value": 11.0
+        },
+        {
+          "name": "Vietnam",
           "value": 11.0
         },
         {
@@ -219,16 +227,8 @@
           "value": 10.0
         },
         {
-          "name": "Germany",
-          "value": 9.0
-        },
-        {
-          "name": "Vietnam",
-          "value": 9.0
-        },
-        {
           "name": "Colombia",
-          "value": 7.0
+          "value": 9.0
         },
         {
           "name": "Ireland",
@@ -236,7 +236,7 @@
         },
         {
           "name": "United Arab Emirates",
-          "value": 6.0
+          "value": 7.0
         }
       ]
     },
@@ -246,7 +246,7 @@
       "rows": [
         {
           "name": "page_view",
-          "value": 449.0
+          "value": 635.0
         },
         {
           "name": "generate_lead",
@@ -261,9 +261,16 @@
         {
           "name": "blue film on stainless steel appliances safe",
           "clicks": 1,
-          "impressions": 30,
-          "ctr": 3.33,
-          "position": 6.1
+          "impressions": 29,
+          "ctr": 3.45,
+          "position": 6.2
+        },
+        {
+          "name": "adhesive damage",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
         },
         {
           "name": "adhesive remains",
@@ -296,7 +303,7 @@
         {
           "name": "adhesive residue meaning",
           "clicks": 0,
-          "impressions": 26,
+          "impressions": 25,
           "ctr": 0,
           "position": 8.5
         },
@@ -415,9 +422,9 @@
         {
           "name": "films for appliances",
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 21.5
+          "position": 21.3
         },
         {
           "name": "flame-retardant battery tape manufacturer",
@@ -450,9 +457,9 @@
         {
           "name": "glue residue meaning",
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 9,
           "ctr": 0,
-          "position": 8.2
+          "position": 8
         },
         {
           "name": "haze measurement",
@@ -513,9 +520,9 @@
         {
           "name": "painstaking residue",
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 10
+          "position": 9
         },
         {
           "name": "process and protective film",
@@ -562,7 +569,7 @@
         {
           "name": "site:www.guydentistry.com",
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
           "position": 1
         },
@@ -583,9 +590,9 @@
         {
           "name": "stainless steel protective film",
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 78
+          "position": 79
         },
         {
           "name": "stainless steel sheet surface protective film",
@@ -600,13 +607,6 @@
           "impressions": 6,
           "ctr": 0,
           "position": 89.7
-        },
-        {
-          "name": "sticky residue meaning",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 11
         }
       ]
     },
@@ -631,9 +631,9 @@
         {
           "name": "https://www.gdyfilm.com/en/news/haze-and-transmittance",
           "clicks": 1,
-          "impressions": 32,
-          "ctr": 3.12,
-          "position": 5.7
+          "impressions": 33,
+          "ctr": 3.03,
+          "position": 5.5
         },
         {
           "name": "https://www.gdyfilm.com/en/news/stainless-steel-laser-cutting-film",
@@ -652,9 +652,9 @@
         {
           "name": "https://www.gdyfilm.com/en/news/why-blue-film-stainless-steel",
           "clicks": 1,
-          "impressions": 89,
-          "ctr": 1.12,
-          "position": 9.0
+          "impressions": 86,
+          "ctr": 1.16,
+          "position": 10.1
         },
         {
           "name": "https://www.gdyfilm.com/id/news/blue-film-vs-transparent-film",
@@ -662,6 +662,13 @@
           "impressions": 1,
           "ctr": 100,
           "position": 1
+        },
+        {
+          "name": "https://www.gdyfilm.com/vi/news/choosing-adhesion",
+          "clicks": 1,
+          "impressions": 5,
+          "ctr": 20.0,
+          "position": 6.4
         },
         {
           "name": "https://www.gdyfilm.com/vi/news/film-indonesia-import-licence-under-value",
@@ -736,9 +743,9 @@
         {
           "name": "https://www.gdyfilm.com/en/cases/appliances",
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 9,
           "ctr": 0,
-          "position": 54
+          "position": 50.3
         },
         {
           "name": "https://www.gdyfilm.com/en/cases/new-energy",
@@ -778,9 +785,9 @@
         {
           "name": "https://www.gdyfilm.com/en/news/adhesive-residue-guide",
           "clicks": 0,
-          "impressions": 332,
+          "impressions": 339,
           "ctr": 0,
-          "position": 10.3
+          "position": 10.2
         },
         {
           "name": "https://www.gdyfilm.com/en/news/blue-film-thickness-selection",
@@ -804,11 +811,18 @@
           "position": 7.7
         },
         {
+          "name": "https://www.gdyfilm.com/en/news/film-indonesia-import-licence-under-value",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 6
+        },
+        {
           "name": "https://www.gdyfilm.com/en/news/film-indonesia-importing-protective-film-indonesia",
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 4,
           "ctr": 0,
-          "position": 36
+          "position": 20
         },
         {
           "name": "https://www.gdyfilm.com/en/news/film-thailand-high-heat-high-humidity",
@@ -827,9 +841,9 @@
         {
           "name": "https://www.gdyfilm.com/en/news/galvanized-press-forming-film",
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 9
+          "position": 8.5
         },
         {
           "name": "https://www.gdyfilm.com/en/news/pe-vs-pet-metal",
@@ -857,7 +871,7 @@
           "clicks": 0,
           "impressions": 23,
           "ctr": 0,
-          "position": 9.6
+          "position": 9.7
         },
         {
           "name": "https://www.gdyfilm.com/en/news/stainless-steel-cut-to-length-line",
@@ -937,32 +951,18 @@
           "position": 3
         },
         {
+          "name": "https://www.gdyfilm.com/en/products/GDY-079",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 4
+        },
+        {
           "name": "https://www.gdyfilm.com/en/regions",
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0,
-          "position": 21
-        },
-        {
-          "name": "https://www.gdyfilm.com/en/regions/indonesia",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 1.5
-        },
-        {
-          "name": "https://www.gdyfilm.com/en/regions/thailand",
-          "clicks": 0,
-          "impressions": 3,
-          "ctr": 0,
-          "position": 2.7
-        },
-        {
-          "name": "https://www.gdyfilm.com/en/services",
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 6
+          "position": 16.5
         }
       ]
     },

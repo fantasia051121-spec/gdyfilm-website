@@ -71,9 +71,15 @@ export default async function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-ink/10">
-        <div className="container-x py-5 text-center text-xs text-muted">
-          © {year} {site.company.name}. {t("rights")}
+      <div className="bg-ink">
+        <div className="container-x flex flex-wrap items-center justify-center gap-2 py-5 text-center text-xs text-white/75">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={asset("/images/logo-white.png")}
+            alt=""
+            className="h-5 w-5 object-contain"
+          />
+          <span>© {year} {site.company.name}. {t("rights")}</span>
         </div>
       </div>
     </footer>

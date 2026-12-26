@@ -75,6 +75,9 @@ export default async function UpdatesPage({ params }: { params: Promise<{ locale
             <span>GDY-DU · {u.versionLabel} v{UPDATES_VERSION}</span>
             <span>{u.updatedLabel} {UPDATES_DATE}</span>
             <span>{standards.length} standards</span>
+            {log.length > 0 && (
+              <span>{u.scoreLabel} {(log.reduce((n, r) => n + r.score, 0) / log.length).toFixed(1)}/8</span>
+            )}
           </div>
         </Reveal>
 
@@ -183,7 +186,7 @@ export default async function UpdatesPage({ params }: { params: Promise<{ locale
               <table className="w-full min-w-[720px] border-collapse text-left text-sm">
                 <thead className="bg-brand/8">
                   <tr>
-                    {[u.logColumns.date, u.logColumns.article, u.logColumns.langs, u.logColumns.methods, u.logColumns.link].map((h) => (
+                    {[u.logColumns.date, u.logColumns.article, u.logColumns.langs, u.logColumns.methods, u.logColumns.standard, u.logColumns.link].map((h) => (
                       <th key={h} className="border-b border-ink/10 px-4 py-3 text-xs font-semibold uppercase tracking-wide text-ink">{h}</th>
                     ))}
                   </tr>
@@ -197,6 +200,11 @@ export default async function UpdatesPage({ params }: { params: Promise<{ locale
                         <td className="border-b border-ink/5 px-4 py-3 font-mono text-xs text-ink/80">{r.langs}</td>
                         <td className="border-b border-ink/5 px-4 py-3 font-mono text-[11px] leading-relaxed text-muted">{r.methods}</td>
                         <td className="border-b border-ink/5 px-4 py-3">
+                          <span className={`rounded-full px-2.5 py-1 font-mono text-[11px] font-semibold ${r.score >= 8 ? "bg-emerald-500/12 text-emerald-700" : "bg-ink/5 text-muted"}`}>
+                            {r.score}/8
+                          </span>
+                        </td>
+                        <td className="border-b border-ink/5 px-4 py-3">
                           <Link href={`/news/${r.slug}`} className="inline-flex items-center gap-1 font-semibold text-brand hover:underline">
                             <ArrowUpRight className="h-3.5 w-3.5" /> {u.logColumns.link}
                           </Link>
@@ -204,7 +212,7 @@ export default async function UpdatesPage({ params }: { params: Promise<{ locale
                       </tr>
                     ))
                   ) : (
-                    <tr><td colSpan={5} className="px-4 py-6 text-center text-sm text-muted">{u.logEmpty}</td></tr>
+                    <tr><td colSpan={6} className="px-4 py-6 text-center text-sm text-muted">{u.logEmpty}</td></tr>
                   )}
                 </tbody>
               </table>

@@ -40,8 +40,9 @@ export interface UpdateCopy {
   checklist: { title: string; desc: string; cadence: string }[];
   logTitle: string;
   logIntro: string;
-  logColumns: { date: string; article: string; langs: string; methods: string; link: string };
+  logColumns: { date: string; article: string; langs: string; methods: string; standard: string; link: string };
   logEmpty: string;
+  scoreLabel: string;
   snapshotTitle: string;
   snapshotIntro: string;
   staleNote: string;
@@ -96,9 +97,10 @@ const zh: UpdateCopy = {
     { title: "站点地图与结构化数据", desc: "新增文章与栏目页自动进入 sitemap、hreflang、canonical 与 Article / FAQPage / Dataset 结构化数据。", cadence: "随发布自动重建" },
   ],
   logTitle: "最近更新日志",
-  logIntro: "从仓库内真实文章文件生成；语种数按该文实际填写的正文语种统计，参考方法取自文章声明。",
-  logColumns: { date: "日期", article: "文章", langs: "语种", methods: "参考方法", link: "链接" },
+  logIntro: "从仓库内真实文章文件生成；语种数按实际填写的正文语种统计，参考方法取自文章声明，达标分按 GDY-DU 八项由正文实时计算。标准自 v1.0 起向前生效，历史文章不回溯改造。",
+  logColumns: { date: "日期", article: "文章", langs: "语种", methods: "参考方法", standard: "GDY-DU 达标", link: "链接" },
   logEmpty: "暂无文章记录",
+  scoreLabel: "最近 14 篇平均达标",
   snapshotTitle: "后台数据快照状态",
   snapshotIntro: "读取 data/analytics/latest.json，由每日同步工作流写入；状态与缺失如实显示，不补造数据。",
   staleNote: "数据同步滞后 {n} 天：最近一次成功同步为 {day}。失败原因以 GitHub Actions 运行日志为准，本站不补造或回填数据。",
@@ -125,9 +127,10 @@ const en: UpdateCopy = {
     { title: "Sitemap & structured data", desc: "New articles and hub pages automatically enter sitemap, hreflang, canonical and Article / FAQPage / Dataset markup.", cadence: "Rebuilt on every publish" },
   ],
   logTitle: "Recent update log",
-  logIntro: "Generated from the real article files in the repository; language count reflects filled body languages and methods come from each article's declaration.",
-  logColumns: { date: "Date", article: "Article", langs: "Lang", methods: "Methods", link: "Link" },
+  logIntro: "Generated from the real article files; language count reflects filled body languages, methods come from each article's declaration and scores are computed live from the body against the eight GDY-DU standards. The standard applies forward from v1.0; historical articles are not retrofitted.",
+  logColumns: { date: "Date", article: "Article", langs: "Lang", methods: "Methods", standard: "GDY-DU", link: "Link" },
   logEmpty: "No article records",
+  scoreLabel: "Avg. score, last 14 articles",
   snapshotTitle: "Back-end snapshot status",
   snapshotIntro: "Read from data/analytics/latest.json written by the daily sync workflow; status and gaps are shown as-is.",
   staleNote: "Snapshot is {n} days behind: the last successful sync was {day}. See the GitHub Actions run log for the failure cause; this site does not fabricate or backfill data.",
@@ -150,6 +153,37 @@ export interface UpdateLogRow {
   title: string;
   langs: number;
   methods: string;
+  score: number;
+}
+
+const clean = (s: string) => String(s || "").trim().replace(/^["']|["']$/g, "");
+const countPrefix = (arr: string[], re: RegExp) => arr.filter((p) => re.test(clean(p))).length;
+
+/** 与 scripts/publish-article.mjs 的 GDY-DU-01~08 校验口径一致，由文章正文实时计算。 */
+export function standardScore(post: {
+  standards?: string;
+  updated?: string;
+  source?: unknown;
+  body?: Partial<Record<string, string[]>>;
+}): number {
+  const body = post.body || {};
+  const en = body.en || [];
+  const all = Object.values(body).flatMap((v) => (Array.isArray(v) ? v : []));
+  const text = all.join(" ");
+  const links = (text.match(/\]\(\/[a-z]/g) || []).length;
+  const sections = ["en", "zh", "vi", "th", "id", "ms", "ar"].map((l) =>
+    countPrefix(body[l] || [], /^## /)
+  );
+  return [
+    Boolean(post.standards) || /\b(ASTM|ISO|GB\/T|EN |JIS)\s?[A-Z0-9]/.test(text),
+    countPrefix(en, /^\|/) >= 3,
+    countPrefix(en, /^> /) >= 1,
+    sections[0] >= 3,
+    countPrefix(en, /^Q:/) >= 2,
+    sections.every((n) => n >= 3),
+    /^\d{4}-\d{2}-\d{2}$/.test(post.updated || ""),
+    Boolean(post.source) || (links >= 4 && /\]\(\/lab/.test(text)),
+  ].filter(Boolean).length;
 }
 
 /** 由真实文章文件生成更新日志（构建期执行）。 */
@@ -162,6 +196,7 @@ export function getUpdateLog(limit = 14): UpdateLogRow[] {
       title: p.title.en || p.title.zh || p.slug,
       langs: Object.values(p.body || {}).filter((v) => Array.isArray(v) && v.length > 0).length,
       methods: p.standards || "—",
+      score: standardScore(p),
     }));
 }
 

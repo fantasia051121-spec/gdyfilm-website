@@ -10,6 +10,7 @@ export interface LabTabLabels {
   data: string;
   selection: string;
   conditions: string;
+  updates: string;
   versionLabel: string;
 }
 
@@ -19,6 +20,7 @@ const TABS = [
   { key: "data", href: "/lab/data" },
   { key: "selection", href: "/lab/selection" },
   { key: "conditions", href: "/lab/conditions" },
+  { key: "updates", href: "/lab/updates" },
 ] as const;
 
 export default function LabTabs({ labels }: { labels: LabTabLabels }) {

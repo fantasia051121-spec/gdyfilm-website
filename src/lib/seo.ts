@@ -1,9 +1,6 @@
 // 全站 SEO / GEO 基建：站点常量、hreflang、结构化数据
 import { locales, type Locale } from "@/i18n/routing";
 
-import { site } from "@/lib/site";
-import { getAllRegions, regionAreaServedLd } from "@/lib/geo-regions";
-
 export const SITE_URL = "https://www.gdyfilm.com";
 
 /** 生成某路径的全部语言版本（用于 sitemap 的 hreflang） */
@@ -33,28 +30,18 @@ export function organizationJsonLd() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${SITE_URL}/#organization`,
-    name: site.company.name,
-    alternateName: [site.company.shortName, site.company.nameZh, "Guangdayuan Film"],
-    url: site.contact.website || SITE_URL,
-    foundingDate: String(site.company.established),
+    name: "Shenzhen Guangdayuan Film Co., Ltd.",
+    alternateName: ["GDY", "光大远", "Guangdayuan Film"],
+    url: SITE_URL,
+    foundingDate: "2004",
     description:
       "20-year PET/PE protective film manufacturer in Shenzhen, China. 16,000 m² plant, 3 automatic coating lines, 120 million m² annual capacity, exported to 40+ countries.",
-    // NAP 统一：地址与联系方式只读 content/company.json，源码不硬编码具体值
     address: {
       "@type": "PostalAddress",
-      streetAddress: site.contact.address,
+      addressLocality: "Shenzhen",
+      addressRegion: "Guangdong",
       addressCountry: "CN",
     },
-    contactPoint: [
-      {
-        "@type": "ContactPoint",
-        contactType: "sales",
-        email: site.contact.email,
-        telephone: site.contact.phone,
-        availableLanguage: [...locales],
-      },
-    ],
-    areaServed: getAllRegions().map((r) => regionAreaServedLd(r, "en")),
     knowsAbout: [
       "PET protective film",
       "PE protective film",
@@ -63,12 +50,7 @@ export function organizationJsonLd() {
       "surface protection",
     ],
     hasCredential: [
-      {
-        "@type": "EducationalOccupationalCredential",
-        credentialCategory: "ISO 9001:2015 / GB/T 19001-2016 Quality Management System",
-        url: `${SITE_URL}/downloads/iso9001-2026-certificate.pdf`,
-      },
-      "ISO 14001",
+      "ISO 9001",
       "ISO 14001",
       "SGS tested",
       "RoHS compliant",
@@ -164,6 +146,7 @@ export function articleJsonLd(args: {
   title: string;
   excerpt: string;
   date: string;
+  dateModified?: string;
 }) {
   const url = `${SITE_URL}/${args.locale}/news/${args.slug}`;
   return {
@@ -173,6 +156,7 @@ export function articleJsonLd(args: {
     headline: args.title,
     description: args.excerpt,
     datePublished: args.date,
+    ...(args.dateModified ? { dateModified: args.dateModified } : {}),
     inLanguage: args.locale,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },

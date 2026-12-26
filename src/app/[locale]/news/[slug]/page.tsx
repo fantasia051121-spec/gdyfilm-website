@@ -10,12 +10,12 @@ import {
 } from "@/lib/news";
 import type { Locale } from "@/i18n/routing";
 import Reveal from "@/components/ui/Reveal";
-import RichText from "@/components/RichText";
 import NewsCard from "@/components/NewsCard";
+import NewsBody, { NewsToc, extractFaq, parseNewsBody } from "@/components/NewsBody";
 import SocialLinks from "@/components/SocialLinks";
 import { asset } from "@/lib/asset";
 import JsonLd from "@/components/JsonLd";
-import { articleJsonLd, pageAlternates } from "@/lib/seo";
+import { articleJsonLd, faqJsonLd, pageAlternates } from "@/lib/seo";
 import { ArrowLeft, CalendarDays, ExternalLink } from "lucide-react";
 
 export const dynamicParams = false;
@@ -70,6 +70,11 @@ export default async function NewsDetailPage({
   const related = getAllNews()
     .filter((p) => p.slug !== post.slug)
     .slice(0, 3);
+  const blocks = parseNewsBody(body);
+  const headings = blocks
+    .filter((b): b is Extract<typeof b, { type: "h2" }> => b.type === "h2")
+    .map((b) => ({ id: b.id, text: b.text }));
+  const faq = extractFaq(blocks);
 
   return (
     <div className="pt-16">
@@ -80,8 +85,10 @@ export default async function NewsDetailPage({
           title,
           excerpt,
           date: post.date,
+          dateModified: post.updated,
         })}
       />
+      {faq.length > 0 && <JsonLd data={faqJsonLd(faq)} />}
       <article className="py-12 sm:py-16">
         <div className="container-x max-w-3xl">
           <Reveal>
@@ -127,33 +134,42 @@ export default async function NewsDetailPage({
         </Reveal>
 
         <div className="container-x max-w-3xl">
+          <NewsToc headings={headings} />
+
           <div className="mt-8 space-y-5 text-[1.05rem] leading-relaxed text-ink/90">
-            {body.map((para, i) =>
-              /^\s*!\[[^\]]*\]\([^)\s]+\)\s*$/.test(para) ? (
-                // 图片段不能嵌在 <p> 里（HTML 规范），用 div 承载 figure
-                <div key={i}>
-                  <RichText text={para} />
-                </div>
-              ) : (
-                <p key={i}>
-                  <RichText text={para} />
-                </p>
-              ),
-            )}
+            <NewsBody blocks={blocks} />
           </div>
 
-          {post.source && (
-            <div className="mt-8 inline-flex items-center gap-2 rounded-xl border border-ink/10 bg-surface px-4 py-3 text-sm text-muted">
-              <span>{t("source")}:</span>
-              <a
-                href={post.source.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-semibold text-brand hover:underline"
-              >
-                {post.source.label}
-                <ExternalLink className="h-3.5 w-3.5" />
-              </a>
+          {(post.standards || post.updated || post.source) && (
+            <div className="mt-10 rounded-2xl border border-ink/10 bg-surface px-5 py-4 text-sm text-muted">
+              <div className="text-xs font-semibold uppercase tracking-wider text-ink">
+                Method &amp; revision
+              </div>
+              <dl className="mt-3 grid gap-2 sm:grid-cols-2">
+                {post.standards && (
+                  <div>
+                    <dt className="text-xs text-muted">Reference methods</dt>
+                    <dd className="mt-0.5 font-medium text-ink">{post.standards}</dd>
+                  </div>
+                )}
+                {post.updated && (
+                  <div>
+                    <dt className="text-xs text-muted">Last revision</dt>
+                    <dd className="mt-0.5 font-medium text-ink">{post.updated}</dd>
+                  </div>
+                )}
+              </dl>
+              {post.source && (
+                <a
+                  href={post.source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-3 inline-flex items-center gap-1 font-semibold text-brand hover:underline"
+                >
+                  <ExternalLink className="h-3.5 w-3.5" />
+                  {post.source.label}
+                </a>
+              )}
             </div>
           )}
 

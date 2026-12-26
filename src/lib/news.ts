@@ -23,6 +23,10 @@ export interface NewsPost {
   excerpt: Partial<Record<Locale, string>>;
   body: Partial<Record<Locale, string[]>>;
   source?: NewsSource;
+  /** 参考标准，逗号分隔，如 "GB/T 2792, ASTM D3330"；对齐 3M/Nitto 技术数据表按方法标注数值的做法 */
+  standards?: string;
+  /** 最后修订日期（头部同行 TDS 的 Last Revision Date）；缺省回落到 date */
+  updated?: string;
 }
 
 const NEWS_DIR = path.join(process.cwd(), "content", "news");
@@ -44,6 +48,8 @@ function loadNews(): NewsPost[] {
       excerpt: (data.excerpt ?? {}) as Partial<Record<Locale, string>>,
       body: (data.body ?? {}) as Partial<Record<Locale, string[]>>,
       source: data.source ? (data.source as NewsSource) : undefined,
+      standards: data.standards ? String(data.standards) : undefined,
+      updated: data.updated ? String(data.updated) : undefined,
     } satisfies NewsPost;
   });
 }

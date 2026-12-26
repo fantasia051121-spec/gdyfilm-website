@@ -70,6 +70,7 @@ export interface LabCopy {
     data: string;
     selection: string;
     conditions: string;
+    updates: string;
   };
   home: {
     badge: string;
@@ -184,6 +185,7 @@ const zh: LabCopy = {
     data: "应用数据",
     selection: "选型矩阵",
     conditions: "工况字典",
+    updates: "每日更新标准",
   },
   home: {
     badge: "行业知识与应用数据 · 公开参考",
@@ -425,6 +427,7 @@ const zh: LabCopy = {
     data: { title: "保护膜应用数据集与规格字段覆盖度 | GDY-SP-D", description: "公开数据集清单与实时统计：在产型号、产品系列、规格字段覆盖度、行业工况、术语、参考方法与技术文章，全部标明来源与更新节奏。" },
     selection: { title: "保护膜选型矩阵：按系列、胶系与参数筛选型号", description: "从在产目录直接读取的公开选型参考，按产品系列、胶系与关键词筛选型号，展示剥离力、耐温、厚度等规格字段。" },
     conditions: { title: "客户工况字段字典 GDY-SP-F | 保护膜选型统一口径", description: "12 个脱敏工况字段的类型、值域与记录理由，附工况提交模板，让不同批号、不同供应商的选型记录具备可比性。" },
+    updates: { title: "每日更新标准 GDY-DU | 保护膜技术内容更新口径", description: "对标 3M、Nitto Denko 技术数据表的 8 条每日更新标准：数值带测试方法、参数表、典型值声明、章节锚点、FAQ、7 语种、版本治理与来源追溯，附真实更新日志。" },
   },
 };
 
@@ -439,6 +442,7 @@ const en: LabCopy = {
     data: "Application Data",
     selection: "Selection Matrix",
     conditions: "Condition Dictionary",
+    updates: "Daily Update Standard",
   },
   home: {
     badge: "Industry Knowledge & Application Data · Open Reference",
@@ -680,6 +684,7 @@ const en: LabCopy = {
     data: { title: "Application Datasets & Spec Field Coverage | GDY-SP-D", description: "Open dataset catalogue with live counts: active models, series, spec field coverage, industries, terms, methods and technical articles, each with source and update cadence." },
     selection: { title: "Protective Film Selection Matrix: Filter by Series, Adhesive & Specs", description: "An open selection reference reading directly from the active catalogue, showing peel, temperature, thickness and other published spec fields." },
     conditions: { title: "Customer Condition Field Dictionary GDY-SP-F | Common Definitions", description: "12 anonymised condition fields with types, domains and rationale, plus a submission template for comparable selection records." },
+    updates: { title: "Daily Update Standard GDY-DU | Protective Film Content Benchmark", description: "Eight daily-update standards benchmarked against 3M and Nitto Denko technical data sheets: test methods on every figure, parameter tables, typical-value statements, section anchors, FAQ, 7 languages, versioning and attribution, with a real update log." },
   },
 };
 

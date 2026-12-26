@@ -5,6 +5,8 @@
  * 用法：
  *   node scripts/publish-article.mjs content/news/xxx.md            # 校验并发布
  *   node scripts/publish-article.mjs content/news/xxx.md --check    # 只校验，不提交
+ *   node scripts/publish-article.mjs content/news/xxx.md --check --standard
+ *                          # 按行业头部同行的每日更新标准 GDY-DU-01~08 严格校验（不达标即失败）
  *
  * 依赖环境变量（写在 /workspace/.env.local 或 shell env）：
  *   GITHUB_TOKEN   fine-grained PAT，需该仓库 Contents: Read and write
@@ -202,7 +204,30 @@ async function validate(file) {
   );
   if (links < 2) warnings.push(`正文内链 ${links} 条，建议 ≥ 2 条（指向产品页 / 样品页）`);
 
-  return { data, errors, warnings };
+  // ---------- 每日更新标准 GDY-DU-01 ~ 08 对标检查 ----------
+  // 对标 3M / Nitto Denko 技术数据表的做法；默认只提示不阻断每日发文，
+  // --standard 严格模式才升级为错误（用于人工复核「是否达到行业头部同行标准」）。
+  const clean = (s) => String(s || "").trim().replace(/^["']|["']$/g, "");
+  const countPrefix = (arr, re) => arr.filter((p) => re.test(clean(p))).length;
+  const enBody = data.body.en || [];
+  const allBody = LOCALES.flatMap((lc) => data.body[lc] || []);
+  const allText = allBody.join(" ");
+  const sectionCounts = LOCALES.map((lc) => countPrefix(data.body[lc] || [], /^## /));
+  const stdChecks = [
+    { id: "GDY-DU-01", ok: Boolean(data.standards) || /\b(ASTM|ISO|GB\/T|EN |JIS)\s?[A-Z0-9]/.test(allText), label: "数值带测试方法（standards 字段或正文 ASTM/ISO/GB/T）" },
+    { id: "GDY-DU-02", ok: countPrefix(enBody, /^\|/) >= 3, label: "英文参数表 ≥ 3 行 | 表格" },
+    { id: "GDY-DU-03", ok: countPrefix(enBody, /^> /) >= 1, label: "典型值 / 适用边界声明（> 段）" },
+    { id: "GDY-DU-04", ok: sectionCounts[0] >= 3, label: "英文 ≥ 3 个 ## 章节" },
+    { id: "GDY-DU-05", ok: countPrefix(enBody, /^Q:/) >= 2, label: "≥ 2 组问句式 FAQ（Q: 段）" },
+    { id: "GDY-DU-06", ok: sectionCounts.every((n) => n >= 3), label: "7 语种章节数同步（每语种 ≥ 3）" },
+    { id: "GDY-DU-07", ok: /^\d{4}-\d{2}-\d{2}$/.test(data.updated || ""), label: "updated 最后修订日期" },
+    { id: "GDY-DU-08", ok: /^source:\s*$/m.test(raw) || (links >= 4 && /\]\(\/lab/.test(allText)), label: "来源标注或 ≥ 4 条内链且含 /lab 方法页" },
+  ];
+
+  // 禁词属于硬性规则，任何时候都不允许进入文章
+  if (/实测/.test(raw)) errors.push("正文含禁用词「实测」，请改用「典型值 / 按某方法测得」等口径表述");
+
+  return { data, errors, warnings, stdChecks };
 }
 
 // ---------- GitHub 提交 ----------
@@ -252,6 +277,7 @@ async function publish(file, data) {
 // ---------- 主流程 ----------
 const file = process.argv[2];
 const checkOnly = process.argv.includes("--check");
+const strict = process.argv.includes("--standard"); // 严格模式：对标不达标即拒发
 if (!file) {
   console.error("用法: node scripts/publish-article.mjs <md文件路径> [--check]");
   process.exit(1);
@@ -261,11 +287,19 @@ if (!fs.existsSync(file)) {
   process.exit(1);
 }
 
-const { data, errors, warnings } = await validate(file);
+const { data, errors, warnings, stdChecks } = await validate(file);
 
 console.log(`\n📄 ${file}`);
 console.log(`   slug: ${data.slug}  date: ${data.date}  category: ${data.category}`);
 console.log(`   段落数: ${LOCALES.map((l) => `${l}=${(data.body[l] || []).length}`).join(" ")}`);
+console.log(`   每日更新标准 GDY-DU 对标：${stdChecks.filter((c) => c.ok).length}/${stdChecks.length}${strict ? "（严格模式）" : ""}`);
+for (const c of stdChecks) {
+  if (!c.ok) {
+    const msg = `${c.id} ${c.label}`;
+    if (strict) errors.push(msg);
+    else warnings.push(msg);
+  }
+}
 
 if (warnings.length) {
   console.log("\n⚠️  提示：");
